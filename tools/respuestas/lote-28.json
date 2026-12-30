@@ -1,0 +1,60 @@
+{
+ "pr-06-001": {
+  "bloque": "fuentes",
+  "precepto": "Art. 1.4 del Código Civil",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Te han quitado el “no”. Según el art. 1.3 CC tienen consideración de costumbre los usos jurídicos que **no** sean meramente interpretativos de una declaración de voluntad.",
+   "No. Las tres fuentes del art. 1.1 CC son la ley, la costumbre y los **principios generales del derecho**. La jurisprudencia no es fuente: solo “complementa” el ordenamiento (art. 1.6 CC).",
+   "Es esta. Es casi literal el **art. 1.4 CC**: los principios generales se aplican cuando no hay ley ni costumbre. Son el último recurso, aunque además inspiran todo el ordenamiento.",
+   "No. El art. 1.5 CC dice justo lo contrario: los tratados **no** se aplican directamente en España hasta que forman parte del ordenamiento interno con su publicación íntegra en el BOE."
+  ],
+  "ojo": "Orden que debes recordar: ley, costumbre y principios generales. La jurisprudencia queda fuera de la lista y es la trampa típica."
+ },
+ "pr-06-002": {
+  "bloque": "fuentes",
+  "precepto": "Art. 2.1 del Código Civil",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sobra “en todo caso”. Los veinte días solo se aplican si la propia ley no dice otra cosa (art. 2.1 CC).",
+   "No. La regla general no es el mismo día de la publicación. Una ley puede entrar en vigor ese día solo si ella misma lo dispone; si calla, son veinte días.",
+   "No. El día siguiente tampoco es la regla general. Una ley puede fijarlo, pero si no dice nada se aplican los veinte días.",
+   "Es esta. El **art. 2.1 CC** dice que las leyes entran en vigor a los veinte días de su completa publicación en el BOE “si en ellas no se dispone otra cosa”. Primero manda lo que diga la ley; si no dice nada, veinte días. Ese tiempo de espera se llama “vacatio legis”."
+  ]
+ },
+ "pr-06-003": {
+  "bloque": "fuentes",
+  "precepto": "Art. 24.2 de la Ley 50/1997",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las leyes estatales y las autonómicas tienen el mismo rango, el de ley. No se diferencian por jerarquía, sino por las materias que le corresponden a cada una.",
+   "No. Es la confusión más típica. La ley orgánica no tiene más rango que la ordinaria: cada una regula sus materias (art. 81 CE). Se diferencian por la materia, no por la jerarquía.",
+   "Es esta. El **art. 24.2 de la Ley 50/1997** coloca en el primer escalón de los reglamentos, juntas, las disposiciones aprobadas por Real Decreto del Presidente del Gobierno o acordado en Consejo de Ministros. En el segundo escalón están las Órdenes Ministeriales.",
+   "No. Las leyes no están jerarquizadas entre sí, todas tienen el mismo rango de ley. Lo de ordenar por el nivel del órgano del que emanan se parece más a lo que ocurre con los reglamentos (art. 24.2 de la Ley 50/1997)."
+  ],
+  "ojo": "Entre normas con rango de ley no hay jerarquía, solo reparto de materias. La jerarquía de escalones aparece en los reglamentos."
+ },
+ "pr-06-004": {
+  "bloque": "fuentes",
+  "precepto": "Art. 24.1.f) de la Ley 50/1997",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **art. 24.1.f)** dice que, cuando una disposición o resolución afecta a varios Departamentos (varios Ministerios), toma la forma de **Orden del Ministro de la Presidencia**, dictada a propuesta de los Ministros interesados.",
+   "No. Aprobar normas reglamentarias del Consejo de Ministros se hace con **Real Decreto** acordado en Consejo de Ministros (art. 24.1.c). Los Acuerdos son para las decisiones que no deban adoptar esa forma (art. 24.1.d).",
+   "No. Sobran los Secretarios de Estado. Las Órdenes Ministeriales son disposiciones y resoluciones de los **Ministros** (art. 24.1.f).",
+   "No. Lo que deciden las Comisiones Delegadas del Gobierno son **Acuerdos**, que se plasman en Orden del Ministro competente o del Ministro de la Presidencia (art. 24.1.e). No son Reales Decretos."
+  ]
+ },
+ "pr-06-005": {
+  "bloque": "fuentes",
+  "precepto": "Arts. 85 y 86 de la Constitución",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Decretos-leyes y Decretos Legislativos tienen **rango de ley**, el mismo escalón que las leyes de las Cortes. No están por debajo de ellas.",
+   "Es esta. Ambos los dicta el Gobierno y tienen fuerza de ley. El **art. 86 CE** llama a los Decretos-leyes “disposiciones legislativas provisionales” y el **art. 85 CE** dice que los Decretos Legislativos contienen legislación delegada. Es el único rasgo que comparten de los que aparecen aquí.",
+   "No. Fallan dos cosas: esto solo se aplica a los **Decretos-leyes**, no a los Legislativos, y el plazo es de **treinta días** siguientes a la promulgación, no un mes (art. 86.2 CE).",
+   "No. El Decreto-ley no necesita autorización previa: el Gobierno lo dicta por extraordinaria y urgente necesidad. El Decreto Legislativo sí necesita delegación, pero de las **Cortes Generales** y no solo del Congreso (art. 82.1 CE)."
+  ],
+  "ojo": "La pregunta habla de los dos a la vez. Una opción que solo vale para uno de ellos no es correcta."
+ }
+}

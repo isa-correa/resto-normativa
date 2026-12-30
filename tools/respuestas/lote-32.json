@@ -1,0 +1,62 @@
+{
+ "pr-13-001": {
+  "bloque": "fuentes",
+  "precepto": "Art. 1.3 del Código Civil",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Te han cambiado el plazo: las leyes entran en vigor a los **veinte días** de su completa publicación en el BOE, si ellas no dicen otra cosa (art. 2.1 CC). No al día siguiente.",
+   "No. Es justo al revés: las leyes **no** tienen efecto retroactivo si no dicen lo contrario (art. 2.3 CC). La regla general es que no miran hacia atrás.",
+   "Es esta. Es el **art. 1.3 del Código Civil**: la costumbre va detrás de la ley y solo se aplica si no hay ley, si no va contra la moral o el orden público y si se prueba. Recuerda los tres requisitos juntos.",
+   "No. Lo que cuenta no es la ratificación, sino la **publicación íntegra en el BOE**: hasta entonces el tratado no forma parte del Derecho interno ni se aplica directamente (art. 1.5 CC y art. 96.1 CE)."
+  ],
+  "ojo": "La regla de la “vacatio legis” (el tiempo entre publicar y entrar en vigor) son 20 días. El “día siguiente” es lo que muchas leyes disponen por su cuenta, pero no es la regla general."
+ },
+ "pr-13-002": {
+  "bloque": "fuentes",
+  "precepto": "Art. 86 de la Constitución",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El decreto-ley es una disposición con **rango de ley** (**art. 86.1 CE**), y todas las normas con rango de ley están en el mismo escalón: ley orgánica, ley ordinaria, decreto-ley. La ley orgánica no es superior: se distingue por la materia que regula, no por su rango.",
+   "No. Te han cambiado quién lo dicta: los decretos-leyes los dicta **el Gobierno**, no las Cortes Generales (art. 86.1 CE).",
+   "No. Se someten a debate y votación de totalidad **en el Congreso de los Diputados**, no en las Cortes Generales, en los 30 días siguientes a su promulgación (art. 86.2 CE). El Senado no interviene en la convalidación.",
+   "No. Es al revés: los decretos-leyes **no pueden** afectar al ordenamiento de las instituciones básicas del Estado, por muy urgente que sea el caso (art. 86.1 CE)."
+  ],
+  "ojo": "Parece raro que sea correcta la opción A, pero es una pregunta clásica: ley orgánica y decreto-ley tienen el mismo rango. Lo que no puede hacer el decreto-ley es entrar en las materias vedadas por el art. 86.1 CE."
+ },
+ "pr-13-003": {
+  "bloque": "fuentes",
+  "precepto": "Art. 1.3 del Código Civil",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es lo contrario: los jueces tienen el **deber inexcusable de resolver** en todo caso los asuntos de que conozcan (art. 1.7 CC). No pueden escudarse en que la ley no alcanza.",
+   "No. Sobra la jurisprudencia. Las fuentes son solo tres: ley, costumbre y principios generales del derecho (art. 1.1 CC). La jurisprudencia no es fuente: **complementa** el ordenamiento (art. 1.6 CC).",
+   "No. Te han puesto a la jurisprudencia la frase de la costumbre. “En defecto de ley aplicable” es del art. 1.3. La jurisprudencia del Tribunal Supremo no “rige”: complementa el ordenamiento (art. 1.6 CC).",
+   "Es esta. Es casi literal el párrafo segundo del **art. 1.3 CC**. Un uso jurídico que hace algo más que aclarar lo que quisieron decir las partes vale como costumbre."
+  ],
+  "ojo": "Ojo con la opción B: es la trampa más repetida de este artículo. Ley, costumbre y principios: tres fuentes, sin jurisprudencia."
+ },
+ "pr-13-004": {
+  "bloque": "fuentes",
+  "precepto": "Art. 24.2 de la Ley 50/1997",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Separa en dos escalones lo que la ley pone en uno solo. El Real Decreto del Presidente y el acordado en Consejo de Ministros están **al mismo nivel** (art. 24.2).",
+   "Es esta. El **art. 24.2 de la Ley 50/1997** solo tiene dos escalones: primero, el Real Decreto (del Presidente o acordado en Consejo de Ministros); segundo, la Orden Ministerial.",
+   "No. Se inventa un orden entre ambos y deja fuera la Orden Ministerial. Consejo de Ministros y Presidente comparten escalón, y por debajo está la Orden (art. 24.2).",
+   "No. Sí hay jerarquía entre reglamentos: la Orden Ministerial está por debajo del Real Decreto (art. 24.2)."
+  ],
+  "ojo": "Recuerda: dos escalones, no tres. Y el Real Decreto va primero sea del Presidente o del Consejo de Ministros."
+ },
+ "pr-13-005": {
+  "bloque": "fuentes",
+  "precepto": "Art. 83 de la Constitución",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es una de las dos cosas prohibidas: las leyes de bases **no pueden** facultar para dictar normas con carácter retroactivo (art. 83.b CE).",
+   "No. Esa frase es de otra figura: las “disposiciones legislativas provisionales” son los **decretos-leyes** (art. 86.1 CE). Las leyes de bases sirven para que el Gobierno elabore textos articulados (art. 82.2 CE).",
+   "Es esta. El **art. 83.a) CE** prohíbe que una ley de bases autorice su propia modificación. Tiene sentido: el Gobierno recibe el encargo de desarrollar las bases, no de cambiarlas.",
+   "No. Es lo contrario: las leyes de bases **deben** delimitar con precisión el objeto y alcance de la delegación (art. 82.4 CE)."
+  ],
+  "ojo": "El art. 83 CE es corto: solo dos prohibiciones, modificar la propia ley de bases y permitir normas retroactivas."
+ }
+}

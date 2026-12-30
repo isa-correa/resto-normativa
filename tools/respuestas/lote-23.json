@@ -1,0 +1,95 @@
+{
+ "vo-07-001": {
+  "bloque": "fuentes",
+  "precepto": "Art. 1.3 del Código Civil",
+  "correcta": 2,
+  "justificaciones": [
+   "Es verdadera, así que no se marca. Es el art. 1.2 CC: una norma no puede contradecir a otra de rango superior.",
+   "Es verdadera, así que no se marca. Es el art. 1.3 CC: la costumbre va detrás de la ley, no puede ir contra la moral ni el orden público, y hay que probarla.",
+   "Esta es la falsa, y por eso es la que hay que marcar. El **art. 1.3 CC** dice justo lo contrario: tienen consideración de costumbre los usos jurídicos que “no sean” meramente interpretativos. Los que solo sirven para interpretar lo que alguien quiso decir no son costumbre.",
+   "Es verdadera, así que no se marca. Es el art. 1.4 CC: los principios se aplican si no hay ley ni costumbre, y además informan todo el ordenamiento."
+  ],
+  "ojo": "Solo sobra una palabra: han quitado el “no” de “que no sean meramente interpretativos”. Lee despacio estas frases casi calcadas."
+ },
+ "vo-07-002": {
+  "bloque": "fuentes",
+  "precepto": "Art. 1.6 del Código Civil",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La jurisprudencia no es fuente del ordenamiento: las fuentes son ley, costumbre y principios generales (art. 1.1 CC). La jurisprudencia solo las “complementa”.",
+   "Es esta. Lo dice casi literal el **art. 1.6 CC**: complementa el ordenamiento con la doctrina que, de modo reiterado, establece el Tribunal Supremo al interpretar y aplicar la ley, la costumbre y los principios generales. Recuerda tres claves: reiterada, Tribunal Supremo, interpretar y aplicar.",
+   "No. Te han cambiado el Tribunal Supremo por “cualquier órgano jurisdiccional colegiado”. Solo cuenta la doctrina del Tribunal Supremo.",
+   "No. Te han cambiado “interpretar y aplicar” por “modificar”. Los jueces no cambian la ley: la interpretan y la aplican."
+  ]
+ },
+ "vo-07-003": {
+  "bloque": "fuentes",
+  "precepto": "Art. 2.1 del Código Civil",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La regla general no es el mismo día de la publicación, sino a los veinte días (art. 2.1 CC). Una ley puede fijar el mismo día, pero tiene que decirlo ella.",
+   "No. El día siguiente a la publicación es una fórmula muy habitual en las leyes, pero no es la regla del Código Civil. La regla son veinte días si la ley no dice otra cosa.",
+   "No. Los veinte días se cuentan desde la completa publicación en el BOE, no desde la firma.",
+   "Es esta. El **art. 2.1 CC** dice que las leyes entran en vigor a los veinte días de su completa publicación en el BOE, si en ellas no se dispone otra cosa. Ese tiempo de espera entre publicación y entrada en vigor se llama “vacatio legis”."
+  ]
+ },
+ "vo-07-004": {
+  "bloque": "fuentes",
+  "precepto": "Art. 24.2 de la Ley 50/1997",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Real Decreto-ley no es un reglamento: es una norma con rango de ley (art. 86 CE y art. 24.1.a de la Ley 50/1997). La pregunta va de jerarquía entre normas reglamentarias, así que no encaja aquí.",
+   "Es esta. El **art. 24.2 de la Ley 50/1997** ordena los reglamentos en dos escalones: arriba, los aprobados por Real Decreto del Presidente o acordado en Consejo de Ministros; debajo, los aprobados por Orden Ministerial.",
+   "No. Los dos Reales Decretos están en el mismo escalón: el art. 24.2 los pone juntos en el primer nivel, sin que uno esté por encima del otro.",
+   "No. Sí hay jerarquía entre reglamentos: el art. 24.2 fija dos niveles. El Real Decreto va por encima de la Orden Ministerial."
+  ],
+  "ojo": "La primera opción es cierta si la lees suelta, porque un decreto-ley está por encima de una orden. Pero falla por el tema: no es una norma reglamentaria."
+ },
+ "vo-07-005": {
+  "bloque": "fuentes",
+  "precepto": "Art. 23 de la Ley 50/1997",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Esa es la regla general del art. 2.1 CC. Para normas que imponen nuevas obligaciones a quien ejerce una actividad económica o profesional, hay una regla especial con fechas fijas (art. 23 de la Ley 50/1997).",
+   "No. El 2 de enero es una de las dos fechas, pero el art. 23 pide la siguiente a la aprobación. Tras el 3 de enero de 2025, la primera que llega es el 1 de julio de 2025, no el 2 de enero de 2026.",
+   "Es esta. El **art. 23 de la Ley 50/1997** fija el comienzo de la vigencia el 2 de enero o el 1 de julio siguientes a la aprobación. Como el reglamento se aprueba el 3 de enero de 2025, ya ha pasado el 2 de enero de ese año, y la siguiente fecha es el 1 de julio de 2025.",
+   "No. Te han cruzado las fechas. Son el 2 de enero y el 1 de julio, no el 1 de enero y el 2 de julio."
+  ],
+  "ojo": "Truco para recordarlo: 2 de enero y 1 de julio. Esta regla no se aplica a los reales decretos-leyes, ni cuando lo aconseje la transposición de directivas u otras razones justificadas."
+ },
+ "vo-07-007": {
+  "bloque": "fuentes",
+  "precepto": "Art. 83.a) de la Constitución",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Aunque la modificación no fuera retroactiva, seguiría prohibida. Lo de la retroactividad es otra prohibición distinta (art. 83.b CE).",
+   "No. Refundir varios textos legales en uno se hace por ley ordinaria, no por ley de bases (art. 82.2 CE). Y que la ley de bases tenga otro objeto no le permite autorizar su propia modificación.",
+   "No. Esa excepción no existe. Además, la refundición no se delega con ley de bases, sino con ley ordinaria (art. 82.2 CE).",
+   "Es esta. El **art. 83.a) CE** dice que las leyes de bases no podrán “en ningún caso” autorizar la modificación de la propia ley de bases. No hay excepciones."
+  ],
+  "ojo": "El art. 83 CE tiene dos prohibiciones: autorizar la modificación de la propia ley de bases y facultar para dictar normas con carácter retroactivo."
+ },
+ "vo-07-008": {
+  "bloque": "fuentes",
+  "precepto": "Art. 86.2 de la Constitución",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Te han cambiado el plazo. No son quince días, sino treinta.",
+   "Es esta. El **art. 86.2 CE** da treinta días desde la promulgación para someter el decreto-ley a debate y votación de totalidad en el Congreso. Dentro de ese plazo, el Congreso tiene que decidir si lo convalida o lo deroga.",
+   "No. Te han cambiado el plazo. Son treinta días; los veinte días te pueden sonar de la entrada en vigor de las leyes (art. 2.1 CC).",
+   "No. Te han cambiado el plazo. No son diez días, sino treinta."
+  ]
+ },
+ "vo-07-009": {
+  "bloque": "fuentes",
+  "precepto": "Art. 82.3 de la Constitución",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Todo es correcto menos el plazo: el art. 86.2 CE da treinta días, no veinte.",
+   "No. Te han cruzado las dos figuras. La extraordinaria y urgente necesidad es propia del Decreto-ley (art. 86.1 CE). El Decreto Legislativo nace de una delegación de las Cortes (art. 82.1 CE).",
+   "No. El Decreto-ley no es un reglamento: tiene rango de ley. El art. 86.1 CE lo llama “disposiciones legislativas provisionales”.",
+   "Es esta. El **art. 82.3 CE** dice que la delegación se agota por el uso que de ella haga el Gobierno mediante la publicación de la norma. Dicho de otro modo: el Gobierno recibe el permiso de las Cortes, lo usa una vez publicando la norma y ya no puede volver a usarlo."
+  ],
+  "ojo": "Para no confundirlos: Decreto Legislativo, delegación de las Cortes. Decreto-ley, urgencia, y luego convalidación en el Congreso."
+ }
+}

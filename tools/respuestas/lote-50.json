@@ -1,0 +1,35 @@
+{
+ "pr-42-004": {
+  "bloque": "fuentes",
+  "precepto": "Art. 2.1 del Código Civil",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Quince días no es el plazo del **art. 2.1 CC**.",
+   "Es esta. Si la ley no dispone otra cosa, entra en vigor a los **veinte días** de su completa publicación en el BOE (**art. 2.1 CC**).",
+   "No. Treinta días no es el plazo del **art. 2.1 CC**.",
+   "No. Al día siguiente solo entra en vigor si la propia ley lo establece. La regla general es de veinte días."
+  ]
+ },
+ "pr-42-011": {
+  "bloque": "responsabilidad",
+  "precepto": "Art. 32.8 de la Ley 40/2015",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Ministerio de Justicia tramita el procedimiento, pero no fija el importe (**art. 32.8**, párrafo segundo).",
+   "Es esta. El **art. 32.8** dice que el **Consejo de Ministros** fija el importe de las indemnizaciones.",
+   "No. El Consejo de Estado solo es oído en el procedimiento (**art. 32.8**), no decide el importe.",
+   "No. El Tribunal Constitucional declara el funcionamiento anormal, pero no fija la indemnización (**art. 32.8**)."
+  ]
+ },
+ "pr-42-012": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 5.2 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Entre las medidas de los poderes públicos del **art. 5** está fomentar el reconocimiento institucional y la participación en los actos conmemorativos de la lucha por la igualdad real y efectiva de las personas LGTBI.",
+   "No. La ley va en sentido contrario: promueve la diversidad, no la limita.",
+   "No. Poner en valor la identidad cultural y religiosa no es la finalidad del art. 5 de esta ley.",
+   "No. Tampoco la identidad racial y cultural es el objeto de esta medida del art. 5."
+  ]
+ }
+}

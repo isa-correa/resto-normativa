@@ -1,0 +1,25 @@
+{
+ "pr-41-059": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del Real Decreto Legislativo 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La accesibilidad universal es la condición que deben cumplir entornos, productos y servicios para que todas las personas puedan usarlos en condiciones de seguridad y comodidad. No describe el poder de decisión sobre la propia vida.",
+   "No. La normalización es el principio por el que las personas con discapacidad pueden llevar una vida en igualdad de condiciones. No es la definición pedida.",
+   "Es esta. El **art. 2 del RDL 1/2013** define la **vida independiente** como la situación en la que la persona con discapacidad ejerce el poder de decisión sobre su propia existencia y participa activamente en la vida de su comunidad. (El texto consolidado actual de la norma redacta esta definición de forma distinta, pero la pregunta usa la fórmula clásica.)",
+   "No. La inclusión social es el principio por el que la sociedad debe contar con las personas con discapacidad, pero no es la definición del enunciado."
+  ]
+ },
+ "pr-41-060": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26 de la Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El apoyo **extenso** corresponde al Grado II, dependencia severa.",
+   "Es esta. El Grado I, dependencia moderada, se corresponde con necesidades de apoyo **intermitente o limitado** para la autonomía personal.",
+   "No. El apoyo **generalizado** es el del Grado III, gran dependencia.",
+   "No. El apoyo indispensable y continuado es el del Grado III, gran dependencia."
+  ],
+  "ojo": "Grado I moderada: limitado. Grado II severa: extenso. Grado III gran dependencia: generalizado o continuo."
+ }
+}
