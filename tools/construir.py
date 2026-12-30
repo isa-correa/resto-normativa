@@ -191,7 +191,7 @@ for c in casos:
         ps = sorted((p for p in salida if "caso" not in p and p["test"] == c["test"]), key=lambda p: p["n"])
         if len(ps) == sum(1 for p in D["preguntas"] if "caso" not in p and p["test"] == c["test"]):
             c["ids"] = [p["id"] for p in ps]
-casos = [c for c in casos if not c.get("test") or c.get("ids")]
+casos = [c for c in casos if c.get("ids") or (not c.get("test") and hechas.get(c["id"]))]
 ok = {c["id"] for c in casos}
 salida = [p for p in salida if "caso" not in p or p["caso"] in ok]
 
@@ -213,9 +213,10 @@ for c in casos:
         c["clase"], c["orden"], c["titulo"] = MAPA[c["id"]]
 faltan = [k for k in MAPA if k not in {c["id"] for c in casos}]
 assert not faltan, faltan
+pb = {p["id"]: p for p in salida}  # para repartir los casos de test por el bloque de sus preguntas
 def tema(id_, nombre, bloques, pred):
     ps = [p for p in salida if pred(p)]
-    cs = [c for c in casos if pred({"caso": c["id"], "bloque": None})]
+    cs = [c for c in casos if pred({"caso": c["id"], "bloque": None}) or (c.get("ids") and pred(pb[c["ids"][0]]))]
     return {"id": id_, "nombre": nombre, "bloques": [{"id": a, "nombre": b} for a, b in bloques],
             "calendarios": D["calendarios"], "clases": D.get("clases", {}), "casos": cs, "preguntas": ps}
 bc = {b for b, _ in BLOQUES_C}

@@ -35,7 +35,454 @@
    "nota": "Los domingos también van en rojo."
   }
  },
- "casos": {},
+ "casos": {
+  "caso-01": {
+   "id": "caso-01",
+   "titulo": "Ejercicio nº 1 - Relación electrónica con las AA.PP.",
+   "texto": "",
+   "corto": true
+  },
+  "caso-02": {
+   "id": "caso-02",
+   "titulo": "Ejercicio nº 2 - La lengua de los procedimientos",
+   "texto": "",
+   "corto": true
+  },
+  "caso-03": {
+   "id": "caso-03",
+   "titulo": "Ejercicio nº 3.- Suspensión de plazos",
+   "texto": "A continuación se plantean distintos supuestos que pueden producirse durante la tramitación de un procedimiento administrativo. Indique la opción correcta en relación con la suspensión del plazo máximo para resolver y notificar, conforme a lo dispuesto en la Ley 39/2015:",
+   "corto": true
+  },
+  "caso-04": {
+   "id": "caso-04",
+   "titulo": "Ejercicio nº 4 - Silencio administrativo",
+   "texto": "",
+   "corto": true
+  },
+  "caso-07": {
+   "id": "caso-07",
+   "titulo": "Supuesto Práctico 1",
+   "texto": "D. Carlos Hidalgo, funcionario de carrera del Cuerpo General Administrativo de la Administración General del Estado, desempeña un puesto de trabajo en régimen de especial dedicación en la Oficina de Asistencia en Materia de Registro del Ministerio de Defensa, con sede en Paseo de la Castellana, 109 (Madrid), desempeñando las funciones propias de dicho órgano administrativo, que se describen en el Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos.\nDurante la ajetreada mañana del viernes 23 de enero de 2026, acudieron a la Oficina de Asistencia en Materia de Registro numerosos ciudadanos con intención de realizar gestiones administrativas de diversa índole. Entre otros, se personaron los siguientes:\n- D. Andrés Olalla, gerente de “Ecoeventos S.L.”, quien, actuando en representación de la sociedad, tenía intención de presentar una solicitud dirigida a la Confederación Hidrográfica del Júcar, a fin de obtener una autorización para la instalación de un escenario temporal junto al cauce del río Turia.\n- Dª Ana Atencia, en representación de su hija Marta, de 13 años de edad, al objeto de reclamar la responsabilidad patrimonial de la Administración por los daños sufridos por su hija durante una visita escolar al Museo del Prado.\n- D. José Ramón Sánchez, andaluz de nacimiento, residente en Guadalajara y ordenanza de la Universidad Complutense, presentó un escrito dirigido al Archivo de la Corona de Aragón, con sede en Barcelona y dependiente del Ministerio de Cultura, solicitando la reproducción digital de varios documentos históricos para utilizarlos como material de investigación en su obra literaria «Sueños de Gaudí».\n- D. Pau Martí, programador informático residente en Tarragona, que desempeña su actividad profesional en régimen de trabajador autónomo, presentó escrito dirigido a la Secretaría de Estado de Industria en respuesta a un requerimiento de subsanación relativo a una solicitud que había formulado previamente.\n- Dª. Salud Fuerte, médica colegiada, presentó escrito dirigido al Ministerio para la Transición Ecológica y el Reto Demográfico solicitando su personación en un procedimiento administrativo iniciado a solicitud de \"Centrales Nucleares Trillo S.L\", que tiene por objeto la instalación de una central radiactiva en unos terrenos colindantes a la parcela en que se ubica su vivienda habitual.\nResponda a las siguientes cuestiones que se le plantean:"
+  },
+  "caso-09": {
+   "id": "caso-09",
+   "titulo": "Ejercicio nº 7 - Motivación.",
+   "texto": "Indique si el siguiente acto debe ser motivado, conforme a la Ley 39/2015:",
+   "corto": true
+  },
+  "caso-10": {
+   "id": "caso-10",
+   "titulo": "Ejercicio nº 8 - Notificaciones administrativas.",
+   "texto": "En el ámbito del Ministerio para la Transición Ecológica y el Reto Demográfico, la Confederación Hidrográfica del Tajo, O.A., tramita procedimientos administrativos relativos al dominio público hidráulico. En dicho contexto, se han dictado las siguientes resoluciones, cuya notificación se realiza en los términos que se indican:\n1. Industrias Alimentarias del Tajo, S.L.\nDoña Clara Martín Lago, actuando en representación de la mercantil Industrias Alimentarias del Tajo, S.L., había solicitado una autorización administrativa para el vertido de aguas residuales previamente depuradas procedentes de una planta industrial situada en la cuenca del Tajo.\nEl 1 de junio de 2026, el órgano competente de la Confederación Hidrográfica del Tajo dicta resolución en el procedimiento.\nLa notificación de la resolución se pone a disposición de la sociedad mercantil en la DEHú el 2 de junio de 2026.\nDoña Clara Martín Lago accede al contenido de la notificación en la DEHú el 7 de junio de 2026.\n2. Don Javier Moreno Díaz\nDon Javier Moreno Díaz, persona física que actúa en nombre propio, había solicitado autorización para realizar la corta de varios árboles situados en una finca de su propiedad ubicada en la zona de policía de un cauce público. En su solicitud, Don Javier había indicado expresamente que deseaba recibir las notificaciones en soporte papel, en su domicilio.\nEl 4 de junio de 2026, el órgano competente de la Confederación Hidrográfica del Tajo dicta resolución en el procedimiento.\nEl viernes 5 de junio de 2026, a las 11:30 horas, se realiza un primer intento de notificación en papel en el domicilio señalado por el interesado. Don Javier no se encuentra en el domicilio y el intento resulta infructuoso.\nEse lunes 8 de junio de 2026, la resolución se pone a disposición del interesado en la DEHú.\nEl martes 9 de junio de 2026, don Javier accede, a través de la DEHú, al contenido íntegro de la resolución.\nEl miércoles 10 de junio de 2026, a las 17:15 horas, se realiza un segundo intento de notificación en papel en el domicilio del interesado. En esta ocasión, don Javier se encuentra presente y recibe la documentación.\nResponda a las siguientes cuestiones que se le plantean:"
+  },
+  "caso-11": {
+   "id": "caso-11",
+   "titulo": "Ejercicio nº 9 - Nulidad/anulabilidad.",
+   "texto": "Indique si los actos y disposiciones que se relacionan a continuación incurren en algún vicio de nulidad o anulabilidad, según la Ley 39/2015:",
+   "corto": true
+  },
+  "caso-12": {
+   "id": "caso-12",
+   "titulo": "Ejercicio nº 10 - Derechos ciudadanos/interesados.",
+   "texto": "Indique si el siguiente derecho corresponde a quienes tienen capacidad de obrar ante las Administraciones Públicas (artículo 13), únicamente a los interesados en un procedimiento administrativo (artículo 53) o si no está reconocido en la Ley 39/2015:",
+   "corto": true
+  },
+  "caso-14": {
+   "id": "caso-14",
+   "titulo": "Supuesto Práctico 2",
+   "texto": "D. Amable Cortés, tras superar brillantemente las pruebas de acceso al Cuerpo General Administrativo de la Administración General del Estado, ha sido nombrado funcionario de carrera, obteniendo como primer destino definitivo un puesto de jefe de negociado en la oficina de asistencia en materia de registro del Ministerio de Derechos Sociales, Consumo y Agenda 2030, con sede en Paseo del Prado, 18 (Madrid).\nDurante la mañana del viernes 31 de enero de 2025 acudieron a la oficina de asistencia, con intención de realizar gestiones administrativas de diversa índole, los siguientes ciudadanos:\n- D. Alberto Salado, gerente de “Pasteles Salado S.L.”, que presentó alegaciones en un procedimiento de responsabilidad patrimonial iniciado de oficio, a causa de los daños sufridos por este en una visita anterior al Ministerio, como consecuencia del desprendimiento de uno de los ascensores del edificio. En el ascensor accidentado, junto a D. Alberto, se encontraba Dª Abelina, quien también sufrió daños.\nEl acuerdo de iniciación del procedimiento de responsabilidad patrimonial, que se dictó a petición razonada de la Dirección General de Consumo, es de fecha 14 de enero de 2025 y le fue notificado a D. Alberto el lunes 20 de enero.\nConforme a la normativa aplicable, el plazo máximo para resolver y notificar los procedimientos de responsabilidad patrimonial es de 6 meses, correspondiendo su iniciación y tramitación al Secretario General Técnico del Departamento Ministerial y su resolución a la Ministra.\nAprovechando su visita a la oficina de asistencia en materia de registro, D. Amable Cortés procedió a notificar a D. Alberto una resolución recaída en un procedimiento administrativo en el que “Pasteles Salado S.L.” tenía la condición de interesado.\n- Dª. Estrella del Mar, que solicitó información sobre las actuaciones realizadas en relación con una denuncia que presentó en octubre de 2024, mediante la cual puso en conocimiento de la Dirección General de Consumo la presunta comisión de una infracción administrativa por la mercantil “Juguetitos S.L.”, por la comercialización de juguetes que podían suponer un grave riesgo para la salud.\nD. Amable Cortés, tras realizar una serie de consultas, informó a Dª Estrella que el día 3 de diciembre de 2024 se acordaron, con carácter de urgencia, medidas provisionales consistentes en la retirada del mercado de los juguetes presuntamente nocivos y que, posteriormente, con fecha 23 de diciembre se dictó acuerdo de iniciación de procedimiento sancionador contra “Juguetitos S.L.”, el cual fue puesto a su disposición en la Dirección Electrónica Habilitada única el día 27 de dicho mes, un día antes del envío del aviso al dispositivo electrónico del interesado.\nEl representante de \"Juguetitos S.L.\" no accedió al contenido de la notificación hasta el día 31 de diciembre.\nResponda a las siguientes cuestiones que se le plantean:"
+  },
+  "caso-16": {
+   "id": "caso-16",
+   "titulo": "Ejercicio nº 12 - Régimen de subsanación",
+   "texto": "Don Álvaro Martín Rivas, actuando en nombre y representación de TecnoMotores del Norte, S.L., presentó el 4 de marzo de 2026 tres solicitudes dirigidas a la Dirección General de Programas Industriales, adscrita al Ministerio de Industria y Turismo, todas ellas relacionadas con actuaciones de modernización tecnológica en el ámbito industrial.\nLa primera solicitud fue presentada en el Registro Electrónico General de la Junta de Castilla y León y tuvo entrada en el Registro Electrónico General de la Administración General del Estado el 6 de marzo de 2026. La solicitud tenía por objeto el reconocimiento de un proyecto de modernización tecnológica de una línea de producción. Al no haberse acompañado determinados documentos preceptivos, cuya obtención presentaba dificultades especiales, la Dirección General requirió a don Álvaro el 11 de marzo de 2026 para que subsanara la falta documental.\nAdmitida la solicitud y avanzado el expediente, la Dirección General apreció la necesidad de concretar algunos extremos de la actuación proyectada, por lo que concedió a don Álvaro un trámite para formular las aclaraciones que estimara oportunas sobre la capacidad productiva prevista tras la ejecución del proyecto.\nLa segunda solicitud fue presentada en el Registro Electrónico General de la Administración General del Estado. Tenía por objeto participar en una convocatoria de ayudas para proyectos de digitalización de procesos industriales, tramitada en régimen de concurrencia competitiva. Al advertirse la falta de determinada documentación preceptiva, cuya aportación también presentaba dificultades especiales, la Dirección General requirió a don Álvaro el 12 de marzo de 2026 para que completara la solicitud.\nLa tercera solicitud, que fue presentada en soporte papel ante la oficina de asistencia en materia de registros del Ministerio de Industria y Turismo, tenía por objeto la autorización de determinadas actuaciones para la mejora energética en las instalaciones de la empresa. El 13 de marzo de 2026, la Dirección General requirió a don Álvaro para que subsanara la solicitud mediante su presentación electrónica. Don Álvaro atendió el requerimiento ese mismo día, presentando electrónicamente la solicitud.\nEn relación con el supuesto planteado, conteste a las siguientes cuestiones:"
+  },
+  "caso-17": {
+   "id": "caso-17",
+   "titulo": "Ejercicio nº 13 - Reducción de sanciones",
+   "texto": "El Ministerio de Agricultura, Pesca y Alimentación, a través de la Subdirección General competente en materia de control e inspección pesquera, tramita varios procedimientos sancionadores por actuaciones de pesca marítima recreativa en aguas exteriores.\nTras una actuación inspectora del Servicio Marítimo de la Guardia Civil frente a la costa de Málaga, se incoaron procedimientos sancionadores frente a cuatro personas que participaban en una salida de pesca recreativa sin ajustarse a las condiciones exigidas por las autorizaciones administrativas correspondientes.\nEn los respectivos acuerdos de iniciación se hizo constar la sanción inicialmente propuesta y se informó a los interesados de las reducciones aplicables en caso de reconocimiento de responsabilidad y/o pago voluntario antes de la resolución. La normativa sectorial aplicable no prevé porcentajes de reducción superiores a los establecidos con carácter mínimo en la legislación procedimental común.\nA don Javier Molina Santos se le propuso una sanción pecuniaria de 3.000 euros. Dentro del plazo concedido tras la notificación del acuerdo de iniciación, reconoció expresamente su responsabilidad, pero no realizó el pago voluntario.\nA doña Laura Benítez Cruz se le propuso igualmente una sanción pecuniaria de 3.000 euros. Sin reconocer su responsabilidad, efectuó el pago voluntario antes de la resolución.\nA don Marcos Rueda Vázquez, responsable de los equipos de pesca utilizados en la salida, se le propuso una sanción pecuniaria de 5.000 euros. En su expediente se valoró también la posible imposición de una sanción no pecuniaria, consistente en la suspensión temporal de la autorización administrativa, si bien el órgano competente justificó finalmente la improcedencia de imponerla. Don Marcos reconoció expresamente su responsabilidad y efectuó el pago voluntario antes de la resolución.\nA don Sergio Navarro León, patrón de la embarcación, se le propuso una sanción pecuniaria de 6.000 euros y la suspensión de su autorización administrativa durante seis meses. Pese a ello, reconoció expresamente su responsabilidad y efectuó el pago voluntario antes de la resolución.\nEn relación con el supuesto planteado, conteste a las siguientes cuestiones:"
+  },
+  "caso-18": {
+   "id": "caso-18",
+   "titulo": "Ejercicio nº 14 - Actuaciones complementarias",
+   "texto": "La Confederación Hidrográfica del Guadalquivir tramita un procedimiento sancionador contra Aguas del Sur, S.L., por un presunto vertido no autorizado al arroyo Valdegrana, detectado durante una inspección realizada por agentes medioambientales.\nEl procedimiento se inició de oficio mediante acuerdo de 15 de enero de 2026, que fue notificado a la empresa el 19 de enero de 2026. En la notificación se indicaba que el plazo máximo para dictar y notificar la resolución era de tres meses.\nDurante la instrucción se incorporaron al expediente el acta de inspección, las primeras muestras analíticas tomadas en el arroyo y la documentación disponible sobre las conducciones de la instalación industrial. La empresa formuló alegaciones negando que el vertido procediera de sus instalaciones.\nConcluida la instrucción, se formuló propuesta de resolución sancionadora, que fue notificada a Aguas del Sur, S.L. La empresa presentó alegaciones a dicha propuesta, reiterando que no existía conexión entre su sistema de evacuación de aguas y el punto en el que se había detectado el vertido.\nAntes de dictar resolución, el 26 de marzo de 2026 se acordó la realización de actuaciones complementarias. El acuerdo explicaba que, para poder resolver con seguridad sobre el origen del vertido, resultaba indispensable practicar una comprobación técnica sobre el terreno: abrir la arqueta final de salida de la instalación, realizar una prueba con un trazador inocuo para verificar si el agua llegaba al arroyo y tomar una nueva muestra comparativa en la arqueta y en el punto exacto de vertido.\nEl acuerdo fue notificado a Aguas del Sur, S.L. el 27 de marzo de 2026. Las actuaciones se practicaron el 3 de abril y terminaron el 8 de abril de 2026, con la incorporación al expediente de la diligencia técnica y de los resultados analíticos. Ese mismo día se notificó a la empresa la finalización de las actuaciones y se le dio traslado de su resultado para que pudiera formular las alegaciones que estimara oportunas.\nEn relación con el supuesto planteado, responda a las siguientes cuestiones:"
+  },
+  "caso-20": {
+   "id": "caso-20",
+   "titulo": "Supuesto Práctico 3",
+   "texto": "La Dirección General de Política Energética, dependiente jerárquicamente de la Ministra para la Transición Ecológica y el Reto Demográfico, tiene atribuida la competencia para tramitar procedimientos de autorización de líneas de baja tensión, siendo la Ministra el órgano competente para resolverlos.\nLa normativa reguladora aplicable no establece el plazo máximo para resolver y notificar en procedimientos de esta naturaleza, ni regula los efectos del silencio administrativo, si bien especifica que la actividad cuya autorización se solicita no se considera susceptible de dañar el medio ambiente.\nLa Secretaría General Técnica del Ministerio ha iniciado la tramitación de un proyecto normativo destinado a regular estos procedimientos y a establecer un plazo máximo para resolver y notificar de doce meses, así como el carácter desestimatorio del silencio administrativo. Dicho proyecto normativo aún no ha sido aprobado.\nActualmente se encuentran en tramitación diversos procedimientos de autorización de líneas de baja tensión. A continuación se detallan dos de ellos.\n1.- Con fecha 26 de septiembre de 2025, don José Carlos Fuente, actuando en nombre y representación de Innova, S.L., presentó en la oficina de asistencia en materia de registros del Ayuntamiento de Alicante un escrito dirigido al Ministerio para la Transición Ecológica y el Reto Demográfico, solicitando autorización para la instalación de una línea de baja tensión en un edificio privado de viviendas, actuación que no implicará, en ningún caso, ocupación del dominio público.\nLa solicitud tuvo entrada en el Registro Electrónico de la Administración General del Estado el día 30 de septiembre de 2025.\n2.- EON Distribución, S.L. presentó, hace cuatro meses, una solicitud de autorización en el Registro Electrónico de la Administración General del Estado, sin que hasta la fecha haya sido dictada y notificada resolución expresa por la Ministra. El proyecto de línea eléctrica promovido por EON Distribución, S.L. implica la ocupación de 434 metros de dominio público de la vía pecuaria Vereda de Cádiz, por lo que el órgano competente ha acordado la apertura de un período de información pública conforme a lo previsto en el artículo 83 de la Ley 39/2015.\nEn relación con el supuesto planteado se formulan las siguientes preguntas:"
+  },
+  "caso-22": {
+   "id": "caso-22",
+   "titulo": "Ejercicio nº 16 - Caducidad",
+   "texto": "BioVet Diagnósticos, S. L. es una empresa dedicada al desarrollo de productos para la detección de enfermedades animales. Tras varios años de investigación, pretende comercializar BoviTest, un nuevo kit destinado a detectar la brucelosis bovina.\nEl 2 de marzo de 2026 presenta la correspondiente solicitud de autorización a través del Registro Electrónico General de la Administración General del Estado, siendo recibida por el Ministerio de Agricultura, Pesca y Alimentación el 5 de marzo.\nEl procedimiento se rige por el Real Decreto 867/2020, de 29 de septiembre, resultándole asimismo de aplicación la Ley 39/2015, de 1 de octubre. El plazo máximo establecido para resolver y notificar este tipo de procedimientos es de seis meses. Transcurrido dicho plazo sin haberse notificado resolución expresa, el silencio administrativo tendrá efectos desestimatorios.\nEn relación con el supuesto planteado, conteste a las siguientes cuestiones:"
+  },
+  "caso-23": {
+   "id": "caso-23",
+   "titulo": "Ejercicio nº 17- Desistimiento y renuncia",
+   "texto": "El 18 de febrero de 2026, Ruta del Olivar, S. L., empresa jiennense dedicada al transporte de aceite de oliva, envió tres camiones de su flota hacia Madrid. Cuando circulaban en convoy por la autovía A-4, a la altura de Santa Elena (Jaén), cedió un pórtico metálico de señalización y cayó sobre la calzada. Los tres vehículos sufrieron daños y una de sus conductoras resultó lesionada. Un informe técnico posterior atribuyó el desprendimiento al avanzado deterioro de los anclajes de la estructura. A raíz del accidente se presentaron ante el Ministerio de Transportes y Movilidad Sostenible tres reclamaciones de responsabilidad patrimonial, que fueron tramitadas en expedientes separados:\n1.- Por los daños sufridos en el vehículo RO-4, cuyo conductor resultó ileso, la reclamación se presentó únicamente por Ruta del Olivar, S. L.\n2.- Respecto del vehículo RO-27, la empresa reclamó por los desperfectos del camión y su conductora, Nuria Galán, por las lesiones sufridas. Nuria permaneció de baja médica hasta el 30 de abril de 2026, fecha en la que recibió el alta médica por curación, sin secuelas. La empresa y la conductora presentaron y firmaron un único escrito, en el que cuantificaron separadamente sus respectivas indemnizaciones.\n3.- En relación con el vehículo RO-32, Ruta del Olivar, S. L., presentó una reclamación por los daños materiales sufridos. El camión había quedado inmovilizado bajo parte de la estructura y fue retirado por Rescate Vial del Sur, S. A., contratista del servicio de auxilio de la autovía."
+  },
+  "caso-24": {
+   "id": "caso-24",
+   "titulo": "Ejercicio nº 18 - Tramitación simplificada",
+   "texto": "El 3 de agosto de 2026, Luz de Sierra Producciones, S. L., presentó, a través del Registro Electrónico General de la Administración General del Estado, una solicitud dirigida a la Confederación Hidrográfica del Guadalquivir para grabar durante dos mañanas un anuncio en la orilla del embalse del Tranco (Jaén). El rodaje se realizaría con un equipo reducido y un pequeño decorado desmontable, sin utilizar drones ni embarcaciones. El plazo máximo establecido para resolver el procedimiento y notificar la resolución es de tres meses.\nDurante las semanas siguientes, el procedimiento permaneció en tramitación ordinaria, aunque el expediente quedó pendiente de examen, sin que la Confederación practicara trámite alguno.\nEn esta situación, el 2 de octubre de 2026, la empresa solicitó que el procedimiento se tramitara de forma simplificada. El 9 de octubre de 2026, la Confederación estimó la solicitud y, ese mismo día, notificó a la empresa el correspondiente acuerdo de tramitación simplificada.\nEn relación con el supuesto planteado, conteste a las siguientes cuestiones:"
+  },
+  "caso-28": {
+   "id": "caso-28",
+   "titulo": "Ejercicio nº 22 - Revisión de oficio (4)",
+   "texto": "En marzo de 2026, doña Laura Valdés, funcionaria destinada en la Dirección General de Transporte por Carretera y Ferrocarril del Ministerio de Transportes y Movilidad Sostenible, recibe el encargo de examinar dos resoluciones dictadas por dicho centro directivo y de preparar, en cada caso, la actuación necesaria para dejarlas sin efecto.\nLos actos examinados son los siguientes:\n1. Autorización de transporte escolar.\nEl 15 de junio de 2024 se concedió a Autocares Sierra Norte, S. L., una autorización para prestar servicios de transporte escolar. Posteriormente, una sentencia penal firme declaró que el certificado técnico determinante para obtenerla había sido falsificado y que la autorización se concedió como consecuencia directa de dicha falsedad.\n2. Subvención para la renovación de vehículos.\nEl 20 de septiembre de 2023 se concedió a Movilidad Verde, S. A., una subvención de 300.000 euros, en régimen de concurrencia competitiva, para renovar parte de su flota. Durante la valoración se le atribuyeron quince puntos por una circunstancia que las bases reguladoras no contemplaban como criterio puntuable. Sin esos puntos, la empresa no habría resultado beneficiaria.\nEn relación con el supuesto planteado, conteste a las siguientes cuestiones:"
+  },
+  "caso-29": {
+   "id": "caso-29",
+   "titulo": "Mini supuesto nº 1",
+   "texto": "D. Martín Juncal, de 16 años, acudió a la oficina de asistencia en materia de registros del Ministerio de Consumo el pasado día 4 de noviembre de 2025, donde presentó, de forma presencial, una solicitud dirigida a la Consejería de Juventud y Familia de la Comunidad Autónoma de Andalucía para la obtención de la tarjeta “Carné Joven Europeo en Andalucía.”\nSegún la normativa reguladora del procedimiento administrativo, el órgano competente para autorizar la expedición del Carné Joven es el Director General de Infancia, Adolescencia y Juventud de la Consejería de Juventud y Familia, sin que se establezca de forma expresa el plazo máximo para resolver y notificar, ni los efectos de la falta de resolución expresa en plazo. Según dicha normativa, este procedimiento se rige por lo establecido en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.\nLa solicitud presentada por D. Martín tuvo entrada en el Registro Electrónico General de la Junta de Andalucía el 11 de noviembre de 2025. Con fecha 13 de noviembre de 2025, el órgano competente comunicó al interesado la recepción de la solicitud y el inicio de su tramitación.\nEn relación con el supuesto planteado se formulan las siguientes preguntas:"
+  },
+  "caso-30": {
+   "id": "caso-30",
+   "titulo": "Mini supuesto nº 2 (INAP 2026 - Clara Hevia)",
+   "texto": "Doña Clara Hevia presenta ante la Confederación Hidrográfica del Duero una solicitud de autorización de obras en un terreno de su propiedad situado en zona de policía de cauces, y en septiembre de 2025, la Confederación Hidrográfica resuelve autorizar a Doña Clara Hevia a construir una vivienda unifamiliar con garaje ubicada en dicha zona de policía de cauces de la margen derecha del río Tormes, en el término municipal de Barco de Ávila.\nCon posterioridad, en octubre de ese año, tras un ciclo de varias borrascas, el Agente Medioambiental del Organismo, encargado de la supervisión de esa zona, comprueba el estado de inundación de los terrenos y elabora un informe que pone de manifiesto la existencia de errores en el estudio hidrológico aportado en el expediente de autorización, concluyendo que la zona de futura construcción de la vivienda es inundable.\nTras recibir el informe, la Confederación Hidrográfica inicia un procedimiento para dejar sin efecto la autorización otorgada.\nEn relación con el supuesto planteado se formulan las siguientes preguntas:"
+  },
+  "caso-32": {
+   "id": "caso-32",
+   "titulo": "Ejercicio nº 24 - Fin de la vía administrativa (1)",
+   "texto": "Con carácter general, atendiendo a lo dispuesto en la Ley 39/2015, indique si los siguientes actos ponen, o no, fin a la vía administrativa:",
+   "corto": true
+  },
+  "caso-33": {
+   "id": "caso-33",
+   "titulo": "Ejercicio nº 25 - Fin de la vía administrativa (2)",
+   "texto": "Con carácter general, atendiendo a lo dispuesto en la Ley 39/2015, indique si los siguientes actos ponen, o no, fin a la vía administrativa:",
+   "corto": true
+  },
+  "caso-34": {
+   "id": "caso-34",
+   "titulo": "Ejercicio nº 26 - Recursos administrativos (1)",
+   "texto": "Atendiendo a lo dispuesto en la Ley 39/2015, señale qué recurso administrativo cabría interponer frente a los siguientes actos administrativos:",
+   "corto": true
+  },
+  "caso-38": {
+   "id": "caso-38",
+   "titulo": "Supuesto Práctico 4",
+   "texto": "D. Luis Vivas y D.ª Claudia Toro son propietarios, cada uno de ellos, de una finca colindante con el río Nela, afluente del Ebro, y cada uno pretende construir una pasarela de madera sobre el cauce de dicho río.\nCon fecha 1 de abril de 2025, el señor Vivas presentó, a través del registro electrónico del Ayuntamiento de Zaragoza, una solicitud dirigida a la Confederación Hidrográfica del Ebro, organismo autónomo adscrito al Ministerio para la Transición Ecológica y el Reto Demográfico, a fin de que le fuese concedida la preceptiva autorización administrativa.\nLa solicitud se dirigía al presidente de la Confederación Hidrográfica del Ebro, máximo órgano de dirección del organismo y competente para la tramitación y resolución del procedimiento. Dicha solicitud tuvo finalmente entrada en el registro electrónico de la Confederación Hidrográfica del Ebro el 8 de abril de 2025.\nEse mismo 8 de abril de 2025, D.ª Claudia Toro presentó su solicitud de autorización directamente en el registro electrónico del citado organismo.\nEl 22 de abril de 2025 se remitió a ambos interesados la comunicación prevista en el artículo 21.4 de la Ley 39/2015, con indicación de la fecha en que sus solicitudes habían sido recibidas por el órgano competente, del plazo máximo para resolver y notificar y de los efectos que pudiera producir el silencio administrativo.\nEl texto refundido de la Ley de Aguas, aprobado por el Real Decreto Legislativo 1/2001, de 20 de julio, establece que los procedimientos relativos a estas autorizaciones se rigen por la Ley 39/2015, de 1 de octubre, y fija un plazo máximo de seis meses para resolver y notificar.\nEl presidente de la Confederación Hidrográfica del Ebro, al considerar que ambos expedientes guardaban identidad sustancial, procedió de oficio a su acumulación. El 23 de mayo de 2025 se notificó el acuerdo de acumulación a los interesados.\nEl 14 de noviembre de 2025, D. Luis Vivas, al no haber recibido notificación de la Administración, considera que la autorización le ha sido concedida por silencio administrativo e inicia las obras de construcción de la pasarela sobre el cauce del río.\nPor el contrario, D.ª Claudia Toro considera desestimada su solicitud por silencio administrativo, por lo que, con fecha 8 de enero de 2026, presenta, a través del registro electrónico de la Confederación Hidrográfica del Ebro, un recurso administrativo contra el acto presunto. Sin embargo, al desconocer qué tipo de recurso debía interponer, no lo calificó jurídicamente.\nEn relación con el supuesto planteado, se formulan las siguientes preguntas:"
+  },
+  "caso-40": {
+   "id": "caso-40",
+   "titulo": "Ley 39 - Supuesto práctico (20 preguntas)",
+   "texto": "El pasado 5 de junio de 2026, la mercantil Bioseísmica del Norte, S.L. presentó en el registro electrónico de la Junta de Castilla y León una solicitud de autorización dirigida al Ministerio para la Transición Ecológica y el Reto Demográfico. Dicha solicitud tuvo entrada en el Registro Electrónico General de la Administración General del Estado el 11 de junio de 2026. La solicitud tenía por objeto la ejecución de una campaña de prospección sísmica en un paraje colindante con un espacio Red Natura 2000, actividad calificada como \"susceptible de provocar daños al medio ambiente\". El viernes 19 de junio de 2026, el Subdirector General de Evaluación Ambiental, órgano instructor del procedimiento, acordó iniciar la tramitación del mismo, informando a la mercantil interesada de que el plazo máximo para resolver y notificar era de ocho meses y de que la competencia para resolver corresponde al Director General de Calidad y Evaluación Ambiental, órgano jerárquicamente dependiente del Secretario de Estado de Medio Ambiente. Asimismo, examinada la documentación, la Subdirección General de Evaluación Ambiental apreció que la solicitud adolecía de defectos cuya subsanación resultaba necesaria para la continuación del procedimiento, por lo que requirió a la interesada para su corrección, concediéndole al efecto un plazo de quince días hábiles. En el marco de la instrucción, y atendiendo a la posible afección a valores ambientales del entorno, el órgano instructor consideró pertinente recabar informe del Consejo Asesor de Medio Ambiente, órgano colegiado de consulta y asesoramiento en materia ambiental. Con carácter previo a dictar resolución, el Subdirector General de Evaluación Ambiental acordó la práctica de actuaciones complementarias imprescindibles para la adecuada resolución del procedimiento. En relación con este procedimiento, se formulan las siguientes preguntas:"
+  },
+  "caso-43": {
+   "id": "caso-43",
+   "titulo": "Ley 39 + Contratos - Supuesto práctico (30 preguntas)",
+   "texto": "En el Ministerio de Juventud e Infancia se está tramitando un procedimiento administrativo iniciado a solicitud de don Bartolomé Flores, quien pretende obtener autorización para utilizar una sala del Departamento con el fin de celebrar unas jornadas sobre participación juvenil. La solicitud se presentó el lunes 14 de septiembre de 2026 en el registro del Ayuntamiento de Málaga y tuvo entrada en el registro electrónico de la Administración General del Estado el miércoles 16 de septiembre del mismo año. La normativa reguladora del procedimiento, que no fija plazo máximo para resolver, atribuye al Subdirector General de Gestión Económica la competencia para instruirlo y al Subsecretario de Juventud e Infancia la de resolverlo. Finalizado el trámite de audiencia y antes de redactarse la propuesta de resolución, el Subdirector General acuerda la realización de determinadas actuaciones complementarias que considera indispensables para resolver el procedimiento. Finalmente, el Subsecretario de Juventud e Infancia dicta resolución desestimando la solicitud del señor Flores. En materia de contratación pública, el Ministerio ha tramitado diversos expedientes. Uno de ellos se refiere a las obras de sustitución de diez ventanas del edificio principal, deterioradas con el transcurso del tiempo por su uso natural. El contrato, que se licitó con un presupuesto base de licitación de 84.700 euros y un valor estimado de 70.000 euros, establecía como criterios de adjudicación el precio y la ampliación del plazo de garantía, ambos cuantificables mediante la mera aplicación de fórmulas. Para su adjudicación, el órgano de contratación optó por la modalidad más ágil del procedimiento abierto aplicable en función del tipo de contrato y de su valor estimado. Finalmente, el contrato se adjudicó a Carpinterías del Sur, S.L., por un importe de 60.000 euros, IVA excluido. El plazo de ejecución se fijó en tres meses, iniciándose las obras el 4 de agosto de 2026 y previéndose su finalización para el 3 de noviembre. Durante su ejecución se constató la necesidad de sustituir otras tres ventanas deterioradas, no contempladas en el proyecto inicial, cuya sustitución se valoró en 18.000 euros, IVA excluido. El órgano de contratación estudió la posibilidad de incorporar estos trabajos mediante una modificación no prevista en el pliego de cláusulas administrativas particulares, al amparo del régimen de las modificaciones no sustanciales, si bien finalmente descartó su aprobación. Asimismo, se han adjudicado, a través del sistema estatal de contratación centralizada, dos contratos destinados al Ministerio: uno para el servicio de vigilancia y seguridad de sus dependencias administrativas situadas en el municipio de Madrid, con un valor estimado de 130.000 euros y criterios de adjudicación cuantificables mediante fórmulas, y otro de arrendamiento con opción de compra de un servidor informático. Ambos se tramitaron mediante licitaciones independientes, sin derivar de acuerdos marco ni de sistemas dinámicos de adquisición. En otro orden de cosas, el 24 de febrero de 2025, doña Amalia Cardona, funcionaria del Cuerpo General Administrativo del Estado destinada en la Subsecretaría de Cultura, sufrió una caída en el edificio de los servicios centrales del Ministerio de Juventud e Infancia, al que acudió para realizar una gestión particular, debido al mal estado de conservación de las escaleras. La caída le ocasionó una fractura de rótula por la que tuvo que ser atendida de urgencia. El alcance de las secuelas derivadas del accidente quedó definitivamente determinado por el servicio de salud el 15 de mayo de 2025. Posteriormente, el 16 de marzo de 2026, doña Amalia Cardona presentó de forma presencial su reclamación de responsabilidad patrimonial en la oficina de asistencia en materia de registros del Ministerio de Juventud e Infancia. Por último, el Instituto de la Juventud, organismo autónomo adscrito al Ministerio a través de la Secretaría de Estado de Juventud e Infancia, ha convocado, para el ejercicio 2026, ayudas destinadas a la realización de actividades financiadas por la Comisión Europea en el marco del programa «Erasmus+», capítulo de Juventud. Atendiendo a los datos obrantes en este supuesto, responda a las preguntas que se le formulan:"
+  },
+  "c06-comp": {
+   "id": "c06-comp",
+   "titulo": "Examen 5 · Competencia: delegación, avocación, encomienda, firma y suplencia (Ley 40/2015, arts. 8 a 14)",
+   "texto": "",
+   "clase": 6,
+   "orden": 1,
+   "corto": true,
+   "test": "Examen 5 · Competencia: delegación, avocación, encomienda, firma y suplencia (Ley 40/2015, arts. 8 a 14)"
+  },
+  "c06-sup5": {
+   "id": "c06-sup5",
+   "titulo": "Supuesto 5 · Comisión interministerial: órganos colegiados (Ley 40/2015, arts. 15 a 22)",
+   "texto": "En septiembre de 2024 se aprobó la norma de creación de la Comisión Interministerial de seguimiento del Plan de Acción por la Democracia, el cual se constituye como órgano colegiado interministerial adscrito al Ministerio de la Presidencia, Justicia y Relaciones con las Cortes.\nLa citada Comisión tiene atribuidas competencias de control de las actuaciones de otros órganos de la Administración General del Estado.\nDe acuerdo con el artículo 4 de su norma de creación, la Comisión estará presidida por la persona titular del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes, formando asimismo parte de ella:\na) La persona titular del Ministerio de Cultura, que ejercerá la vicepresidencia.\nb) La persona titular del Ministerio de Hacienda.\nc) La persona titular del Ministerio del Interior.\nd) La persona titular del Ministerio de Trabajo y Economía Social.\ne) La persona titular del Ministerio de Economía, Comercio y Empresa.\nf)  La persona titular del Ministerio para la Transformación Digital y de la Función Pública.\ng) La persona titular de la Secretaría de Estado de Comunicación.\nEjercerá la Secretaría de la Comisión la persona que designe la Presidencia de la Comisión, que participará con voz, pero sin voto, al no ostentar la condición de miembro de la misma.\nLa Comisión ajustará su funcionamiento a las normas generales de actuación de los órganos colegiados dispuestas en el título preliminar, capítulo II, sección 3.ª de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.\nAtendiendo al supuesto planteado, responda a las siguientes cuestiones que se le formulan:",
+   "clase": 6,
+   "orden": 2
+  },
+  "c06-mini3": {
+   "id": "c06-mini3",
+   "titulo": "Minisupuesto 3 · Abstención y recusación de un instructor (Ley 40/2015, arts. 23 y 24)",
+   "texto": "La señora María García López sufrió una caída en la sede de la Comandancia de la Guardia Civil de Sevilla debido al estado resbaladizo del suelo, que no se encontraba debidamente señalizado. Como consecuencia de ello, presentó una reclamación de responsabilidad patrimonial frente a la Administración solicitando la correspondiente indemnización.\nPara sorpresa de María, el instructor designado fue Juan Pérez Martín, con quien había mantenido una relación sentimental años atrás y respecto del cual consideraba que existía una enemistad manifiesta. Por este motivo solicitó formalmente su recusación al entender que dicha circunstancia podía comprometer su imparcialidad.\nRecibida la recusación, la Administración dio traslado al instructor para que manifestara si concurría la causa alegada. Juan negó la existencia de enemistad manifiesta y afirmó que su relación personal no afectaría a su imparcialidad, por lo que la Administración acordó mantenerlo como instructor del procedimiento.\nEn relación con el supuesto planteado, responda a las siguientes cuestiones:",
+   "clase": 6,
+   "orden": 3
+  },
+  "c06-ex6": {
+   "id": "c06-ex6",
+   "titulo": "Examen 6 · Repaso de la Ley 39/2015 (arts. 1 a 125)",
+   "texto": "",
+   "clase": 6,
+   "orden": 4,
+   "corto": true,
+   "test": "Examen 6 · Repaso de la Ley 39/2015 (arts. 1 a 125)"
+  },
+  "c06-sup6": {
+   "id": "c06-sup6",
+   "titulo": "Supuesto 6 · Concesión en costas: plazos, silencio y recursos (Ley 39/2015, arts. 21 a 24 y 112 a 124)",
+   "texto": "Con fecha 20 de octubre de 2025, la empresa Ned España Distribución Gas, S.A.U. presentó, a través del Registro Electrónico General de la Administración General del Estado, una solicitud dirigida a la Demarcación de Costas en Asturias del Ministerio para la Transición Ecológica y el Reto Demográfico, para obtener una concesión de ocupación del dominio público marítimo-terrestre para el proyecto «Gasificación del término municipal de Coaña».\nEl 17 de noviembre de 2025, esta Demarcación dictó acuerdo por el que se inicia la tramitación del expediente, informando asimismo a la empresa de que el plazo máximo para resolver y notificar el expediente era de seis meses y la competencia para resolver correspondía a la Directora General de la Costa y el Mar, órgano jerárquicamente dependiente de la Ministra.\nEn relación con el expediente de concesión de ocupación del dominio público marítimo-terrestre para el proyecto «Gasificación del término municipal de Coaña», se formulan las siguientes preguntas:",
+   "clase": 6,
+   "orden": 5
+  },
+  "c07-rp39": {
+   "id": "c07-rp39",
+   "titulo": "Examen 7 · Responsabilidad patrimonial: el procedimiento (Ley 39/2015, arts. 65, 67, 81, 86, 91 y 92)",
+   "texto": "",
+   "clase": 7,
+   "orden": 1,
+   "corto": true,
+   "test": "Examen 7 · Responsabilidad patrimonial: el procedimiento (Ley 39/2015, arts. 65, 67, 81, 86, 91 y 92)"
+  },
+  "c07-rp40": {
+   "id": "c07-rp40",
+   "titulo": "Examen 8 · Responsabilidad patrimonial: principios, indemnización y empleados públicos (Ley 40/2015, arts. 32 a 37)",
+   "texto": "",
+   "clase": 7,
+   "orden": 2,
+   "corto": true,
+   "test": "Examen 8 · Responsabilidad patrimonial: principios, indemnización y empleados públicos (Ley 40/2015, arts. 32 a 37)"
+  },
+  "c07-sup7": {
+   "id": "c07-sup7",
+   "titulo": "Supuesto 7 · Tres reclamaciones en Sanidad: prescripción, representación, plazos y dictamen (Ley 39/2015 y Ley 40/2015, arts. 34 y 36)",
+   "texto": "Tras superar las pruebas selectivas de acceso al Cuerpo General Administrativo de la Administración General del Estado, Álvaro Sampedro Varela fue nombrado funcionario de carrera del Subgrupo C1, obteniendo destino en la Secretaría General Técnica del Ministerio de Sanidad, donde se tramitan, entre otros, los siguientes procedimientos administrativos de responsabilidad patrimonial:\nProcedimiento administrativo nº 1.\nEl 18 de julio de 2024, D. Sergio Mena sufrió un accidente en el edificio de la Secretaría de Estado de Sanidad, al tropezar con una baldosa suelta sin señalizar en una zona de paso. Sufrió lesiones que requirieron tratamiento médico hasta el 2 de septiembre de 2024, fecha en la que recibió el alta médica por curación.\nEl 29 de agosto de 2025, Dª Teresa Lobo Santacruz, abogada colegiada, actuando en representación del señor Mena, presentó reclamación de responsabilidad patrimonial en el registro electrónico del Ayuntamiento de Majadahonda. La reclamación tuvo entrada en el Registro Electrónico General de la Administración General del Estado el 4 de septiembre de 2025. El importe reclamado ascendía a 35.000 euros.\nTramitado el procedimiento, el Secretario de Estado de Sanidad dictó resolución administrativa desestimatoria, que fue puesta a disposición en la dirección electrónica habilitada única (DEHú) asociada a la señora Lobo Santacruz el 3 de marzo de 2026 (martes), accediendo a su contenido el 13 de marzo de 2026 (viernes).\nProcedimiento administrativo nº 2.\nEl 9 de abril de 2024, D. Pablo Rojas Martín acudió a la Unidad Departamental de Información Administrativa del Ministerio de Sanidad para solicitar información sobre trámites sanitarios previos a un viaje a Tailandia. Mientras realizaba la consulta, colocó su teléfono móvil sobre el mostrador de atención para consultar la documentación del viaje. En ese momento, una ordenanza del edificio, al desplazar una mesa auxiliar para reorganizar la sala, golpeó el mostrador y el teléfono cayó al suelo, rompiéndose.\nEl 2 de abril de 2025, D. Pablo Rojas presentó reclamación de responsabilidad patrimonial por importe de 689,90 euros en la Oficina de Asistencia en Materia de Registro del Ministerio de Sanidad.\nProcedimiento administrativo nº 3.\nEl 12 de febrero de 2025, Dª Lucía Serrano Vidal acudió a un Centro de Vacunación Internacional del Ministerio de Sanidad para recibir la vacunación indicada en su consulta previa al viaje. En el acto de administración, por una confusión en la identificación de dos viales colocados conjuntamente en la mesa de preparación, se le administró por error un preparado distinto del previsto.\nComo consecuencia, la interesada presentó una reacción adversa que requirió asistencia médica, recibiendo el alta por curación el 18 de febrero de 2025. Tras el parte interno emitido por el propio servicio de Sanidad Exterior, la Secretaría General Técnica del Ministerio de Sanidad acordó el inicio de oficio de un procedimiento de responsabilidad patrimonial el 3 de marzo de 2025, notificándolo a la interesada.\nEn relación con el supuesto planteado se formulan las siguientes preguntas:",
+   "clase": 7,
+   "orden": 3
+  },
+  "c07-sup8": {
+   "id": "c07-sup8",
+   "titulo": "Supuesto 8 · Oficina de asistencia en registro: presentación, notificación y medidas provisionales (Ley 39/2015, arts. 14 a 24, 41 a 43, 56 y 66 a 68)",
+   "texto": "D. Marcos Valverde Pardo, funcionario del Cuerpo General Administrativo de la Administración General del Estado, ha obtenido destino como Jefe de Negociado en la Oficina de Asistencia en Materia de Registro (OAMR) del Ministerio para la Transformación Digital y de la Función Pública, en Madrid. El martes 8 de abril de 2025, durante su jornada en la OAMR, comparecen varias personas para presentar escritos y recibir orientación, cada una con una casuística diferente:\n1. D. Víctor Alcaraz Lázaro, actuando en nombre y representación de “Escena Ribereña, S.L.”, comparece en la OAMR para presentar en soporte papel una solicitud dirigida a la Confederación Hidrográfica del Duero, interesando autorización para instalar durante dos semanas una estructura desmontable para un evento cultural en la margen del río Pisuerga, ocupando parte del cauce y su ribera inmediata. En el escrito se hace constar la inminencia del evento y se solicita la tramitación de urgencia, interesando asimismo que se indique el plazo máximo para resolver y notificar y el efecto de la falta de resolución en plazo.\n2. Dª Natalia Vergara Mena comparece en la OAMR para presentar, en nombre de su hijo Hugo Vergara (16 años), un escrito dirigido al Ministerio de Cultura solicitando la inscripción de Hugo en un programa educativo para jóvenes organizado por un museo estatal, consistente en varias sesiones presenciales durante el mes siguiente. Natalia pregunta si Hugo podría firmar y presentar el escrito por sí mismo o si debe hacerlo ella como representante.\n3. D. Xoán Soutelo Ribeiro, autónomo y residente en A Coruña, comparece en la Oficina de Asistencia en Materia de Registro para presentar un escrito de subsanación en un procedimiento administrativo tramitado por la Dirección Territorial de Comercio de Galicia, adscrita al Ministerio de Economía, Comercio y Empresa, con sede en Vigo.\nAl presentar la solicitud que dio lugar al procedimiento, Xoán indicó su domicilio como lugar para la práctica de las notificaciones, sin optar por recibirlas por medios electrónicos. Asimismo, facilitó una dirección de correo electrónico. El 8 de marzo de 2025 recibió un aviso indicándole que desde ese mismo día se encontraba a su disposición en la DEHú una notificación. Sin embargo, Xoán no accedió a su contenido hasta el día 2 de abril de 2025, comprobando entonces que se trataba de un requerimiento de subsanación en el que se le concedía un plazo de diez días.\n4. D. Ernesto Varela Souto comparece como representante de “Voltix Movilidad, S.L.”. La empresa comercializa patinetes eléctricos y, tras varias incidencias comunicadas por distintos servicios de consumo, la Administración apreció indicios de un posible riesgo inmediato para la seguridad de los usuarios, por lo que adoptó una medida provisional consistente en la retirada cautelar del mercado de un lote concreto de productos, mediante un acto dictado el martes 4 de marzo de 2025, que fue notificado ese mismo día por medios no electrónicos, mediante entrega directa por un empleado público de la Administración notificante.\nPosteriormente, a resultas de las actuaciones practicadas, el martes 25 de marzo de 2025, el Director General de Consumo, jerárquicamente dependiente del Secretario General de Consumo y Juego, dictó acuerdo de iniciación de un procedimiento sancionador contra “Voltix Movilidad, S.L.”, confirmando las medidas provisionales adoptadas.\nResponda a las siguientes cuestiones que se le plantean:",
+   "clase": 7,
+   "orden": 4
+  },
+  "c07-mini4": {
+   "id": "c07-mini4",
+   "titulo": "Minisupuesto 4 · Responsabilidad patrimonial: dictamen, plazo, indemnización y recurso (Ley 39/2015, arts. 81, 91 y 114; Ley 40/2015, art. 34)",
+   "texto": "En la AEMET se encuentran en un proceso de gestión de una mudanza por cambio de sede que afecta a una de sus delegaciones territoriales, que se desplazará a otra localidad.\nDurante el proceso de la obra, una persona que caminaba por la calle tuvo daños físicos por un accidente y responsabilizó del mismo a la AEMET. Como consecuencia, a solicitud de interesado se inició un expediente de responsabilidad patrimonial de la Administración pública.\nResponda a las siguientes cuestiones que se le plantean:",
+   "clase": 7,
+   "orden": 5
+  },
+  "c08-sa39": {
+   "id": "c08-sa39",
+   "titulo": "Examen 9 · Potestad sancionadora: el procedimiento (Ley 39/2015, arts. 55, 56, 62 a 64, 77, 85, 89, 90 y 95)",
+   "texto": "",
+   "clase": 8,
+   "orden": 1,
+   "corto": true,
+   "test": "Examen 9 · Potestad sancionadora: el procedimiento (Ley 39/2015, arts. 55, 56, 62 a 64, 77, 85, 89, 90 y 95)"
+  },
+  "c08-sa40": {
+   "id": "c08-sa40",
+   "titulo": "Examen 10 · Potestad sancionadora: los principios (Ley 40/2015, arts. 25 a 31)",
+   "texto": "",
+   "clase": 8,
+   "orden": 2,
+   "corto": true,
+   "test": "Examen 10 · Potestad sancionadora: los principios (Ley 40/2015, arts. 25 a 31)"
+  },
+  "c08-sup9": {
+   "id": "c08-sup9",
+   "titulo": "Supuesto 9 · Concursos de pesca sin autorización: de la denuncia a la prescripción (Ley 39/2015 y Ley 40/2015)",
+   "texto": "La Dirección General de Pesca del Ministerio de Agricultura, Pesca y Alimentación ha incoado un procedimiento sancionador contra Pececitos S.L. y la asociación de pescadores \"Litoral\", por organizar concursos de pesca de recreo sin autorización administrativa.\nDicho procedimiento se inició con posterioridad a una denuncia presentada por la asociación de pescadores \"Litoral\", en la que invocó un perjuicio en el patrimonio de las Administraciones Públicas.\nLa asociación de pescadores \"Litoral\" incluyó junto a su denuncia elementos de prueba que aportaron un valor añadido significativo respecto de aquellos de los que ya disponía la Administración. Además, “Litoral” reconoció haber participado, junto a Pececitos S.L., en la organización de los concursos de pesca, si bien ha quedado acreditado que ha cesado en su participación en la infracción, que no ha destruido elementos de prueba relacionados con lo hechos denunciados y que, además, ha reparado el perjuicio causado.\nCon fecha 2 de julio de 2025 se dictó acuerdo de iniciación, notificado el 4 de julio a los presuntos infractores a través de la Dirección Electrónica Habilitada única, por la presunta comisión de una infracción tipificada en la Ley 3/2001, de 26 de marzo, de Pesca Marítima del Estado. En el acuerdo de incoación, la infracción fue calificada como grave.\nConforme a la normativa aplicable, el órgano competente para resolver el procedimiento es el titular de la Secretaría de Estado de Pesca. La norma aplicable determina que la comisión de esta infracción puede conllevar la imposición de sanciones de carácter no pecuniario.\nCon fecha 1 de septiembre de 2025, el instructor formuló propuesta de resolución, en la que calificó la infracción como grave y propuso la imposición de una sanción pecuniaria por importe de 30.000 euros y una inhabilitación para ejercer actividades pesqueras durante seis meses. La propuesta fue notificada a los interesados.\nFinalmente, el Secretario de Estado de Pesca dictó resolución de fecha 24 de septiembre de 2025, calificando la infracción como muy grave e imponiendo a cada infractor una sanción de 60.001 euros e inhabilitación para el ejercicio de actividades pesqueras durante tres años.\nLa resolución se puso a disposición de los interesados en la Dirección Electrónica Habilitada única el 26 de septiembre de 2025. Pececitos S.L. accedió a su contenido el 5 de octubre de 2025.\nPor otro lado, la Secretaría General Técnica del Ministerio ha iniciado la tramitación de un proyecto de Orden Ministerial, en el cual se tipifican nuevas infracciones administrativas en materia de pesca exterior. La citada Orden será aprobada por el Secretario de Estado de Pesca, por delegación del Ministro de Agricultura, Pesca y Alimentación.\nEn relación con el supuesto planteado se formulan las siguientes preguntas:",
+   "clase": 8,
+   "orden": 3
+  },
+  "c08-sup10": {
+   "id": "c08-sup10",
+   "titulo": "Supuesto 10 · Vertidos en el Guadarrama: actuaciones previas, medidas provisionales y resolución (Ley 39/2015 y Ley 40/2015)",
+   "texto": "D. Ramón Chiva Torres, mediante escrito dirigido a la Confederación Hidrográfica del Tajo, Organismo Autónomo adscrito al Ministerio para la Transición Ecológica y el Reto Demográfico, reconoció haber realizado vertidos ilegales en el cauce del Río Guadarrama, junto a la Comunidad de Bienes “Hermanos Torres C.B.”, entidad sin personalidad jurídica constituida por sus dos primos hermanos.\nLos hechos relatados constituyen una infracción tipificada en el Real Decreto Legislativo 1/2001, de 20 de julio, por el que se aprueba el texto refundido de la Ley de Aguas, por lo que la Confederación Hidrográfica decidió abrir un periodo de actuaciones previas con el fin de conocer las circunstancias del caso concreto y la conveniencia o no de iniciar un procedimiento sancionador.\nLa competencia para iniciar y resolver un procedimiento sancionador en materia de aguas se atribuye al Presidente de la Confederación, mientras que la instrucción del procedimiento corresponde al Comisario de Aguas, órgano jerárquicamente dependiente de aquél.\nIgualmente, con carácter previo a la incoación del procedimiento sancionador, se acordó, de forma motivada, la adopción de una medida provisional consistente en el cierre temporal de las instalaciones de la Comunidad de Bienes “Hermanos Torres C.B.”.\nCon fecha 10 de marzo de 2026, el Presidente de la Confederación, máximo órgano de dirección unipersonal, dictó acuerdo de iniciación del procedimiento sancionador por la presunta comisión de una infracción, inicialmente calificada como muy grave, por la que los presuntos responsables podrían ser sancionados con multa de 500.000,01 a 1.000.000 de euros cada uno de ellos.\nDicho acuerdo, que confirmaba la medida provisional impuesta, fue notificado a los interesados por medios electrónicos el 15 de marzo, si bien, no se practicó aviso de su puesta a disposición, a pesar de que la Administración disponía de los datos de contacto electrónico de los presuntos infractores.\nEn la fase la instrucción se practicó, entre otras, prueba consistente en la emisión de informe de la Oficina de Planificación Hidrológica de la Confederación Hidrográfica del Tajo, la cual determinó el carácter contaminante de los vertidos emitidos en el Río Guadarrama.\nInstruido el procedimiento, el Comisario de Aguas formuló una propuesta de resolución en la que calificó la infracción como muy grave. La propuesta fue notificada a los interesados, concediéndoles un plazo de quince días para formular alegaciones.\nFinalmente, el 5 de junio de 2026, el Presidente de la Confederación Hidrográfica dictó resolución sancionadora, en la que calificó como grave la infracción cometida e impuso sendas multas a la \"Comunidad de Bienes Hermanos Torres C.B.\" y al señor Chiva Torres, por importe de 250.000 euros cada una de ellas. La resolución sancionadora se notificó a los interesados con fecha 9 de junio.\nEn relación con el supuesto planteado, se formulan las siguientes preguntas:",
+   "clase": 8,
+   "orden": 4
+  },
+  "c09-jcateo": {
+   "id": "c09-jcateo",
+   "titulo": "Examen 11 · Jurisdicción contencioso-administrativa: ámbito, partes, proceso y ejecución (LJCA, arts. 1 a 115)",
+   "texto": "",
+   "clase": 9,
+   "orden": 1,
+   "corto": true,
+   "test": "Examen 11 · Jurisdicción contencioso-administrativa: ámbito, partes, proceso y ejecución (LJCA, arts. 1 a 115)"
+  },
+  "c09-comp1": {
+   "id": "c09-comp1",
+   "titulo": "Examen 12 · Competencias de los órganos judiciales (1): Juzgados, TSJ, Audiencia Nacional y Supremo (LJCA, arts. 8 a 12)",
+   "texto": "",
+   "clase": 9,
+   "orden": 2,
+   "corto": true,
+   "test": "Examen 12 · Competencias de los órganos judiciales (1): Juzgados, TSJ, Audiencia Nacional y Supremo (LJCA, arts. 8 a 12)"
+  },
+  "c09-comp2": {
+   "id": "c09-comp2",
+   "titulo": "Examen 13 · Competencias de los órganos judiciales (2): Juzgados, TSJ, Audiencia Nacional y Supremo (LJCA, arts. 8 a 12)",
+   "texto": "",
+   "clase": 9,
+   "orden": 3,
+   "corto": true,
+   "test": "Examen 13 · Competencias de los órganos judiciales (2): Juzgados, TSJ, Audiencia Nacional y Supremo (LJCA, arts. 8 a 12)"
+  },
+  "c09-comp3": {
+   "id": "c09-comp3",
+   "titulo": "Examen 14 · Competencias de los órganos judiciales (3): Juzgados, TSJ, Audiencia Nacional y Supremo (LJCA, arts. 8 a 12)",
+   "texto": "",
+   "clase": 9,
+   "orden": 4,
+   "corto": true,
+   "test": "Examen 14 · Competencias de los órganos judiciales (3): Juzgados, TSJ, Audiencia Nacional y Supremo (LJCA, arts. 8 a 12)"
+  },
+  "c09-sup11": {
+   "id": "c09-sup11",
+   "titulo": "Supuesto 11 · Caída en el Ministerio de Defensa: reclamación de responsabilidad y recurso contencioso (Ley 39/2015 y LJCA, arts. 44 a 106)",
+   "texto": "Aniceto Ramírez de la Hoz, funcionario de carrera del Cuerpo General Administrativo de la Administración General del Estado, con destino definitivo en la Secretaría de Estado de Defensa, sufrió una caída el día 9 de noviembre de 2024 en las instalaciones del Ministerio de Defensa, concretamente en el edificio de acceso a la citada Secretaría de Estado.\nSegún el parte médico y el informe del servicio de prevención de riesgos laborales, el accidente se produjo al tropezar con una loseta rota que sobresalía varios centímetros sobre el nivel del suelo en una zona de paso habitual para el personal.\nComo consecuencia de la caída, Aniceto sufrió una fractura en el cúbito izquierdo, así como diversas contusiones, que le mantuvieron de baja hasta el 4 de enero de 2025, fecha en la que recibió el alta médica por curación.\nComo consecuencia de estos hechos, el pasado 5 de marzo de 2025, Aniceto presentó en la oficina de asistencia en materia de registros del Ministerio de Defensa reclamación en vía administrativa solicitando una indemnización de 38.000 euros en concepto de responsabilidad patrimonial de la Administración.\nDicha reclamación fue desestimada por silencio administrativo, por lo que Aniceto interpuso recurso contencioso-administrativo el día 7 de enero de 2026.\nEn relación con el supuesto planteado se formulan las siguientes preguntas:",
+   "clase": 9,
+   "orden": 5
+  },
+  "c09-sup12": {
+   "id": "c09-sup12",
+   "titulo": "Supuesto 12 · Beca concedida por órgano sin competencia: lesividad y recurso de lesividad (Ley 39/2015, arts. 107 y 109; LJCA, arts. 45 a 49)",
+   "texto": "El 12 de marzo de 2024, el Director General del Libro dictó resolución administrativa por la que concedió una beca de investigación en materia de promoción de la lectura a doña Luisa Carrasco, desestimando las solicitudes presentadas por el resto de investigadores y expresando los recursos procedentes contra la misma. El importe de la beca, según dicha resolución, se fijó en 50.000 euros.\nEn la resolución administrativa, publicada en el BOE de 14 de marzo de 2024, se hizo constar que el Director General del Libro actuaba por delegación de la Ministra de Cultura, a pesar de que antes de la publicación de la convocatoria de las subvenciones dicha delegación había sido revocada por Orden de la Ministra, la cual fue objeto de publicación en el BOE.\nEl 14 de noviembre, la señora Carrasco presentó escrito en el registro electrónico de la Administración General del Estado solicitando la rectificación de un error en la cuantía de la beca, puesto que el importe que solicitó y justificó ascendía a 5.000 euros.\nCon motivo de la tramitación de la solicitud presentada por la señora Carrasco, la Administración advirtió el vicio de incompetencia de la resolución dictada por el Director General, órgano jerárquicamente dependiente de la Ministra.\nPor este motivo, el 16 de agosto de 2025 se inicia de oficio la revisión del acto dictado por el Director General y, previa audiencia a los interesados, el órgano competente, con fecha 16 de enero de 2026, lo declara lesivo para el interés público, procediéndose, acto seguido, a su impugnación ante el orden jurisdiccional contencioso-administrativo.\nDoña Luisa Carrasco se personó en el proceso judicial, alegando, por un lado, que la resolución administrativa debió ser convalidada y, por otro, que la Administración no recabó Dictamen del Consejo de Estado, previo a la declaración de lesividad.\nPor otra parte, en la Secretaría General Técnica del Ministerio se recibe una solicitud de inicio de un procedimiento de responsabilidad patrimonial, debido al daño ocasionado por la anulación de un acto en vía administrativa.\nEn relación con el supuesto planteado se formulan las siguientes preguntas:",
+   "clase": 9,
+   "orden": 6
+  },
+  "c09-mini5": {
+   "id": "c09-mini5",
+   "titulo": "Mini supuesto 5 · Vertido al Guadarrama: denuncia, notificación y recursos (Ley 39/2015, arts. 62, 63, 90 y 114)",
+   "texto": "Con ocasión de un vertido de aguas residuales al cauce del río Guadarrama, y como consecuencia de una denuncia formulada por José Antonio Gómez Gómez, la Confederación Hidrográfica del Tajo incoó con fecha 20 de enero de 2026 un expediente sancionador contra Curtidos Toledo S.A., con domicilio social en Madrid.\nLa denuncia del señor Gómez tuvo entrada en el Registro electrónico de la Confederación Hidrográfica el 15 de enero de 2026, mientras que el acuerdo de iniciación se notificó a la expedientada el 22 de enero. La normativa reguladora del procedimiento, que no fija el plazo máximo para resolver, otorga la competencia para dictar resolución al Presidente de la Confederación, máximo órgano de dirección del organismo.\nCon fecha 16 de abril de 2026, el presidente de la Confederación Hidrográfica dictó la resolución que puso fin al procedimiento sancionador, cuyo texto íntegro se puso a disposición de la interesada en la Dirección Electrónica Habilitada Única el 20 de abril de 2026. Finalmente, el representante de Curtidos Toledo S.A. accedió a su contenido el 24 de abril de 2026.\nEn relación con el supuesto planteado se formulan las siguientes preguntas:",
+   "clase": 9,
+   "orden": 7
+  },
+  "c09-mini6": {
+   "id": "c09-mini6",
+   "titulo": "Mini supuesto 6 · Deslinde de costa: interesados, caducidad y notificaciones (Ley 39/2015, arts. 4, 21, 40 a 43 y 124)",
+   "texto": "Con fecha 16 de febrero de 2026, la Ministra para la Transición Ecológica dictó resolución administrativa por la que se aprueba el deslinde del tramo de costa comprendido entre la playa de Los Peligros y el límite del término municipal de Camargo (Cantabria).\nEl procedimiento de deslinde fue iniciado de oficio mediante acuerdo de iniciación de fecha 23 de febrero de 2024, el cual fue notificado el 26 de febrero de 2024 a los propietarios de las fincas colindantes, dada su condición de titulares de derechos que podrían resultar afectados por la decisión que en el mismo se adopte.\nEl deslinde del dominio público marítimo-terrestre es un procedimiento administrativo que regula la Ley 22/1988, de Costas, a través del cual se identifica y se separa la zona que forma parte del dominio público de la colindante perteneciente a otros propietarios. De acuerdo con la Ley de Costas, el plazo para notificar la resolución de los procedimientos de deslinde es de 24 meses.\nCon fecha 27 de febrero de 2026 se notificó por medios no electrónicos a D. Marcos Bravo, propietario de una finca colindante, la resolución por la que se aprueba el deslinde; no obstante, el señor Bravo ya conocía el contenido de la resolución, pues el sábado 21 de febrero de 2026 había accedido a su contenido, de forma voluntaria, a través de la Dirección Electrónica Habilitada Única.\nPor su parte, el viernes 20 de febrero de 2026, a las 14:00 horas, se realizó el primer intento de notificación de la resolución de deslinde a doña Laura Roldán, otra de las interesadas en el procedimiento, si bien no fue posible su práctica por encontrarse esta ausente en su domicilio (lugar indicado a efecto de notificaciones); por ello, se realizó un nuevo intento el 25 de febrero a las 19:00 horas, haciéndose entrega de la notificación a doña Laura.\nEn relación con el supuesto planteado se formulan las siguientes preguntas:",
+   "clase": 9,
+   "orden": 8
+  },
+  "c09-mini7": {
+   "id": "c09-mini7",
+   "titulo": "Mini supuesto 7 · Autorización de investigación energética: plazos, silencio y recursos (Ley 39/2015, arts. 21, 24, 57, 82 a 87 y 121)",
+   "texto": "Alonso Rodríguez, actuando en nombre de Investigaciones Aplicadas, S.L., presentó el 15 de enero de 2026, en el Registro Electrónico General de la Junta de Andalucía, solicitud de autorización para desarrollar actividades de investigación en materia energética. \nLa actividad objeto de autorización no supone transferir al solicitante facultades relativas al dominio público o al servicio público ni implica el ejercicio de actividades que pudieran dañar el medio ambiente.\nLa competencia para tramitar el procedimiento corresponde a la Secretaría General Técnica del Ministerio de Ciencia e Innovación y Universidades, mientras que la competencia para resolver está atribuida a la Dirección General de Planificación, órgano jerárquicamente dependiente de la Secretaría de Estado de Ciencia, Innovación y Universidades.\nLa normativa reguladora del procedimiento, el Real Decreto 847/2022, de 14 de septiembre, por el que se desarrolla la Ley del Sector Energético, establece el plazo máximo que, conforme a la Ley 39/2015, puede fijar una disposición de esta naturaleza para resolver y notificar la resolución. \nLa solicitud de autorización tuvo entrada en el Registro Electrónico General de la Administración General del Estado el 20 de marzo de 2026, si bien su tramitación no se inició hasta el día 31 de dicho mes.\nEn relación con el supuesto planteado se formulan las siguientes preguntas:",
+   "clase": 9,
+   "orden": 9
+  },
+  "c10-e1": {
+   "id": "c10-e1",
+   "titulo": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)",
+   "texto": "",
+   "clase": 10,
+   "orden": 1,
+   "corto": true,
+   "test": "Ejercicio 1 · Convenios entre Administraciones: tipos, tramitación, duración y extinción (Ley 40/2015, arts. 47 a 53)"
+  },
+  "c10-e2": {
+   "id": "c10-e2",
+   "titulo": "Ejercicio 2 · Sector público institucional estatal: quién es quién (Ley 40/2015, arts. 84 a 137)",
+   "texto": "",
+   "clase": 10,
+   "orden": 2,
+   "corto": true,
+   "test": "Ejercicio 2 · Sector público institucional estatal: quién es quién (Ley 40/2015, arts. 84 a 137)"
+  },
+  "c10-e3": {
+   "id": "c10-e3",
+   "titulo": "Ejercicio 3 · Sector público institucional estatal: cómo se crea, transforma o fusiona cada entidad (Ley 40/2015, arts. 87 a 137)",
+   "texto": "",
+   "clase": 10,
+   "orden": 3,
+   "corto": true,
+   "test": "Ejercicio 3 · Sector público institucional estatal: cómo se crea, transforma o fusiona cada entidad (Ley 40/2015, arts. 87 a 137)"
+  },
+  "c10-e4": {
+   "id": "c10-e4",
+   "titulo": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)",
+   "texto": "",
+   "clase": 10,
+   "orden": 4,
+   "corto": true,
+   "test": "Ejercicio 4 · Sector público institucional estatal: verdadero o falso (Ley 40/2015, arts. 82 a 137)"
+  },
+  "c10-e5": {
+   "id": "c10-e5",
+   "titulo": "Ejercicio 5 · Colaboración o cooperación entre Administraciones (Ley 40/2015, arts. 142 y 144)",
+   "texto": "",
+   "clase": 10,
+   "orden": 5,
+   "corto": true,
+   "test": "Ejercicio 5 · Colaboración o cooperación entre Administraciones (Ley 40/2015, arts. 142 y 144)"
+  },
+  "c10-e6": {
+   "id": "c10-e6",
+   "titulo": "Ejercicio 6 · Órganos de cooperación: multilaterales o bilaterales, generales o sectoriales (Ley 40/2015, arts. 146 a 154)",
+   "texto": "Señala dos respuestas correctas seleccionando entre si el órgano es: Multilateral o Bilateral; Ámbito General o Sectorial.",
+   "clase": 10,
+   "orden": 6
+  },
+  "c10-sup13": {
+   "id": "c10-sup13",
+   "titulo": "Supuesto 13 · Acuerdo entre el INAP y la Oficina de Patentes y Marcas: un convenio paso a paso (Ley 40/2015, arts. 47 a 53)",
+   "texto": "Se firma un acuerdo con efectos jurídicos entre el Instituto Nacional de Administración Pública (INAP) y la Oficina Española de Patentes y Marcas Organismo Autónomo para la cesión de uso de los servicios de la plataforma de formación basada en Moodle del INAP.\nTeniendo como fin común impulsar procesos de enseñanza y aprendizaje que contribuyan a dotar a las Administraciones públicas de personas competentes.\nDicho acuerdo fue firmado el 6 de mayo de 2026 entre la directora del INAP y el presidente de la Oficina Española de Patentes y Marcas O.A.\nSe inscribió en el Registro Electrónico Estatal de Órganos e Instrumentos de Cooperación del Sector Público Estatal, en el plazo de 5 días hábiles desde su formalización, con fecha 13 de mayo de 2026.\nPublicándose en el BOE con fecha 20 de mayo de 2026, en el plazo de 10 días hábiles desde su formalización. La duración se ha establecido en 4 años.\nSe establecen unos compromisos económicos de 550.000 euros.",
+   "clase": 10,
+   "orden": 7
+  },
+  "c10-sup14": {
+   "id": "c10-sup14",
+   "titulo": "Supuesto 14 · Reorganización de entidades y coordinación digital: sector público institucional y relaciones interadministrativas (Ley 40/2015, arts. 84 a 154)",
+   "texto": "En el Ministerio de Política Territorial y Administración Pública se ha puesto en marcha un programa destinado a mejorar la coordinación entre las distintas Administraciones Públicas en materia de servicios públicos digitales.\nPara desarrollar determinadas actuaciones, se plantea la reorganización de varias entidades del sector público institucional estatal.\nEn primer lugar, se propone que un organismo autónomo estatal pase a ser Agencia Estatal para mejorar la coordinación de sus actividades con las políticas desarrolladas por dicho departamento.\nAsimismo, se estudia la posibilidad de que una entidad pública empresarial que desarrolla actividades susceptibles de contraprestación económica modifique parte de su actividad para adaptarse a las nuevas necesidades del sector público.\nParalelamente, se plantea la creación de una fundación del sector público estatal destinada a promover proyectos de investigación y colaboración entre universidades, Administraciones Públicas y empresas. \nPor otra parte, el Ministerio participa en un consorcio junto con varias Comunidades Autónomas y entidades locales para desarrollar conjuntamente un sistema de intercambio de información administrativa.\nEn relación con las actuaciones de coordinación territorial, se convoca una Conferencia Sectorial de Transformación Digital, en la que participan representantes de la Administración General del Estado y de las Comunidades Autónomas.\nFinalmente, varias Administraciones manifiestan su intención de establecer mecanismos permanentes de colaboración para intercambiar información y facilitar el ejercicio de sus respectivas competencias.\nA la vista de la situación descrita, y de acuerdo con la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, conteste a las siguientes preguntas.",
+   "clase": 10,
+   "orden": 8
+  },
+  "c11-i1": {
+   "id": "c11-i1",
+   "titulo": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "texto": "",
+   "clase": 11,
+   "orden": 1,
+   "corto": true,
+   "test": "Ejercicio 7 · Igualdad, violencia de género, dependencia y discapacidad: señalar la afirmación correcta o incorrecta (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)"
+  },
+  "c11-i2": {
+   "id": "c11-i2",
+   "titulo": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)",
+   "texto": "",
+   "clase": 11,
+   "orden": 2,
+   "corto": true,
+   "test": "Ejercicio 8 · Definiciones de igualdad, dependencia, discapacidad, discriminación y diversidad sexual (LO 3/2007 arts. 6 y 7, Ley 39/2006 arts. 2 y 26, RDL 1/2013 art. 2, Ley 15/2022 art. 6, Ley 4/2023 art. 3)"
+  },
+  "c11-sup15": {
+   "id": "c11-sup15",
+   "titulo": "Supuesto 15 · Igualdad y violencia de género en una Subdirección General de Derechos Sociales e Igualdad (LO 3/2007, LO 1/2004, Ley 15/2022, RDL 1/2013, Ley 39/2006)",
+   "texto": "En la Subdirección General de Derechos Sociales e Igualdad se están desarrollando diversas actuaciones destinadas a garantizar la igualdad de trato y de oportunidades.\nDurante la tramitación, D.ª Maite García Gómez, funcionaria del departamento, comunica que considera que ha sufrido un trato desfavorable tras reincorporarse después de su embarazo, ya que le han reincorporado a un puesto peor que el que tenía. Asimismo, manifiesta que uno de sus superiores realiza comentarios de carácter sexual que le resultan ofensivos.\nPor otra parte, D.ª Josefina Pérez, víctima de violencia de género, solicita información sobre las medidas laborales y de protección que puede ejercer como funcionaria pública y sobre las formas mediante las cuales puede acreditar su situación.\nEn otro expediente, D. Pedro López, persona con discapacidad y orientación sexual homosexual, considera que ha sufrido un trato discriminatorio en un procedimiento de selección para participar en un programa de formación. \nFinalmente, la Subdirección recibe solicitudes relacionadas con accesibilidad universal, dependencia y reconocimiento de derechos de personas afectadas por enfermedades de alta complejidad. \nBasándonos en las normas relativas a políticas de igualdad responda a las siguientes cuestiones:",
+   "clase": 11,
+   "orden": 3
+  },
+  "c11-i3": {
+   "id": "c11-i3",
+   "titulo": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "texto": "",
+   "clase": 11,
+   "orden": 4,
+   "corto": true,
+   "test": "Ejercicio 9 · Igualdad, violencia de género, dependencia, discapacidad y LGTBI: verdadero o falso (LO 3/2007, LO 1/2004, Ley 39/2006, RDL 1/2013, Ley 15/2022, Ley 4/2023, Ley 3/2024)"
+  },
+  "c11-i4": {
+   "id": "c11-i4",
+   "titulo": "Ejercicio 10 · Órganos e instrumentos de igualdad, violencia de género, dependencia, discapacidad y LGTBI (LO 3/2007, LO 1/2004, Ley 39/2006 art. 8, RDL 1/2013 arts. 54 y 55, Ley 15/2022, Ley 4/2023)",
+   "texto": "",
+   "clase": 11,
+   "orden": 5,
+   "corto": true,
+   "test": "Ejercicio 10 · Órganos e instrumentos de igualdad, violencia de género, dependencia, discapacidad y LGTBI (LO 3/2007, LO 1/2004, Ley 39/2006 art. 8, RDL 1/2013 arts. 54 y 55, Ley 15/2022, Ley 4/2023)"
+  },
+  "c11-i5": {
+   "id": "c11-i5",
+   "titulo": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)",
+   "texto": "",
+   "clase": 11,
+   "orden": 6,
+   "corto": true,
+   "test": "Ejercicio 11 · Igualdad en números: plazos, porcentajes y periodicidades (LO 3/2007 arts. 17, 60 y 64, Ley 39/2006 art. 26, RDL 1/2013 arts. 4, 42 y 43, Ley 4/2023 arts. 43, 44 y 78)"
+  },
+  "c11-sup16": {
+   "id": "c11-sup16",
+   "titulo": "Supuesto 16 · Igualdad de oportunidades en la Subdelegación del Gobierno de Zamora: igualdad, violencia de género, discapacidad, trans y ELA (LO 3/2007, LO 1/2004, Ley 15/2022, Ley 4/2023, Ley 3/2024)",
+   "texto": "En la Subdelegación del Gobierno de Zamora se pone en marcha un programa estatal destinado a mejorar la igualdad de oportunidades en el acceso a los servicios públicos.\nEn el marco del programa se advierte que en un proceso de provisión de puestos de trabajo existe una diferencia significativa en la composición por sexos de la comisión de valoración de méritos.\nSe recibe una solicitud de una persona con discapacidad para que se adapte el sistema de atención al público porque no puede acceder adecuadamente a determinada información en formato convencional.\nLa Subdelegación recibe asimismo una reclamación de una persona que manifiesta haber sido discriminada por orientación o identidad sexual y solicita información sobre los mecanismos de protección previstos en la normativa.\nFinalmente, una persona trans solicita información sobre el procedimiento de rectificación registral de la mención relativa al sexo y otra persona con ELA solicita la revisión de su grado de discapacidad y el reconocimiento de la situación de dependencia",
+   "clase": 11,
+   "orden": 7
+  }
+ },
  "preguntas": [
   {
    "id": "au-28-001",
