@@ -1,0 +1,250 @@
+{
+ "au-48-016": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 18 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **art. 18.2** garantiza la información en formato **accesible y comprensible**: lengua de signos y otras opciones.",
+   "No. Al revés: la ley incluye expresamente los sistemas **alternativos y aumentativos**.",
+   "No. No hay ningún porcentaje del 45 %: vale para todas las mujeres con discapacidad.",
+   "No. No habla de publicarla \"de forma diferenciada\", sino de ofrecerla en formato accesible."
+  ],
+  "ojo": "Truco: si una opción mete un **porcentaje de discapacidad**, desconfía. En esta parte de la ley no se pide ninguno."
+ },
+ "au-48-017": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 19 bis de la LO 1/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Tener o no estudios no es un criterio del art. 19 bis.",
+   "No. El número de hijos tampoco.",
+   "Es esta. El **art. 19 bis.3** habla de mujeres con **discapacidad, problemas de salud mental, adicciones** u otras problemáticas.",
+   "No. Los años de residencia de las extranjeras no se mencionan: la ley protege a todas."
+  ],
+  "ojo": "Truco: son grupos con **más dificultad para pedir ayuda** (discapacidad, salud mental, adicciones). Las condiciones tipo \"más de 3 hijos\" o \"cinco años de residencia\" son inventadas."
+ },
+ "au-48-018": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 29 de la LO 1/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Ese ministerio no formula las políticas: lo hace la Delegación.",
+   "No. Las Fuerzas y Cuerpos de Seguridad **protegen y vigilan**, no formulan políticas.",
+   "Es esta. La **Delegación del Gobierno contra la Violencia de Género** formula las políticas, hace la Macroencuesta y coordina e impulsa las acciones (**art. 29**).",
+   "No. El Observatorio **aconseja**: informes, estudios, propuestas."
+  ],
+  "ojo": "Truco: \"formular políticas + Macroencuesta + coordinar e impulsar\" = **dirigir**. Es la Delegación, la que manda en este organigrama."
+ },
+ "au-48-019": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 30.2 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **art. 30.2** dice que remite al Gobierno y a las CCAA, **cada año**, un informe sobre la evolución de la violencia.",
+   "No. Definir indicadores no está en el art. 30.2.",
+   "No. Ese \"código de conducta mundial\" no sale en este artículo.",
+   "No. Es un órgano colegiado, sí, pero adscrito al **Ministerio de Trabajo y Asuntos Sociales**, no al de Justicia."
+  ],
+  "ojo": "Truco: el Observatorio **no manda, informa**: su informe anual va \"hacia arriba\" (al Gobierno) y \"hacia los lados\" (a las CCAA)."
+ },
+ "au-48-020": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 13 de la LO 1/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No, sí está legitimado. El **Instituto de la Mujer** (o su equivalente autonómico) puede pedir la acción de cesación (**art. 12**).",
+   "No, sí está legitimada. La **Delegación Especial del Gobierno** también.",
+   "Es esta. Un **particular** no puede. Lo hacen organismos y asociaciones cuyo objetivo es defender a las mujeres.",
+   "No, sí está legitimado. El **Ministerio Fiscal** también."
+  ],
+  "ojo": "Truco: la lista del art. 12 es de **instituciones**: Delegación, Instituto de la Mujer, Fiscal y asociaciones que solo defienden a la mujer. Si ves \"una persona cualquiera\", no cuenta."
+ },
+ "c11-i1-007": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 1.1 LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "Es correcta. La violencia de género incluye la que se ejerce sobre familiares o allegados **menores** para hacer daño a la mujer.",
+   "Es esta, la incorrecta. La ley protege aunque **no haya convivencia**. La frase mete \"que hayan sido convivientes\", y eso es falso."
+  ],
+  "ojo": "Truco: en el art. 1 la clave es **\"aun sin convivencia\"**. Si pone que hace falta convivir, ya es trampa."
+ },
+ "c11-i1-008": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 3 LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La publicidad vejatoria no es \"acoso\": la ley la llama **publicidad ilícita**.",
+   "Es esta. La **Delegación del Gobierno** elabora el informe anual de evaluación del Plan y lo remite a las Cortes (**art. 3**)."
+  ],
+  "ojo": "Truco: palabras confundibles: la publicidad con imagen vejatoria es **ilícita**, no \"acoso\". Y el informe del Plan lo hace la **Delegación**."
+ },
+ "c11-i1-009": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 12 LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta, la incorrecta. La **Comisión interministerial** no está entre los que pueden pedir la acción de cesación (**art. 12**).",
+   "Es correcta. Las administraciones educativas eliminan los estereotipos sexistas en los materiales."
+  ],
+  "ojo": "Truco: la lista del art. 12 es cerrada: **Delegación Especial, Instituto de la Mujer, Fiscal y asociaciones**. Una comisión interministerial no está."
+ },
+ "c11-i1-010": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 21.4 LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "Es correcta. Hay un programa específico de empleo para las víctimas (art. 22).",
+   "Es esta, la incorrecta. Las ausencias justificadas **sí serán remuneradas** cuando lo determinen los servicios sociales o de salud (**art. 21.4**)."
+  ],
+  "ojo": "Truco: justificadas **y pagadas**, siempre que lo diga servicios sociales o salud."
+ },
+ "c11-i3-007": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 3 LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es falso.",
+   "Es esta. El Plan es **permanente**, no se aprueba cada cierto tiempo (**art. 3**)."
+  ],
+  "ojo": "Truco: \"permanente\" = nada de \"periódicamente\" ni \"cada legislatura\"."
+ },
+ "c11-i3-008": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 21.2 LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No, es falso.",
+   "Es esta. Lo que da derecho a desempleo es la **suspensión** del contrato o su **extinción** (**art. 21.2**), no una excedencia."
+  ],
+  "ojo": "Truco: en el sector privado (art. 21) hablamos de **suspensión y extinción** que llevan al desempleo. La **excedencia** es para las **funcionarias** (art. 24)."
+ },
+ "c11-i3-009": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 1 LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La ley aborda la violencia de forma **integral y multidisciplinar**: prevención, protección, justicia, derechos laborales, ayudas.",
+   "No, es verdadero."
+  ],
+  "ojo": "Truco: por eso se llama \"Medidas de **Protección Integral**\". Integral = toca todos los ámbitos a la vez."
+ },
+ "c11-i3-010": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Va en la línea de la ley: sensibilizar y que la sociedad se comprometa. No he encontrado la frase literal en el texto consolidado, pero encaja con el espíritu de la ley y la respuesta del aula es verdadero.",
+   "No, el aula la da por verdadera."
+  ],
+  "ojo": "Truco: afirmaciones **positivas y genéricas** sobre sensibilizar suelen ser verdaderas. Las falsas traen cifras, plazos o un órgano equivocado."
+ },
+ "c11-i4-003": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "LO 1/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Consejo de Participación de la Mujer no aparece en esta ley.",
+   "No. El Observatorio **aconseja**, no formula políticas.",
+   "Es esta. La **Delegación del Gobierno contra la Violencia de Género** formula políticas, hace la Macroencuesta y coordina las acciones (**art. 29**).",
+   "No. Esa comisión interministerial no es la que dirige en materia de violencia de género."
+  ],
+  "ojo": "Truco: \"formular políticas, Macroencuesta y coordinar\" = quien **dirige**. Delegación."
+ },
+ "c11-i5-006": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 21.3 LO 1/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Un 70 % no existe aquí.",
+   "No. Tampoco un 80 %.",
+   "Es esta. La bonificación es del **100 %** de las cuotas empresariales por contingencias comunes (**art. 21.3**).",
+   "No. El 50 % se queda corto."
+  ],
+  "ojo": "Truco: la empresa que sustituye a una víctima no paga nada de esas cuotas: **100 %**. Para animar a contratar."
+ },
+ "c11-i5-007": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Macroencuesta LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Anual es el informe del Observatorio.",
+   "Es esta. La Macroencuesta es **trienal**, cada tres años (**art. 29**).",
+   "No. Cuatrienal no existe en la ley.",
+   "No. Cada dos años tampoco."
+  ],
+  "ojo": "Truco: Observatorio = **año**. Macroencuesta = **tres años**."
+ },
+ "of-26-001": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "LO 1/2004 (Título V y arts. 12 y 13)",
+  "correcta": 3,
+  "justificaciones": [
+   "Es correcta. La ley **crea** los Juzgados de Violencia sobre la Mujer (Título V).",
+   "Es correcta. La educación infantil contribuye a aprender a resolver conflictos de forma pacífica.",
+   "Es correcta. La publicidad con imagen vejatoria de la mujer es **ilícita** (art. 10).",
+   "Es esta, la falsa que hay que marcar. La ley crea el **Observatorio Estatal** y la **Delegación del Gobierno**, no un \"Consejo Sectorial de Mujeres Víctimas\"."
+  ],
+  "ojo": "Truco: los órganos de esta ley son **dos**: Delegación (dirige) y Observatorio (aconseja). Cualquier \"Consejo\" o \"Agencia\" nueva es inventada."
+ },
+ "of-26-002": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "LO 1/2004 (arts. 29, 30 y Título V)",
+  "correcta": 3,
+  "justificaciones": [
+   "Es correcta. La ley prevé la **Delegación del Gobierno** (art. 29).",
+   "Es correcta. Prevé el **Observatorio Estatal** (art. 30).",
+   "Es correcta. Prevé los **Juzgados de Violencia sobre la Mujer** (Título V).",
+   "Es esta, la falsa que hay que marcar. Las \"Unidades Integradas de Asistencia a la Mujer\" no son una creación de esta ley."
+  ],
+  "ojo": "Truco: los tres que crea son los que ya conoces: Delegación, Observatorio y Juzgados. Un nombre largo y raro suele ser invención."
+ },
+ "of-26-003": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 12 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La publicidad que usa la imagen de la mujer de forma vejatoria o discriminatoria es **publicidad ilícita** (**art. 12**).",
+   "No. Publicidad **engañosa** es la que engaña al consumidor. Es otro concepto.",
+   "No. **Subliminal** es la que actúa sin que te des cuenta.",
+   "No. **Desleal** es la que perjudica a la competencia."
+  ],
+  "ojo": "Truco: engañosa engaña, subliminal se cuela, desleal rompe la competencia. La de la mujer es **ilícita**."
+ },
+ "of-26-004": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 24 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **art. 24** da a la funcionaria: **reducción o reordenación del tiempo de trabajo, movilidad geográfica y excedencia**.",
+   "No. La \"reserva de un 3 % en promoción interna\" no está en el art. 24.",
+   "No. Lo mismo: esa reserva del 3 % no es de esta ley.",
+   "No. Tampoco hay reserva del 2 %."
+  ],
+  "ojo": "Truco: son tres **derechos de organizar tu trabajo** (menos horas o cambiar horario, cambiar de sitio, parar). Nada de reservas de plazas: los porcentajes son trampa."
+ },
+ "of-26-005": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 43 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Habrá **uno o más Juzgados en cada partido judicial** (art. 43, que añade el 87 bis a la LOPJ).",
+   "No. Los municipios son más pequeños que los partidos.",
+   "No. Una provincia tiene varios partidos judiciales.",
+   "No. Una Comunidad Autónoma tiene varias provincias."
+  ],
+  "ojo": "Truco: los juzgados siguen el mapa de la justicia: el **partido judicial**. Es la unidad básica y están en su capital."
+ },
+ "of-26-006": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 24 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **art. 24** da a las funcionarias: **reducción o reordenación de jornada, movilidad geográfica y excedencia**.",
+   "No. La reserva de plazas en promoción interna no es un derecho de esa lista.",
+   "No. Mete la reserva de plazas y deja fuera la movilidad.",
+   "No. Vuelve a incluir la reserva de promoción interna."
+  ],
+  "ojo": "Truco: igual que la anterior: **tiempo, sitio y parada** (reducción o reordenación, movilidad, excedencia)."
+ }
+}

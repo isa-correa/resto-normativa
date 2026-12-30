@@ -1,0 +1,104 @@
+@au-48-001 d
+a: No. Las infracciones tributarias son cosa de Hacienda y no tienen nada que ver con el trabajo. La ley no las perdona.
+b: No. Las multas de tráfico tampoco: la protección de esta parte va dirigida a la **relación laboral**.
+c: No. La baja productividad no se menciona. Lo que se justifica son **ausencias y faltas de puntualidad**, no que rindas menos.
+d: Es esta. El **art. 21.4** justifica las ausencias o faltas de puntualidad causadas por la situación física o psicológica de la violencia. (Ojo: el enunciado dice "art. 25", pero esto está en el 21.)
+! Truco: esta ley protege lo **laboral** con cosas laborales: faltar, llegar tarde, reducir jornada, cambiar de sitio. Si la opción habla de impuestos, multas o productividad, se sale del tema.
+
+@au-48-002 b
+a: No. No hace falta un órgano nuevo del Ministerio de Justicia: la ley ya tiene el órgano que aconseja.
+b: Es esta. El **Observatorio Estatal** es el que mira y aconseja: asesora, evalúa, colabora, hace informes y estudios y propone actuaciones (**art. 30**).
+c: No. La Delegación del Gobierno **decide y dirige** (formula políticas, hace la Macroencuesta). No es la que aconseja.
+d: No. Las Fuerzas de Seguridad **protegen y vigilan**, no hacen estudios ni propuestas.
+! Truco: Observatorio = **observa y aconseja** (asesorar, informes, estudios, propuestas). Delegación = **dirige** (políticas, Macroencuesta). Si ves "informes y estudios", piensa en el Observatorio.
+
+@au-48-003 d
+a: No. El Consejo Asesor **aconseja**, no formula encuestas.
+b: No. Esa "Agencia estatal contra la Violencia de Género" no existe en esta ley.
+c: No. La Secretaría de Estado de Servicios Sociales e Igualdad no es la que la hace.
+d: Es esta. La **Delegación del Gobierno contra la Violencia de Género** formula la Macroencuesta (**art. 29**). Es la que dirige y decide.
+! Truco: quien **dirige** hace la encuesta grande (Delegación). Quien **aconseja** hace el informe anual (Observatorio). Y la Macroencuesta es cada **tres años**.
+
+@au-48-004 b
+a: No. No hay plazo de cinco años: el plan no caduca.
+b: Es esta. El **art. 3** dice que el Plan Estatal de Sensibilización y Prevención tiene **carácter permanente**.
+c: No. No se aprueba al empezar cada legislatura: es permanente, se puso en marcha al entrar en vigor la ley.
+d: No. Lo pone en marcha el **Gobierno**, no el Instituto de la Mujer.
+! Truco: "plan permanente" = no tiene fecha de fin, así que cualquier opción con años o con "cada legislatura" es falsa. Lo que sí se repite cada año es su **informe de evaluación**.
+
+@au-48-005 d
+a: No. Se queda corta: la ley no habla de "residentes en España", habla de **todas** las mujeres víctimas.
+b: No. No son solo los derechos de asistencia jurídica: son **todos** los de la ley.
+c: No. No hace falta estar en exclusión social. Esa condición no se pide.
+d: Es esta. El **art. 17.1** garantiza los derechos de la ley a **todas** las mujeres víctimas de violencia de género, sin discriminación.
+! Truco: en el art. 17 manda la palabra **"todas"**. Si una opción pone condiciones (residir aquí, estar excluida, solo lo jurídico), es la trampa.
+
+@au-48-006 d
+a: No. No se pide discapacidad del 33 %. Esa cifra no tiene que ver con el derecho a la atención sanitaria.
+b: No. Se queda corta: no se habla de dónde residen, y además falta incluir a los **hijos e hijas**.
+c: No. Justo al revés: también cubre a los hijos e hijas.
+d: Es esta. El **art. 19 bis** garantiza la atención sanitaria a las mujeres víctimas **y a sus hijos e hijas**.
+! Truco: sanidad = la víctima **y sus hijos**. Los hijos entran casi siempre en esta ley, porque viven la violencia en casa.
+
+@au-48-007 c
+a: No, sí está. Adaptar el puesto por discapacidad para reincorporarse es un derecho laboral del **art. 21**.
+b: No, sí está. La **movilidad geográfica** es uno de los derechos clásicos del art. 21.
+c: Es esta. La "promoción profesional de forma preferente" **no** aparece en el art. 21, y la pregunta pide la que no está.
+d: No, sí está. La **reducción o reordenación del tiempo de trabajo** también es un derecho del art. 21.
+! Truco: los derechos laborales del art. 21 son los que **te sacan del problema**: reducir o reordenar jornada, cambiar de sitio, suspender o extinguir el contrato, adaptar el puesto. Un "ascenso preferente" ya no encaja.
+
+@au-48-008 d
+a: No. Pueden ser remuneradas: no es "nunca".
+b: No. No hay que recuperarlas en ningún plazo de un mes.
+c: No. No hace falta sentencia firme. Basta lo que digan los servicios sociales o de salud.
+d: Es esta. Según el **art. 21.4** son justificadas y se pagan cuando lo determinen los **servicios sociales de atención o los servicios de salud**.
+! Truco: quien da el papel es **servicios sociales o salud**, no un juez. Si una opción pide sentencia firme, es la trampa.
+
+@au-48-009 c
+a: No. La excedencia es una medida **laboral** (se regula en la legislación de trabajo), no de reparación.
+b: No. Suspender la relación laboral con reserva de puesto también es del art. 21.
+c: Es esta. En el **art. 28 bis**, la reparación incluye acciones de **reparación simbólica** y garantías de no repetición.
+d: No. La movilidad geográfica es otra vez laboral (art. 21).
+! Truco: **reparación** = dinero (compensación), recuperarte, reparación simbólica y que no se repita. Excedencia, suspensión y movilidad son de **trabajo**.
+
+@au-48-010 c
+a: No. Anual es el informe del Observatorio, no la Macroencuesta.
+b: No. No hay periodicidad de dos años.
+c: Es esta. La Macroencuesta se hace y publica cada **tres años** (trienal), **art. 29**.
+d: No. Mensual sería exageradísimo para una encuesta tan grande.
+! Truco: Observatorio = informe **anual**. Delegación = Macroencuesta **trienal**. Uno informa cada año, la otra encuesta cada tres.
+
+@au-48-011 a
+a: Es esta. El **art. 28 ter.3** dice que la indemnización la paga la o las personas **civil o penalmente responsables**, o sea, quien causó el daño.
+b: No. La Administración General del Estado no paga: su papel es **asegurar que accedas** a ella.
+c: No. No se carga al Estado ni a la comunidad.
+d: No. Los servicios sociales dan atención y recursos, no pagan la indemnización.
+! Truco: la Administración **asegura el acceso** a la indemnización, pero **paga el responsable**. Es lógico: quien rompe, paga.
+
+@au-48-012 d
+a: No. El Gobierno pone en marcha el Plan, pero no hace el informe anual.
+b: No. Esa comisión interministerial no es la que lo elabora.
+c: No. El Instituto de la Mujer no figura aquí.
+d: Es esta. El **art. 3** dice que lo elabora la **Delegación del Gobierno contra la Violencia de Género**, oída la Comisión que controla el Plan.
+! Truco: el Plan lo "enciende" el Gobierno, pero **el informe lo hace la Delegación**, que es la que dirige. La Comisión solo es oída.
+
+@au-48-013 b
+a: No, sí está. Una sentencia condenatoria sirve para acreditar la situación (**art. 23**).
+b: Es esta. Una "autorización de la abogacía del Estado" no existe como forma de acreditar. Es inventada.
+c: No, sí está. Si la víctima es menor, valen los documentos sanitarios de comunicación a la Fiscalía.
+d: No, sí está. El informe de los servicios sociales es una de las vías.
+! Truco: para acreditar vale lo que viene de **juzgados, fiscalía, sanidad o servicios sociales**. La abogacía del Estado defiende al Estado, no acredita víctimas.
+
+@au-48-014 a
+a: Es esta. El **art. 28 bis** incluye la **compensación económica** por los daños y perjuicios.
+b: No. Se queda corta: la reparación no se limita al daño físico y psicológico, también hay daño social, pérdida de oportunidades, etc.
+c: No. No hay plazo de un año para pedirla.
+d: No. El art. 28 bis no atribuye la evaluación de daños al Ministerio de Igualdad.
+! Truco: la reparación es **amplia** (dinero, recuperación, simbólica, no repetición). Cualquier opción que la limite o le ponga plazo es falsa.
+
+@au-48-015 c
+a: No, sí está. La **pérdida de oportunidades** (educación, empleo, prestaciones) es un concepto del **art. 28 ter**.
+b: No, sí está. El **daño físico y psicológico** es el primero de la lista.
+c: Es esta. La **vivienda** no aparece en la lista, y la pregunta pide la que NO se encuentra.
+d: No, sí está. El **tratamiento terapéutico, social y de salud sexual y reproductiva** es el último concepto.
+! Truco: la lista del art. 28 ter son **daños**: físico y psicológico, oportunidades, materiales e ingresos, daño social y tratamiento. La vivienda es una ayuda social (art. 28), no un daño indemnizable.

@@ -1,0 +1,160 @@
+@of-26-007 d
+a: No. El **art. 24** no habla de reducir jornada "sin disminución de la retribución": solo dice reducción o reordenación del tiempo de trabajo.
+b: No. Las faltas se **justifican** (art. 25), no se califican como "leves".
+c: No. No hay reserva de plaza en promoción interna.
+d: Es esta. La **excedencia** por violencia de género es uno de los tres derechos de la funcionaria (**art. 24**).
+! Truco: funcionaria = **tiempo, sitio y parada**: reducir o reordenar jornada, cambiar de centro y excedencia. Lo demás (reservas, retribución) es invención.
+
+@of-26-008 d
+a: No, se queda a medias: los juzgados no son solo civiles.
+b: No, se queda a medias: tampoco son solo penales.
+c: No. El contencioso-administrativo es para litigios con la Administración.
+d: Es esta. Los **Juzgados de Violencia sobre la Mujer** llevan lo **penal** (el delito) y lo **civil** (divorcio, hijos, medidas) para que la víctima no tenga que ir a dos juzgados distintos.
+! Truco: la idea es **"un solo juzgado para todo lo de la víctima"**: delito y consecuencias familiares. Por eso es civil y penal a la vez.
+
+@of-26-009 a
+a: Es esta. La bonificación es del **100 %** de las cuotas empresariales por contingencias comunes (**art. 21.3**).
+b: No. El 50 % se queda corto.
+c: No. El 75 % tampoco.
+d: No. El 80 % tampoco.
+! Truco: la empresa que sustituye a una víctima no paga esas cuotas: **100 %**.
+
+@of-26-010 c
+a: No. La Secretaría de Estado no es la que formula las políticas en esta ley.
+b: No. El Consejo Asesor no aparece como el que decide.
+c: Es esta. La **Delegación del Gobierno contra la Violencia de Género** formula las políticas públicas (**art. 29**).
+d: No. Esa Agencia estatal no existe.
+! Truco: "formular políticas" es **dirigir**. Delegación. Si ves "Agencia" o "Consejo Asesor", son inventados.
+
+@of-26-011 b
+a: No. El Instituto de la Mujer es **anterior** a esta ley, no lo crea ella.
+b: Es esta. La ley crea tres cosas: la **Delegación del Gobierno** (dirige), el **Observatorio Estatal** (aconseja) y los **Juzgados de Violencia sobre la Mujer** (juzgan).
+c: No. Mezcla el Observatorio, que sí es nuevo, con el Instituto de la Mujer, que no.
+d: No. Lo mismo con la Delegación.
+! Truco: tres cosas nuevas, tres verbos: **dirige, aconseja, juzga**. El Instituto de la Mujer ya existía.
+
+@of-26-012 b
+a: No. No es "transversal con énfasis en los medios": es integral y multidisciplinar.
+b: Es esta. La ley enfoca la violencia de forma **integral y multidisciplinar**, empezando por la educación y la socialización.
+c: No. "Prioritaria y universal" no es la expresión de la ley.
+d: No. Al revés: no es individual y personal, es **integral**.
+! Truco: su nombre lo dice: "Protección **Integral**". Integral = toca la educación, los medios, el trabajo, la justicia y la seguridad.
+
+@of-26-013 c
+a: No, sí está legitimado. El **Ministerio Fiscal** puede.
+b: No, sí está legitimada. La **Delegación Especial del Gobierno** también.
+c: Es esta. La **Abogacía del Estado** no está en la lista. Defiende al Estado, no las causas de las mujeres.
+d: No, sí está legitimado. El **Instituto de la Mujer** (o equivalente autonómico).
+! Truco: la lista (que realmente es el **art. 12**) es: Delegación, Instituto de la Mujer, Fiscal y asociaciones de mujeres. Nada de abogados del Estado.
+
+@of-26-014 b
+a: No. Los menores también tienen derecho: la ley los incluye.
+b: Es esta. Tienen derecho a la asistencia social integral las mujeres víctimas **y los menores bajo la patria potestad o guarda de la persona agredida**.
+c: No. Los hijos que están bajo la patria potestad del **agresor** no. Se trata de los menores que dependen de **la víctima**.
+d: No. No es solo la mujer.
+! Truco: mira de quién dependen los menores: **de la víctima**, no del agresor. Es lógico: se protege a los hijos que viven con ella.
+
+@of-26-015 c
+a: No. El Observatorio **aconseja**: informes anuales, no la Macroencuesta.
+b: No. Las Fuerzas de Seguridad **protegen y vigilan**.
+c: Es esta. La **Delegación del Gobierno** elabora la Macroencuesta (**art. 29**).
+d: No. Los juzgados **juzgan**, no hacen encuestas.
+! Truco: cada institución con su verbo: Delegación dirige y encuesta, Observatorio aconseja, Fuerzas protegen, juzgados juzgan.
+
+@of-26-016 b
+a: No. No va a las Cortes: el informe va a órganos del propio sistema.
+b: Es esta. El informe anual de la Comisión (**art. 16**) se manda al **Observatorio Estatal** y al **Pleno del Consejo Interterritorial**.
+c: No. A la Delegación no se manda según el art. 16.
+d: No. Al Fiscal tampoco.
+! Truco: es una comisión **sanitaria**, así que su informe se queda en "casa": el Observatorio (que recopila informes) y el pleno del Consejo de Salud.
+
+@of-26-017 d
+a: No. No hace falta convivir ("aun sin convivencia").
+b: No. No se limita al ámbito doméstico entre familiares: incluye parejas y exparejas.
+c: No. No hace falta sentencia firme para pedir las medidas de protección.
+d: Es esta. La violencia ejercida sobre la mujer por quien sea o haya sido su **cónyuge o pareja** (relación similar de afectividad), aunque no convivan (**art. 1**).
+! Truco: la clave es la **relación**: pareja o expareja. No importa que convivan, ni que haya sentencia previa.
+
+@of-26-018 d
+a: No. Una Secretaría General es de rango más alto.
+b: No. Secretaría de Estado también es más alta.
+c: No. Una Subdirección General es más baja.
+d: Es esta. Tiene rango de **Dirección General**. La ley (art. 29.3) deja el rango al reglamento, y el reglamento se lo da.
+! Truco: jerarquía: Secretaría de Estado > Secretaría General > **Dirección General** > Subdirección General. La Delegación está en el medio.
+
+@of-26-019 a
+a: Es esta. Según la respuesta del aula, el Pacto renovado en 2025 amplía las medidas de **290 a 461**. Es un dato que no sale de la ley, solo hay que memorizarlo.
+b: No. 15 a 62 no es la cifra.
+c: No. 251 a 725 tampoco.
+d: No. 100 a 180 tampoco.
+! Truco: dato suelto para memorizar: **290 → 461**. Piensa "casi se duplica": de unas trescientas a unas cuatrocientas sesenta.
+
+@vo-24-001 d
+a: No. Falta "o hayan sido" y exige convivencia, que la ley no pide.
+b: No. Incluye exparejas, pero pide convivencia: falso.
+c: No. Falta incluir a las **exparejas** ("o hayan sido").
+d: Es esta. Cubre a **cónyuges, exparejas y relaciones similares de afectividad**, **aun sin convivencia** (**art. 1.1**).
+! Truco: dos palabras mágicas: **"sean o hayan sido"** y **"aun sin convivencia"**. Las dos tienen que estar.
+
+@vo-24-005 a
+a: Es esta. La "promoción profesional de forma preferente" **no** está en el art. 21 (y la pregunta pide la que NO está).
+b: No, sí está. Adaptar el puesto por discapacidad para reincorporarse.
+c: No, sí está. Reducir o reordenar el tiempo de trabajo.
+d: No, sí está. La movilidad geográfica.
+! Truco: el art. 21 te saca del problema: jornada, sitio, adaptar el puesto, suspender o extinguir contrato. Un ascenso preferente no está.
+
+@vo-25-001 c
+a: No. Mete una excepción falsa: las amenazas, coacciones y privación de libertad **sí** entran.
+b: No. Deja fuera hasta las agresiones sexuales, que sí están.
+c: Es esta. La violencia de género (**art. 1.3**) comprende **todo acto de violencia física y psicológica**, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones y la privación arbitraria de libertad.
+d: No. Deja fuera la privación de libertad, que sí entra.
+! Truco: la regla de oro: **todo entra**. Física, psicológica, sexual, amenazas, coacciones, privación de libertad. Si una opción dice "excepto", es trampa.
+
+@vo-25-002 a
+a: Es esta. Cónyuges o exparejas, o relaciones similares de afectividad, **aun sin convivencia** (**art. 1.1**).
+b: No. Pide convivencia, y la ley no la pide.
+c: No. Dice relaciones de "amistad" y la ley habla de **afectividad**.
+d: No. Dice "no similares", que no tiene sentido.
+! Truco: afectividad **similar a la del matrimonio**, no amistad. Y sin necesidad de convivir.
+
+@vo-25-003 a
+a: Es esta, la incorrecta. El Plan Estatal no es "trienal": tiene **carácter permanente**. Trienal es la Macroencuesta.
+b: Es correcta. Los poderes públicos impulsan además campañas de información y sensibilización.
+c: Es correcta. La Delegación elabora el informe anual y lo remite a las Cortes Generales.
+d: Es correcta. Las campañas deben ser accesibles a personas con discapacidad.
+! Truco: Plan = **permanente**. Macroencuesta = **trienal**. No mezcles.
+
+@vo-25-004 c
+a: No, sí está legitimado. El **Ministerio Fiscal**.
+b: No, sí está legitimado. El **Instituto de la Mujer**.
+c: Es esta. El **Observatorio Estatal** no. Solo **aconseja** y hace informes, no va a los tribunales.
+d: No, sí están legitimadas. Las **asociaciones** que tengan como único objetivo la defensa de la mujer.
+! Truco: el Observatorio **mira y aconseja**, no litiga. Quien va a los tribunales: Delegación Especial, Instituto de la Mujer, Fiscal y asociaciones.
+
+@vo-25-005 b
+a: No, sí acredita. El **informe del Ministerio Fiscal** con indicios (**art. 23**).
+b: Es esta. La **denuncia** por sí sola no está entre los medios del art. 23. Hace falta algo más: sentencia, orden de protección, informe del Fiscal o de servicios sociales.
+c: No, sí acredita. El **informe de los servicios sociales, especializados o de acogida**.
+d: No, sí acredita. Los **documentos sanitarios** a Fiscalía o juzgado, en el caso de menores.
+! Truco: acreditar = **que alguien con autoridad lo reconozca** (juez, Fiscal, servicios sociales, sanidad en menores). Que la propia víctima denuncie no basta por sí solo para acreditar.
+
+@vo-25-006 b
+a: No, sí tiene. La movilidad geográfica es uno de sus tres derechos (**art. 24**).
+b: Es esta, la incorrecta. La indemnización por daños la paga el **responsable** (art. 28 ter), no la Administración donde trabaje.
+c: No, sí tiene. La reducción o reordenación del tiempo de trabajo.
+d: No, sí tiene. La excedencia.
+! Truco: el art. 24 solo tiene **tres derechos** (tiempo, sitio y parada). Una indemnización no está ahí.
+
+@vo-25-007 b
+a: No. La Estrategia no la elabora la Delegación en este artículo.
+b: Es esta. El **Observatorio** remite al Gobierno y a las CCAA, **cada año**, un informe sobre la evolución de la violencia (**art. 30.2**).
+c: No. Las unidades especializadas controlan la ejecución de **medidas judiciales**, no "administrativas".
+d: No. "Planes de cooperación" no es lo que dice el art. 30.
+! Truco: lee las trampas con calma: el control es de medidas **judiciales** (las decide un juez), no administrativas.
+
+@vo-25-008 a
+a: Es esta. El **art. 20** da asesoramiento jurídico gratuito **justo antes de denunciar**.
+b: No. No se "retrotraen las actuaciones" para personarse como acusación.
+c: No. Con reserva de puesto es la **suspensión** del contrato, no la extinción.
+d: No. La bonificación a la empresa que sustituye es del **100 %**, no del 50 %.
+! Truco: tres detalles a vigilar: **100 %** (no 50), **suspensión** con reserva de puesto (extinción no tiene reserva) y asesoramiento **antes** de la denuncia.
