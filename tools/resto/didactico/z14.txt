@@ -1,0 +1,285 @@
+@au-52-001 d
+a: No. El derecho no se limita así: la ley lo reconoce para todos, sin esa restricción.
+b: No. Se queda corta: vale también para quien **no** tiene residencia legal.
+c: No. No es solo para mayores de edad ni solo para españoles.
+d: Es esta. El derecho a la igualdad de trato se reconoce a **toda persona**, con independencia de su nacionalidad, edad o de si tiene **residencia legal** o no (**art. 2.1**).
+! Truco: esta ley es la **más amplia** de las de igualdad: protege a todos, también a quienes están sin papeles.
+
+@au-52-002 a
+a: Es esta. Se pueden hacer diferencias de trato si los criterios son **razonables y objetivos** (**art. 4.2**).
+b: No. No habla de "decisiones generales para favorecer la promoción profesional".
+c: No. No hace falta una ley para cada diferencia.
+d: No. La finalidad debe ser **legítima**, no ilegítima.
+! Truco: diferencias de trato válidas = **finalidad legítima + criterios razonables y objetivos**.
+
+@au-52-003 a
+a: Es esta. Se aplica al **sector público** y a las **personas físicas o jurídicas privadas** que residan, se encuentren o actúen en España (**art. 3**).
+b: No. No es solo al sector público institucional.
+c: No. También a instituciones.
+d: No. Falta el sector público y las personas jurídicas.
+! Truco: público **y** privado. Persona física **y** jurídica.
+
+@au-52-004 d
+a: No. "Transformador" no es la palabra: es **informador**.
+b: No. No es sectorial: es transversal.
+c: No. "Elemental" no es la palabra: es **transversal**.
+d: Es esta. **Principio informador y transversal** (**art. 4**), igual que en la ley de igualdad entre mujeres y hombres.
+! Truco: informador + transversal. Dos palabras que se repiten en todas las leyes de igualdad.
+
+@au-52-005 a
+a: Es esta. Se vulnera el derecho con la **discriminación directa o indirecta, por asociación y por error, la múltiple o interseccional**, entre otras (**art. 6**).
+b: No. El acoso no es la única vulneración.
+c: No. Los **ajustes razonables** son medidas positivas, no una vulneración. Es **denegarlos** lo que lo es.
+d: No. Las **medidas de acción positiva** son lícitas.
+! Truco: lista corta de "faltas": directa, indirecta, asociación, error, múltiple, interseccional, acoso, represalia, inducción.
+
+@au-52-006 a
+a: Es esta. "Asesoramiento general por causas de exclusión" no está entre los derechos del art. 5.
+b: No, sí está. **Información completa y comprensible**.
+c: No, sí está. **Asesoramiento jurídico gratuito** justo antes de denunciar.
+d: No, sí está. Acceso integral a la información, especialmente para personas con **discapacidad**.
+! Truco: el art. 5 copia la idea de la LO 1/2004: asesoramiento jurídico **antes** de la denuncia.
+
+@au-52-007 b
+a: No. Eso es la discriminación **por error**.
+b: Es esta. **Interseccional**: concurren o interactúan varias causas y generan una forma **específica** de discriminación (**art. 6.3**).
+c: No. Eso es la **indirecta**.
+d: No. Eso es el **acoso**.
+! Truco: **interseccional = se mezclan y crean algo nuevo** (ser mujer, migrante y con discapacidad no es la suma, es otra cosa). **Múltiple = por dos o más causas, una tras otra o a la vez**.
+
+@au-52-008 a
+a: Es esta. **Segregación escolar**: toda práctica que separa al alumnado por motivos socioeconómicos o por cualquiera de las causas de la ley (**art. 6**).
+b: No. Eso es la discriminación directa.
+c: No. Eso es la **represalia**.
+d: No. Eso es la discriminación múltiple.
+! Truco: segregación escolar = **separar al alumnado**. Escuela = alumnos.
+
+@au-52-009 b
+a: No. Eso es discriminación **indirecta**.
+b: Es esta. **Denegar ajustes razonables** a personas con discapacidad es discriminación directa.
+c: No. Eso son medidas de **acción positiva**, que son lícitas.
+d: No. Eso es **protección frente a represalias**.
+! Truco: negarte un ajuste razonable es decirte "no" por tu discapacidad, y eso es **directa**.
+
+@au-52-010 d
+a: No. Eso es la segregación escolar.
+b: No. Eso es la discriminación por error.
+c: No. Eso son las acciones positivas.
+d: Es esta. **Ajustes razonables**: modificaciones y adaptaciones necesarias que no suponen **carga desproporcionada** (**art. 6**).
+! Truco: razonable = **posible**. Si es una carga desproporcionada, no hace falta.
+
+@au-52-011 a
+a: Es esta. El empleador **no puede preguntar** sobre las condiciones de salud del aspirante (**art. 9**).
+b: No. No se pueden establecer limitaciones, segregaciones o exclusiones por esas causas.
+c: No. El informe de segregación de empresas de 50 o más no está así.
+d: No. La publicación de información salarial se puede exigir a empresas de **más de 250**, no se exige directamente así.
+! Truco: tres números que no hay que mezclar: **más de 250** (información salarial, por reglamento), **50 o más** (plan de igualdad entre mujeres y hombres), **2 %** (discapacidad).
+
+@au-52-012 b
+a: No. No es solo para el sector público.
+b: Es esta. Por vía reglamentaria se puede exigir a las empresas de **más de 250 trabajadores** que publiquen la información salarial (**art. 9**).
+c: No. Es lo contrario: más de 250, no menos.
+d: No. 50 no es el umbral de esta obligación.
+! Truco: **250** = información salarial. **50** = planes de igualdad.
+
+@au-52-013 b
+a: No. Desleal es la que daña a la competencia.
+b: Es esta. Publicidad discriminatoria = **ilícita** (**art. 14**).
+c: No. Engañosa es la que engaña al consumidor.
+d: No. Subliminal es la que actúa sin que lo notes.
+! Truco: igual que en la LO 3/2007 y la LO 1/2004: publicidad discriminatoria = **ilícita**.
+
+@au-52-014 a
+a: Es esta. Los actos o cláusulas discriminatorios son **nulos de pleno derecho** (**art. 26**).
+b: No. No se va directamente a lo contencioso.
+c: No. No son "anulables de pleno derecho": o son nulos o son anulables.
+d: No. No hace falta recurso administrativo previo.
+! Truco: "nulos de **pleno derecho**" es la expresión fuerte: nunca produjeron efecto.
+
+@au-52-015 b
+a: No. Los órganos judiciales no fomentan colaboración entre administraciones.
+b: Es esta. Si el demandante aporta **indicios fundados**, corresponde al **demandado** aportar una justificación **objetiva y razonable** de sus medidas y su proporcionalidad (**art. 30**).
+c: No. No corresponde al demandante probar la discriminación completa.
+d: No. No corresponde a la Administración valorar eso.
+! Truco: **indicios** de quien reclama + **justificación** de quien discrimina. Es la inversión de la carga de la prueba.
+
+@au-52-016 d
+a: No. La "Estrategia Nacional de Igualdad" no es de esta ley.
+b: No. La "Comisión Negociadora" no existe aquí.
+c: No. El Plan Estratégico de Igualdad de Oportunidades es de la LO 3/2007.
+d: Es esta. La **Estrategia Estatal para la Igualdad de Trato y la No Discriminación** (**art. 33**).
+! Truco: cada ley su estrategia: LO 3/2007 → **Plan Estratégico**. Ley 15/2022 → **Estrategia Estatal**.
+
+@au-52-017 a
+a: Es esta. **Cuatrienal** (cada cuatro años).
+b: No. Bimestral no.
+c: No. Anual no.
+d: No. Trienal no.
+! Truco: **cuatro años** (como una legislatura). La Macroencuesta de violencia es cada **tres** años: no mezclar.
+
+@au-52-018 c
+a: No. El Instituto de la Mujer es de igualdad entre mujeres y hombres.
+b: No. Ese Consejo Interministerial no existe.
+c: Es esta. La **Autoridad Independiente para la Igualdad de Trato y la No Discriminación** (**art. 40**).
+d: No. "Comisión de Igualdad" no es.
+! Truco: "**Autoridad independiente**" = es el organismo propio de esta ley. Defiende a las víctimas.
+
+@au-52-019 a
+a: Es esta. **Discriminación por error**: se funda en una **apreciación incorrecta** de las características de la persona (**art. 6**).
+b: No. Eso es el acoso.
+c: No. Eso es la discriminación por asociación.
+d: No. Eso es la discriminación múltiple.
+! Truco: error = "te discriminan **por lo que creen que eres**". Ejemplo: despiden a alguien por creer que es de otra religión.
+
+@au-52-020 a
+a: Es esta. **No**, no puede (**art. 9**).
+b: No. Tampoco en el empleo por cuenta ajena privado.
+c: No. La predisposición genética tampoco.
+d: No. Ni el estado serológico.
+! Truco: salud, genética y serología: **todo prohibido**. La respuesta de "no" es siempre la que gana.
+
+@c11-i1-016 a
+a: Es esta, la incorrecta. Quien vela por la igualdad en el empleo es la **Inspección de Trabajo y Seguridad Social**, no "el Ministerio de empleo".
+b: Es correcta. El empleador no puede preguntar por la salud del aspirante.
+! Truco: Inspección de Trabajo = **vigila** el empleo.
+
+@c11-i1-017 b
+a: No. En **procesos penales** no se invierte la carga de la prueba.
+b: Es esta. Quien causa discriminación **repara el daño** con una indemnización y, cuando sea posible, **restituye** a la víctima (**art. 27**).
+! Truco: reparar = **dinero + volver a como estaba**, cuando se puede.
+
+@c11-i2-008 a
+a: Es esta. **Discriminación por error**.
+b: No. Múltiple es por varias causas.
+c: No. Acoso discriminatorio es conducta hostil.
+d: No. Interseccional es la mezcla de causas.
+! Truco: error = apreciación incorrecta.
+
+@c11-i2-009 c
+a: No. Indirecta es la neutra que perjudica.
+b: No. Por asociación es por la relación con otra persona.
+c: Es esta. **Acoso**: conducta por alguna causa de discriminación, que atenta contra la dignidad y crea entorno hostil.
+d: No. Múltiple es por varias causas.
+! Truco: acoso = entorno **hostil**.
+
+@c11-i2-010 b
+a: No. Directa es trato peor.
+b: Es esta. **Discriminación indirecta**: disposición, criterio o práctica **aparentemente neutros** que perjudica (**art. 6.1.b**).
+c: No. Por asociación es por la relación.
+d: No. Acoso es conducta hostil.
+! Truco: **aparentemente neutros** = indirecta.
+
+@c11-i2-011 c
+a: No. Inducción es mandar discriminar.
+b: No. Represalia es castigar a quien denuncia.
+c: Es esta. **Medidas de acción positiva**: diferencias de trato para prevenir, eliminar o compensar la discriminación, mientras duren esas situaciones.
+d: No. Segregación escolar es separar al alumnado.
+! Truco: acción positiva = "mientras subsistan las situaciones".
+
+@c11-i3-017 b
+a: No. Es falso.
+b: Es esta. Falso: el asesoramiento gratuito es en el momento inmediatamente **anterior** a la denuncia, no posterior (**art. 5**).
+! Truco: **antes** de denunciar, no después.
+
+@c11-i3-018 a
+a: Es esta. Verdadero: la persona empleadora es **también responsable** del daño cuando la discriminación, incluido el acoso, ocurre en su ámbito de organización y no cumplió sus obligaciones (**art. 27**).
+b: No. Es verdadero.
+! Truco: el que manda en el sitio responde si no hizo nada para evitarlo.
+
+@c11-i4-007 c
+a: No. La estrategia para personas trans es de otra ley.
+b: No. El Comité Consultivo es de la Ley 39/2006.
+c: Es esta. La **Estrategia Estatal para la Igualdad de Trato y la No Discriminación**.
+d: No. La Autoridad Independiente protege a víctimas, no coordina territorios.
+! Truco: **colaboración territorial** = estrategia (la hacen Estado + comunidades).
+
+@c11-i4-008 d
+a: No. Es una estrategia, no una autoridad.
+b: No. Es de la Ley 39/2006.
+c: No. La Estrategia es el plan, no la autoridad.
+d: Es esta. La **Autoridad Independiente para la Igualdad de Trato y la No Discriminación**.
+! Truco: **autoridad = protege**. **Estrategia = planifica**.
+
+@c11-i5-014 c
+a: No. No es anual.
+b: No. No es trienal.
+c: Es esta. **Cuatrienal**.
+d: No. No es cada dos años.
+! Truco: cuatro años.
+
+@vo-24-020 d
+a: No. Eso es discriminación múltiple.
+b: No. Eso es el acoso.
+c: No. Eso es discriminación por asociación.
+d: Es esta. **Por error**: apreciación incorrecta de las características de la persona.
+! Truco: error = "creían que eras otra cosa".
+
+@vo-24-021 d
+a: No. Eso es acoso.
+b: No. Eso es por error.
+c: No. Eso es indirecta.
+d: Es esta. **Interseccional**: concurren o interactúan varias causas y generan una forma específica de discriminación.
+! Truco: interseccional = **mezcla que crea algo nuevo**.
+
+@vo-24-022 a
+a: Es esta. La **Inspección de Trabajo y Seguridad Social** vela por la igualdad en el empleo (**art. 9**).
+b: No. La Autoridad Independiente tiene otras funciones.
+c: No. El Ministerio Fiscal no.
+d: No. El Consejo del Sistema Nacional de Empleo no.
+! Truco: **empleo = Inspección de Trabajo**.
+
+@vo-24-023 d
+a: No. Plan Estratégico de Igualdad de Oportunidades es de la LO 3/2007.
+b: No. "Estrategia Nacional de Igualdad" no es de esta ley.
+c: No. No existe esa comisión.
+d: Es esta. **Estrategia Estatal para la Igualdad de Trato y la No Discriminación**.
+! Truco: cada ley su plan.
+
+@vo-24-024 a
+a: Es esta. **Autoridad Independiente para la Igualdad de Trato y la No Discriminación**.
+b: No. Ese Consejo no existe.
+c: No. "Comisión de Igualdad" no es.
+d: No. Instituto de la Mujer es de otra ley.
+! Truco: autoridad independiente = Ley 15/2022.
+
+@vo-25-022 a
+a: Es esta. **Interseccional**: concurren o interactúan varias causas y generan una forma específica de discriminación.
+b: No. Eso es por error.
+c: No. Eso es la discriminación **múltiple** (varias causas, simultáneas o consecutivas).
+d: No. Eso es por asociación.
+! Truco: **múltiple = por varias causas**. **Interseccional = se cruzan y crean algo propio**.
+
+@vo-25-023 c
+a: Es correcta. Por error = apreciación incorrecta.
+b: Es correcta. Por asociación = por la relación con otra persona.
+c: Es esta, la incorrecta. Una persona discriminada por dos o más causas **no** es discriminación directa: es **múltiple**.
+d: Es correcta. Interseccional.
+! Truco: cuando veas "simultánea o consecutiva por dos o más causas" = **múltiple**.
+
+@vo-25-024 b
+a: No. Dice "eficiente" y la ley dice **eficaz**.
+b: Es esta. Es discriminatoria **toda** inducción, orden o instrucción de discriminar, y debe ser **concreta, directa y eficaz** (**art. 6**).
+c: No. Dice "alguna", y la ley dice "toda".
+d: No. Dice "algunas de las causas", cuando son **cualquiera**.
+! Truco: una sola palabra cambia la frase: **toda**, **cualquiera** y **eficaz**. Lee despacio.
+
+@vo-25-025 a
+a: Es esta. El derecho se reconoce a **toda persona** con independencia de su nacionalidad, edad o residencia legal (**art. 2**).
+b: No. No hay "salvo determinadas excepciones" así.
+c: No. No solo al sector público: también al privado.
+d: No. No hay exigencia de cinco años de residencia.
+! Truco: ni nacionalidad ni años de residencia. Es la más abierta.
+
+@vo-25-026 a
+a: Es esta. El empleador **no puede preguntar** sobre la salud del aspirante (**art. 9**).
+b: No. La información salarial se exige por **vía reglamentaria**, no por norma con rango de ley.
+c: No. Dice "subsidio por cuenta ajena", y el art. 9 habla del acceso al **empleo por cuenta ajena**.
+d: No. No se pueden establecer limitaciones también en la formación para el empleo.
+! Truco: detalles que cambian: **reglamentaria** (no ley), y las limitaciones están **prohibidas**, no permitidas.
+
+@vo-25-027 d
+a: No. Anual no.
+b: No. Bianual no.
+c: No. Trienal no.
+d: Es esta. **Cuatrienal**.
+! Truco: cuatro años.

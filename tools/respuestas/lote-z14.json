@@ -1,0 +1,498 @@
+{
+ "au-52-001": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 2.1 de la Ley 15/2022",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El derecho no se limita así: la ley lo reconoce para todos, sin esa restricción.",
+   "No. Se queda corta: vale también para quien **no** tiene residencia legal.",
+   "No. No es solo para mayores de edad ni solo para españoles.",
+   "Es esta. El derecho a la igualdad de trato se reconoce a **toda persona**, con independencia de su nacionalidad, edad o de si tiene **residencia legal** o no (**art. 2.1**)."
+  ],
+  "ojo": "Truco: esta ley es la **más amplia** de las de igualdad: protege a todos, también a quienes están sin papeles."
+ },
+ "au-52-002": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 4.2 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se pueden hacer diferencias de trato si los criterios son **razonables y objetivos** (**art. 4.2**).",
+   "No. No habla de \"decisiones generales para favorecer la promoción profesional\".",
+   "No. No hace falta una ley para cada diferencia.",
+   "No. La finalidad debe ser **legítima**, no ilegítima."
+  ],
+  "ojo": "Truco: diferencias de trato válidas = **finalidad legítima + criterios razonables y objetivos**."
+ },
+ "au-52-003": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 3 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se aplica al **sector público** y a las **personas físicas o jurídicas privadas** que residan, se encuentren o actúen en España (**art. 3**).",
+   "No. No es solo al sector público institucional.",
+   "No. También a instituciones.",
+   "No. Falta el sector público y las personas jurídicas."
+  ],
+  "ojo": "Truco: público **y** privado. Persona física **y** jurídica."
+ },
+ "au-52-004": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 3 de la Ley 15/2022",
+  "correcta": 3,
+  "justificaciones": [
+   "No. \"Transformador\" no es la palabra: es **informador**.",
+   "No. No es sectorial: es transversal.",
+   "No. \"Elemental\" no es la palabra: es **transversal**.",
+   "Es esta. **Principio informador y transversal** (**art. 4**), igual que en la ley de igualdad entre mujeres y hombres."
+  ],
+  "ojo": "Truco: informador + transversal. Dos palabras que se repiten en todas las leyes de igualdad."
+ },
+ "au-52-005": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se vulnera el derecho con la **discriminación directa o indirecta, por asociación y por error, la múltiple o interseccional**, entre otras (**art. 6**).",
+   "No. El acoso no es la única vulneración.",
+   "No. Los **ajustes razonables** son medidas positivas, no una vulneración. Es **denegarlos** lo que lo es.",
+   "No. Las **medidas de acción positiva** son lícitas."
+  ],
+  "ojo": "Truco: lista corta de \"faltas\": directa, indirecta, asociación, error, múltiple, interseccional, acoso, represalia, inducción."
+ },
+ "au-52-006": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 5 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. \"Asesoramiento general por causas de exclusión\" no está entre los derechos del art. 5.",
+   "No, sí está. **Información completa y comprensible**.",
+   "No, sí está. **Asesoramiento jurídico gratuito** justo antes de denunciar.",
+   "No, sí está. Acceso integral a la información, especialmente para personas con **discapacidad**."
+  ],
+  "ojo": "Truco: el art. 5 copia la idea de la LO 1/2004: asesoramiento jurídico **antes** de la denuncia."
+ },
+ "au-52-007": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6.3 de la Ley 15/2022",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Eso es la discriminación **por error**.",
+   "Es esta. **Interseccional**: concurren o interactúan varias causas y generan una forma **específica** de discriminación (**art. 6.3**).",
+   "No. Eso es la **indirecta**.",
+   "No. Eso es el **acoso**."
+  ],
+  "ojo": "Truco: **interseccional = se mezclan y crean algo nuevo** (ser mujer, migrante y con discapacidad no es la suma, es otra cosa). **Múltiple = por dos o más causas, una tras otra o a la vez**."
+ },
+ "au-52-008": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Segregación escolar**: toda práctica que separa al alumnado por motivos socioeconómicos o por cualquiera de las causas de la ley (**art. 6**).",
+   "No. Eso es la discriminación directa.",
+   "No. Eso es la **represalia**.",
+   "No. Eso es la discriminación múltiple."
+  ],
+  "ojo": "Truco: segregación escolar = **separar al alumnado**. Escuela = alumnos."
+ },
+ "au-52-009": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6.1 de la Ley 15/2022",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Eso es discriminación **indirecta**.",
+   "Es esta. **Denegar ajustes razonables** a personas con discapacidad es discriminación directa.",
+   "No. Eso son medidas de **acción positiva**, que son lícitas.",
+   "No. Eso es **protección frente a represalias**."
+  ],
+  "ojo": "Truco: negarte un ajuste razonable es decirte \"no\" por tu discapacidad, y eso es **directa**."
+ },
+ "au-52-010": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6 de la Ley 15/2022",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Eso es la segregación escolar.",
+   "No. Eso es la discriminación por error.",
+   "No. Eso son las acciones positivas.",
+   "Es esta. **Ajustes razonables**: modificaciones y adaptaciones necesarias que no suponen **carga desproporcionada** (**art. 6**)."
+  ],
+  "ojo": "Truco: razonable = **posible**. Si es una carga desproporcionada, no hace falta."
+ },
+ "au-52-011": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 9 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El empleador **no puede preguntar** sobre las condiciones de salud del aspirante (**art. 9**).",
+   "No. No se pueden establecer limitaciones, segregaciones o exclusiones por esas causas.",
+   "No. El informe de segregación de empresas de 50 o más no está así.",
+   "No. La publicación de información salarial se puede exigir a empresas de **más de 250**, no se exige directamente así."
+  ],
+  "ojo": "Truco: tres números que no hay que mezclar: **más de 250** (información salarial, por reglamento), **50 o más** (plan de igualdad entre mujeres y hombres), **2 %** (discapacidad)."
+ },
+ "au-52-012": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 9 de la Ley 15/2022",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es solo para el sector público.",
+   "Es esta. Por vía reglamentaria se puede exigir a las empresas de **más de 250 trabajadores** que publiquen la información salarial (**art. 9**).",
+   "No. Es lo contrario: más de 250, no menos.",
+   "No. 50 no es el umbral de esta obligación."
+  ],
+  "ojo": "Truco: **250** = información salarial. **50** = planes de igualdad."
+ },
+ "au-52-013": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 14 de la Ley 15/2022",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Desleal es la que daña a la competencia.",
+   "Es esta. Publicidad discriminatoria = **ilícita** (**art. 14**).",
+   "No. Engañosa es la que engaña al consumidor.",
+   "No. Subliminal es la que actúa sin que lo notes."
+  ],
+  "ojo": "Truco: igual que en la LO 3/2007 y la LO 1/2004: publicidad discriminatoria = **ilícita**."
+ },
+ "au-52-014": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 26 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los actos o cláusulas discriminatorios son **nulos de pleno derecho** (**art. 26**).",
+   "No. No se va directamente a lo contencioso.",
+   "No. No son \"anulables de pleno derecho\": o son nulos o son anulables.",
+   "No. No hace falta recurso administrativo previo."
+  ],
+  "ojo": "Truco: \"nulos de **pleno derecho**\" es la expresión fuerte: nunca produjeron efecto."
+ },
+ "au-52-015": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 30 de la Ley 15/2022",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los órganos judiciales no fomentan colaboración entre administraciones.",
+   "Es esta. Si el demandante aporta **indicios fundados**, corresponde al **demandado** aportar una justificación **objetiva y razonable** de sus medidas y su proporcionalidad (**art. 30**).",
+   "No. No corresponde al demandante probar la discriminación completa.",
+   "No. No corresponde a la Administración valorar eso."
+  ],
+  "ojo": "Truco: **indicios** de quien reclama + **justificación** de quien discrimina. Es la inversión de la carga de la prueba."
+ },
+ "au-52-016": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 33 de la Ley 15/2022",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La \"Estrategia Nacional de Igualdad\" no es de esta ley.",
+   "No. La \"Comisión Negociadora\" no existe aquí.",
+   "No. El Plan Estratégico de Igualdad de Oportunidades es de la LO 3/2007.",
+   "Es esta. La **Estrategia Estatal para la Igualdad de Trato y la No Discriminación** (**art. 33**)."
+  ],
+  "ojo": "Truco: cada ley su estrategia: LO 3/2007 → **Plan Estratégico**. Ley 15/2022 → **Estrategia Estatal**."
+ },
+ "au-52-017": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 33 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Cuatrienal** (cada cuatro años).",
+   "No. Bimestral no.",
+   "No. Anual no.",
+   "No. Trienal no."
+  ],
+  "ojo": "Truco: **cuatro años** (como una legislatura). La Macroencuesta de violencia es cada **tres** años: no mezclar."
+ },
+ "au-52-018": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 40 de la Ley 15/2022",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Instituto de la Mujer es de igualdad entre mujeres y hombres.",
+   "No. Ese Consejo Interministerial no existe.",
+   "Es esta. La **Autoridad Independiente para la Igualdad de Trato y la No Discriminación** (**art. 40**).",
+   "No. \"Comisión de Igualdad\" no es."
+  ],
+  "ojo": "Truco: \"**Autoridad independiente**\" = es el organismo propio de esta ley. Defiende a las víctimas."
+ },
+ "au-52-019": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6.1 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Discriminación por error**: se funda en una **apreciación incorrecta** de las características de la persona (**art. 6**).",
+   "No. Eso es el acoso.",
+   "No. Eso es la discriminación por asociación.",
+   "No. Eso es la discriminación múltiple."
+  ],
+  "ojo": "Truco: error = \"te discriminan **por lo que creen que eres**\". Ejemplo: despiden a alguien por creer que es de otra religión."
+ },
+ "au-52-020": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 9 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **No**, no puede (**art. 9**).",
+   "No. Tampoco en el empleo por cuenta ajena privado.",
+   "No. La predisposición genética tampoco.",
+   "No. Ni el estado serológico."
+  ],
+  "ojo": "Truco: salud, genética y serología: **todo prohibido**. La respuesta de \"no\" es siempre la que gana."
+ },
+ "c11-i1-016": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 9 Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta, la incorrecta. Quien vela por la igualdad en el empleo es la **Inspección de Trabajo y Seguridad Social**, no \"el Ministerio de empleo\".",
+   "Es correcta. El empleador no puede preguntar por la salud del aspirante."
+  ],
+  "ojo": "Truco: Inspección de Trabajo = **vigila** el empleo."
+ },
+ "c11-i1-017": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Arts. 27 y 30 Ley 15/2022",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En **procesos penales** no se invierte la carga de la prueba.",
+   "Es esta. Quien causa discriminación **repara el daño** con una indemnización y, cuando sea posible, **restituye** a la víctima (**art. 27**)."
+  ],
+  "ojo": "Truco: reparar = **dinero + volver a como estaba**, cuando se puede."
+ },
+ "c11-i2-008": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6.2 Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Discriminación por error**.",
+   "No. Múltiple es por varias causas.",
+   "No. Acoso discriminatorio es conducta hostil.",
+   "No. Interseccional es la mezcla de causas."
+  ],
+  "ojo": "Truco: error = apreciación incorrecta."
+ },
+ "c11-i2-009": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6 Ley 15/2022",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Indirecta es la neutra que perjudica.",
+   "No. Por asociación es por la relación con otra persona.",
+   "Es esta. **Acoso**: conducta por alguna causa de discriminación, que atenta contra la dignidad y crea entorno hostil.",
+   "No. Múltiple es por varias causas."
+  ],
+  "ojo": "Truco: acoso = entorno **hostil**."
+ },
+ "c11-i2-010": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6.1.b Ley 15/2022",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Directa es trato peor.",
+   "Es esta. **Discriminación indirecta**: disposición, criterio o práctica **aparentemente neutros** que perjudica (**art. 6.1.b**).",
+   "No. Por asociación es por la relación.",
+   "No. Acoso es conducta hostil."
+  ],
+  "ojo": "Truco: **aparentemente neutros** = indirecta."
+ },
+ "c11-i2-011": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6 Ley 15/2022",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Inducción es mandar discriminar.",
+   "No. Represalia es castigar a quien denuncia.",
+   "Es esta. **Medidas de acción positiva**: diferencias de trato para prevenir, eliminar o compensar la discriminación, mientras duren esas situaciones.",
+   "No. Segregación escolar es separar al alumnado."
+  ],
+  "ojo": "Truco: acción positiva = \"mientras subsistan las situaciones\"."
+ },
+ "c11-i3-017": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 5 Ley 15/2022",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es falso.",
+   "Es esta. Falso: el asesoramiento gratuito es en el momento inmediatamente **anterior** a la denuncia, no posterior (**art. 5**)."
+  ],
+  "ojo": "Truco: **antes** de denunciar, no después."
+ },
+ "c11-i3-018": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 27 Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero: la persona empleadora es **también responsable** del daño cuando la discriminación, incluido el acoso, ocurre en su ámbito de organización y no cumplió sus obligaciones (**art. 27**).",
+   "No. Es verdadero."
+  ],
+  "ojo": "Truco: el que manda en el sitio responde si no hizo nada para evitarlo."
+ },
+ "c11-i4-007": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Ley 15/2022",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La estrategia para personas trans es de otra ley.",
+   "No. El Comité Consultivo es de la Ley 39/2006.",
+   "Es esta. La **Estrategia Estatal para la Igualdad de Trato y la No Discriminación**.",
+   "No. La Autoridad Independiente protege a víctimas, no coordina territorios."
+  ],
+  "ojo": "Truco: **colaboración territorial** = estrategia (la hacen Estado + comunidades)."
+ },
+ "c11-i4-008": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Ley 15/2022",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es una estrategia, no una autoridad.",
+   "No. Es de la Ley 39/2006.",
+   "No. La Estrategia es el plan, no la autoridad.",
+   "Es esta. La **Autoridad Independiente para la Igualdad de Trato y la No Discriminación**."
+  ],
+  "ojo": "Truco: **autoridad = protege**. **Estrategia = planifica**."
+ },
+ "c11-i5-014": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 35 Ley 15/2022",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es anual.",
+   "No. No es trienal.",
+   "Es esta. **Cuatrienal**.",
+   "No. No es cada dos años."
+  ],
+  "ojo": "Truco: cuatro años."
+ },
+ "vo-24-020": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6.1 de la Ley 15/2022",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Eso es discriminación múltiple.",
+   "No. Eso es el acoso.",
+   "No. Eso es discriminación por asociación.",
+   "Es esta. **Por error**: apreciación incorrecta de las características de la persona."
+  ],
+  "ojo": "Truco: error = \"creían que eras otra cosa\"."
+ },
+ "vo-24-021": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6.3 de la Ley 15/2022",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Eso es acoso.",
+   "No. Eso es por error.",
+   "No. Eso es indirecta.",
+   "Es esta. **Interseccional**: concurren o interactúan varias causas y generan una forma específica de discriminación."
+  ],
+  "ojo": "Truco: interseccional = **mezcla que crea algo nuevo**."
+ },
+ "vo-24-022": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 9 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La **Inspección de Trabajo y Seguridad Social** vela por la igualdad en el empleo (**art. 9**).",
+   "No. La Autoridad Independiente tiene otras funciones.",
+   "No. El Ministerio Fiscal no.",
+   "No. El Consejo del Sistema Nacional de Empleo no."
+  ],
+  "ojo": "Truco: **empleo = Inspección de Trabajo**."
+ },
+ "vo-24-023": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 33 de la Ley 15/2022",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Plan Estratégico de Igualdad de Oportunidades es de la LO 3/2007.",
+   "No. \"Estrategia Nacional de Igualdad\" no es de esta ley.",
+   "No. No existe esa comisión.",
+   "Es esta. **Estrategia Estatal para la Igualdad de Trato y la No Discriminación**."
+  ],
+  "ojo": "Truco: cada ley su plan."
+ },
+ "vo-24-024": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 40 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Autoridad Independiente para la Igualdad de Trato y la No Discriminación**.",
+   "No. Ese Consejo no existe.",
+   "No. \"Comisión de Igualdad\" no es.",
+   "No. Instituto de la Mujer es de otra ley."
+  ],
+  "ojo": "Truco: autoridad independiente = Ley 15/2022."
+ },
+ "vo-25-022": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6.3 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Interseccional**: concurren o interactúan varias causas y generan una forma específica de discriminación.",
+   "No. Eso es por error.",
+   "No. Eso es la discriminación **múltiple** (varias causas, simultáneas o consecutivas).",
+   "No. Eso es por asociación."
+  ],
+  "ojo": "Truco: **múltiple = por varias causas**. **Interseccional = se cruzan y crean algo propio**."
+ },
+ "vo-25-023": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6 de la Ley 15/2022",
+  "correcta": 2,
+  "justificaciones": [
+   "Es correcta. Por error = apreciación incorrecta.",
+   "Es correcta. Por asociación = por la relación con otra persona.",
+   "Es esta, la incorrecta. Una persona discriminada por dos o más causas **no** es discriminación directa: es **múltiple**.",
+   "Es correcta. Interseccional."
+  ],
+  "ojo": "Truco: cuando veas \"simultánea o consecutiva por dos o más causas\" = **múltiple**."
+ },
+ "vo-25-024": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 6.2 de la Ley 15/2022",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Dice \"eficiente\" y la ley dice **eficaz**.",
+   "Es esta. Es discriminatoria **toda** inducción, orden o instrucción de discriminar, y debe ser **concreta, directa y eficaz** (**art. 6**).",
+   "No. Dice \"alguna\", y la ley dice \"toda\".",
+   "No. Dice \"algunas de las causas\", cuando son **cualquiera**."
+  ],
+  "ojo": "Truco: una sola palabra cambia la frase: **toda**, **cualquiera** y **eficaz**. Lee despacio."
+ },
+ "vo-25-025": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 2 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El derecho se reconoce a **toda persona** con independencia de su nacionalidad, edad o residencia legal (**art. 2**).",
+   "No. No hay \"salvo determinadas excepciones\" así.",
+   "No. No solo al sector público: también al privado.",
+   "No. No hay exigencia de cinco años de residencia."
+  ],
+  "ojo": "Truco: ni nacionalidad ni años de residencia. Es la más abierta."
+ },
+ "vo-25-026": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 9 de la Ley 15/2022",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El empleador **no puede preguntar** sobre la salud del aspirante (**art. 9**).",
+   "No. La información salarial se exige por **vía reglamentaria**, no por norma con rango de ley.",
+   "No. Dice \"subsidio por cuenta ajena\", y el art. 9 habla del acceso al **empleo por cuenta ajena**.",
+   "No. No se pueden establecer limitaciones también en la formación para el empleo."
+  ],
+  "ojo": "Truco: detalles que cambian: **reglamentaria** (no ley), y las limitaciones están **prohibidas**, no permitidas."
+ },
+ "vo-25-027": {
+  "bloque": "igualdad-ley15-2022",
+  "precepto": "Art. 34 de la Ley 15/2022",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Anual no.",
+   "No. Bianual no.",
+   "No. Trienal no.",
+   "Es esta. **Cuatrienal**."
+  ],
+  "ojo": "Truco: cuatro años."
+ }
+}
