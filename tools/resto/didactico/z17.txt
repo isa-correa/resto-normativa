@@ -1,0 +1,173 @@
+@au-55-001 a
+a: Es esta. Entró en vigor el **1 de noviembre de 2024**, el día después de su publicación (**disposición final novena**).
+b: No. 30 de octubre es la fecha de la ley, no de su entrada en vigor.
+c: No. No son 20 días.
+d: No. 31 de octubre es el día de su publicación.
+! Truco: **ley del 30 de octubre**, publicada el **31**, en vigor el **1 de noviembre**. Tres fechas seguidas, igual que la Ley 4/2023.
+
+@au-55-002 c
+a: No. No es un tratamiento exclusivo.
+b: No. No crea hospitales especializados.
+c: Es esta. **Mejorar la calidad de vida** y el acceso a servicios especializados de personas con **ELA y otras enfermedades de alta complejidad** (**art. 1**).
+d: No. No es solo laboral.
+! Truco: "calidad de vida" es la palabra clave: está hasta en el título de la ley.
+
+@au-55-003 b
+a: No. Fomentar la participación no es el objeto.
+b: Es esta. Establecer un **marco jurídico** que refleje el compromiso de la sociedad y las administraciones (**art. 1**).
+c: No. Eliminar la discriminación no es el objeto principal.
+d: No. No es solo acceso sanitario.
+! Truco: objeto = **marco jurídico** de compromiso.
+
+@au-55-004 a
+a: Es esta. Personas con **enfermedades neurológicas irreversibles y de alta complejidad**, entre ellas la ELA (**art. 2**).
+b: No. No solo ELA.
+c: No. No se pide un grado de discapacidad.
+d: No. El cáncer no entra.
+! Truco: **ELA y similares**: neurológicas, irreversibles y complejas.
+
+@au-55-005 a
+a: Es esta. "Haber tenido una **respuesta significativa al tratamiento**" **no** es criterio: al contrario, son enfermedades **sin cura**.
+b: No, sí es criterio. Precisar cuidados sociales y sanitarios **complejos**.
+c: No, sí es criterio. Ser **irreversible**.
+d: No, sí es criterio. Tener **rápida progresión**.
+! Truco: los criterios son los **malos**: irreversible, rápida progresión, cuidados complejos. Si ves algo positivo, no es criterio.
+
+@au-55-006 b
+a: No. Un mes no.
+b: Es esta. **Tres meses** (**art. 4**).
+c: No. Doce no.
+d: No. Seis no.
+! Truco: **3 meses** para revisar discapacidad.
+
+@au-55-007 c
+a: No. No hay meses fijos.
+b: No. No es solo en el primer mes.
+c: Es esta. Se puede pedir la revisión **en cualquier momento** a instancia de la persona (**art. 4**).
+d: No. No es una vez al año.
+! Truco: como la enfermedad avanza rápido, se puede pedir **cuando haga falta**.
+
+@au-55-008 c
+a: No. Sí se reconoce.
+b: No. No hay que esperar a una valoración de un mes.
+c: Es esta. Se otorga **Grado I desde el diagnóstico** (**art. 5**), y luego se va revisando.
+d: No. El Grado III no es el inicial. Hay un **Grado III+** en la Ley 39/2006 para ELA avanzada.
+! Truco: **empiezas en el Grado I** desde el diagnóstico y subes según avance la enfermedad.
+
+@au-55-009 c
+a: No. Un año no.
+b: No. Seis meses no.
+c: Es esta. **Tres meses** (**art. 5**).
+d: No. Doce meses no.
+! Truco: tres meses, igual que la revisión de discapacidad.
+
+@au-55-010 a
+a: Es esta. **3 meses desde la solicitud** (**art. 5**).
+b: No. No es desde la entrada en vigor.
+c: No. Nueve meses no.
+d: No. Seis meses no.
+! Truco: **3 meses desde que lo pides**.
+
+@au-55-011 c
+a: No. La prestación no contributiva no es esta medida.
+b: No. No es "en todo caso" ni obligación de abonar todos los gastos.
+c: Es esta. El Gobierno **creará y regulará el Registro Estatal de Enfermedades Neurodegenerativas** (**DA 4ª**).
+d: No. No es una estrategia estatal para ELA.
+! Truco: **12 meses** y **registro**.
+
+@au-55-012 b
+a: No. No hay red de hospitales exclusivos.
+b: Es esta. El **Registro Estatal de Enfermedades Neurodegenerativas** (**DA 4ª**).
+c: No. No crea ese Consejo.
+d: No. No hay sistema de seguros privados.
+! Truco: la palabra es **registro** (una base de datos).
+
+@au-55-013 d
+a: No. Dos años no.
+b: No. Seis meses no.
+c: No. Dieciocho meses no.
+d: Es esta. **12 meses** (**DA 4ª**).
+! Truco: un año para el Registro. Dos años para el análisis del cumplimiento.
+
+@au-55-014 d
+a: No. No solo los ministerios.
+b: No. No es con las entidades locales.
+c: No. No son las locales ni los centros de salud.
+d: Es esta. Los **ministerios competentes, las comunidades autónomas y las plataformas y asociaciones de personas afectadas** (**DA 8ª**).
+! Truco: **tres**: ministerios + comunidades + asociaciones de afectados.
+
+@au-55-015 c
+a: No. Cinco años no.
+b: No. Tres años no.
+c: Es esta. **Dos años** (**DA 8ª**).
+d: No. Un año no.
+! Truco: **2 años** desde la publicación en el BOE.
+
+@c11-i1-014 a
+a: Es esta. Quien tenga reconocido el **Grado III+** accede a una prestación económica vinculada al servicio, destinada a **ayuda a domicilio** (o asistencia personal).
+b: No. No se crea un "Grado IV": se crea el **Grado III+**.
+! Truco: **III+**, nunca "Grado IV".
+
+@c11-i1-020 a
+a: Es esta, la incorrecta. La ley es para enfermedades neurológicas **irreversibles**, no "reversibles".
+b: Es correcta. El Gobierno creará el Registro Estatal de Enfermedades Neurodegenerativas.
+! Truco: irreversible. Si ves "reversible", es la trampa.
+
+@c11-i3-024 a
+a: Es esta. Verdadero: se considera discapacidad igual o superior al 33 % a las personas incluidas en la ley con situación reconocida de dependencia o determinadas pensiones (**art. 3**).
+b: No. Es verdadero.
+! Truco: el art. 3 **evita el trámite de valorar de nuevo** la discapacidad: si ya tienes dependencia, se entiende que tienes el 33 %.
+
+@c11-i3-025 b
+a: No. Es falso.
+b: Es esta. Falso: no se exige un **85 %** de discapacidad. Lo que importa es el tipo de enfermedad.
+! Truco: números tipo 85 % no salen aquí. Lo que cuenta es la **enfermedad**.
+
+@c11-i5-021 c
+a: No. Seis meses no.
+b: No. Dos meses no.
+c: Es esta. **Tres meses** (**art. 4**).
+d: No. Un mes no.
+! Truco: **3 meses**.
+
+@c11-i5-022 b
+a: No. Seis meses no.
+b: Es esta. **Tres meses** (**art. 5**).
+c: No. Dos meses no.
+d: No. Un mes no.
+! Truco: 3 meses, igual que lo anterior.
+
+@vo-24-036 b
+a: No. Las cardiovasculares no entran.
+b: Es esta. **Otras enfermedades o procesos neurológicos irreversibles y de alta complejidad** en su cuidado (**art. 2**).
+c: No. No cualquier enfermedad neurológica, solo las irreversibles y de alta complejidad.
+d: No. No es solo para la ELA.
+! Truco: ELA **y otras** neurológicas graves.
+
+@vo-24-037 c
+a: No. Un mes no.
+b: No. Seis meses no.
+c: Es esta. **Tres meses** (**art. 4.2**).
+d: No. Un año no.
+! Truco: 3 meses.
+
+@vo-25-034 d
+a: Es correcta. Pensionistas con incapacidad permanente en ciertos grados se asimilan a un 33 %.
+b: Es correcta. Quienes tengan reconocida dependencia entran.
+c: Es correcta. Pensionistas de clases pasivas con jubilación o retiro por incapacidad.
+d: Es esta, la incorrecta. Habla de personas **excluidas** del ámbito y de **incapacidad temporal**: no tiene sentido.
+! Truco: si una opción habla de gente "excluida" del ámbito, no puede ser la que se beneficia.
+
+@vo-25-035 b
+a: No. No son seis meses desde la primera resolución.
+b: Es esta. **Tres meses desde la solicitud** de revisión (**art. 4.2**).
+c: No. Seis meses no.
+d: No. Sí hay plazo: no es de oficio.
+! Truco: **3 meses desde la solicitud**.
+
+@vo-25-036 b
+a: No. Un año no.
+b: Es esta. **Dos años** desde la publicación en el BOE (**DA 8ª**).
+c: No. Tres años no.
+d: No. Seis meses no.
+! Truco: 2 años para analizar el cumplimiento.

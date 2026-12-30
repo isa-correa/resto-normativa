@@ -1,0 +1,306 @@
+{
+ "au-55-001": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Disposición final novena de la Ley 3/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Entró en vigor el **1 de noviembre de 2024**, el día después de su publicación (**disposición final novena**).",
+   "No. 30 de octubre es la fecha de la ley, no de su entrada en vigor.",
+   "No. No son 20 días.",
+   "No. 31 de octubre es el día de su publicación."
+  ],
+  "ojo": "Truco: **ley del 30 de octubre**, publicada el **31**, en vigor el **1 de noviembre**. Tres fechas seguidas, igual que la Ley 4/2023."
+ },
+ "au-55-002": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Art. 1 de la Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es un tratamiento exclusivo.",
+   "No. No crea hospitales especializados.",
+   "Es esta. **Mejorar la calidad de vida** y el acceso a servicios especializados de personas con **ELA y otras enfermedades de alta complejidad** (**art. 1**).",
+   "No. No es solo laboral."
+  ],
+  "ojo": "Truco: \"calidad de vida\" es la palabra clave: está hasta en el título de la ley."
+ },
+ "au-55-003": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Art. 1 de la Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Fomentar la participación no es el objeto.",
+   "Es esta. Establecer un **marco jurídico** que refleje el compromiso de la sociedad y las administraciones (**art. 1**).",
+   "No. Eliminar la discriminación no es el objeto principal.",
+   "No. No es solo acceso sanitario."
+  ],
+  "ojo": "Truco: objeto = **marco jurídico** de compromiso."
+ },
+ "au-55-004": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Art. 2 de la Ley 3/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Personas con **enfermedades neurológicas irreversibles y de alta complejidad**, entre ellas la ELA (**art. 2**).",
+   "No. No solo ELA.",
+   "No. No se pide un grado de discapacidad.",
+   "No. El cáncer no entra."
+  ],
+  "ojo": "Truco: **ELA y similares**: neurológicas, irreversibles y complejas."
+ },
+ "au-55-005": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Art. 2 de la Ley 3/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. \"Haber tenido una **respuesta significativa al tratamiento**\" **no** es criterio: al contrario, son enfermedades **sin cura**.",
+   "No, sí es criterio. Precisar cuidados sociales y sanitarios **complejos**.",
+   "No, sí es criterio. Ser **irreversible**.",
+   "No, sí es criterio. Tener **rápida progresión**."
+  ],
+  "ojo": "Truco: los criterios son los **malos**: irreversible, rápida progresión, cuidados complejos. Si ves algo positivo, no es criterio."
+ },
+ "au-55-006": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Art. 4 de la Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Un mes no.",
+   "Es esta. **Tres meses** (**art. 4**).",
+   "No. Doce no.",
+   "No. Seis no."
+  ],
+  "ojo": "Truco: **3 meses** para revisar discapacidad."
+ },
+ "au-55-007": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Art. 4 de la Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No hay meses fijos.",
+   "No. No es solo en el primer mes.",
+   "Es esta. Se puede pedir la revisión **en cualquier momento** a instancia de la persona (**art. 4**).",
+   "No. No es una vez al año."
+  ],
+  "ojo": "Truco: como la enfermedad avanza rápido, se puede pedir **cuando haga falta**."
+ },
+ "au-55-008": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Art. 5 de la Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí se reconoce.",
+   "No. No hay que esperar a una valoración de un mes.",
+   "Es esta. Se otorga **Grado I desde el diagnóstico** (**art. 5**), y luego se va revisando.",
+   "No. El Grado III no es el inicial. Hay un **Grado III+** en la Ley 39/2006 para ELA avanzada."
+  ],
+  "ojo": "Truco: **empiezas en el Grado I** desde el diagnóstico y subes según avance la enfermedad."
+ },
+ "au-55-009": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Art. 5 de la Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Un año no.",
+   "No. Seis meses no.",
+   "Es esta. **Tres meses** (**art. 5**).",
+   "No. Doce meses no."
+  ],
+  "ojo": "Truco: tres meses, igual que la revisión de discapacidad."
+ },
+ "au-55-010": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Art. 5 de la Ley 3/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **3 meses desde la solicitud** (**art. 5**).",
+   "No. No es desde la entrada en vigor.",
+   "No. Nueve meses no.",
+   "No. Seis meses no."
+  ],
+  "ojo": "Truco: **3 meses desde que lo pides**."
+ },
+ "au-55-011": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Disposición adicional cuarta de la Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La prestación no contributiva no es esta medida.",
+   "No. No es \"en todo caso\" ni obligación de abonar todos los gastos.",
+   "Es esta. El Gobierno **creará y regulará el Registro Estatal de Enfermedades Neurodegenerativas** (**DA 4ª**).",
+   "No. No es una estrategia estatal para ELA."
+  ],
+  "ojo": "Truco: **12 meses** y **registro**."
+ },
+ "au-55-012": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Disposición adicional cuarta de la Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hay red de hospitales exclusivos.",
+   "Es esta. El **Registro Estatal de Enfermedades Neurodegenerativas** (**DA 4ª**).",
+   "No. No crea ese Consejo.",
+   "No. No hay sistema de seguros privados."
+  ],
+  "ojo": "Truco: la palabra es **registro** (una base de datos)."
+ },
+ "au-55-013": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Disposición adicional cuarta de la Ley 3/2024",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Dos años no.",
+   "No. Seis meses no.",
+   "No. Dieciocho meses no.",
+   "Es esta. **12 meses** (**DA 4ª**)."
+  ],
+  "ojo": "Truco: un año para el Registro. Dos años para el análisis del cumplimiento."
+ },
+ "au-55-014": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Disposición adicional octava de la Ley 3/2024",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No solo los ministerios.",
+   "No. No es con las entidades locales.",
+   "No. No son las locales ni los centros de salud.",
+   "Es esta. Los **ministerios competentes, las comunidades autónomas y las plataformas y asociaciones de personas afectadas** (**DA 8ª**)."
+  ],
+  "ojo": "Truco: **tres**: ministerios + comunidades + asociaciones de afectados."
+ },
+ "au-55-015": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Disposición adicional octava de la Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Cinco años no.",
+   "No. Tres años no.",
+   "Es esta. **Dos años** (**DA 8ª**).",
+   "No. Un año no."
+  ],
+  "ojo": "Truco: **2 años** desde la publicación en el BOE."
+ },
+ "c11-i1-014": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Ley 3/2024 (Grado III+)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Quien tenga reconocido el **Grado III+** accede a una prestación económica vinculada al servicio, destinada a **ayuda a domicilio** (o asistencia personal).",
+   "No. No se crea un \"Grado IV\": se crea el **Grado III+**."
+  ],
+  "ojo": "Truco: **III+**, nunca \"Grado IV\"."
+ },
+ "c11-i1-020": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Ley 3/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta, la incorrecta. La ley es para enfermedades neurológicas **irreversibles**, no \"reversibles\".",
+   "Es correcta. El Gobierno creará el Registro Estatal de Enfermedades Neurodegenerativas."
+  ],
+  "ojo": "Truco: irreversible. Si ves \"reversible\", es la trampa."
+ },
+ "c11-i3-024": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Ley 3/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero: se considera discapacidad igual o superior al 33 % a las personas incluidas en la ley con situación reconocida de dependencia o determinadas pensiones (**art. 3**).",
+   "No. Es verdadero."
+  ],
+  "ojo": "Truco: el art. 3 **evita el trámite de valorar de nuevo** la discapacidad: si ya tienes dependencia, se entiende que tienes el 33 %."
+ },
+ "c11-i3-025": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es falso.",
+   "Es esta. Falso: no se exige un **85 %** de discapacidad. Lo que importa es el tipo de enfermedad."
+  ],
+  "ojo": "Truco: números tipo 85 % no salen aquí. Lo que cuenta es la **enfermedad**."
+ },
+ "c11-i5-021": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Seis meses no.",
+   "No. Dos meses no.",
+   "Es esta. **Tres meses** (**art. 4**).",
+   "No. Un mes no."
+  ],
+  "ojo": "Truco: **3 meses**."
+ },
+ "c11-i5-022": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Seis meses no.",
+   "Es esta. **Tres meses** (**art. 5**).",
+   "No. Dos meses no.",
+   "No. Un mes no."
+  ],
+  "ojo": "Truco: 3 meses, igual que lo anterior."
+ },
+ "vo-24-036": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Art. 2 de la Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las cardiovasculares no entran.",
+   "Es esta. **Otras enfermedades o procesos neurológicos irreversibles y de alta complejidad** en su cuidado (**art. 2**).",
+   "No. No cualquier enfermedad neurológica, solo las irreversibles y de alta complejidad.",
+   "No. No es solo para la ELA."
+  ],
+  "ojo": "Truco: ELA **y otras** neurológicas graves."
+ },
+ "vo-24-037": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Art. 4.2 de la Ley 3/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Un mes no.",
+   "No. Seis meses no.",
+   "Es esta. **Tres meses** (**art. 4.2**).",
+   "No. Un año no."
+  ],
+  "ojo": "Truco: 3 meses."
+ },
+ "vo-25-034": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Art. 3 de la Ley 3/2024",
+  "correcta": 3,
+  "justificaciones": [
+   "Es correcta. Pensionistas con incapacidad permanente en ciertos grados se asimilan a un 33 %.",
+   "Es correcta. Quienes tengan reconocida dependencia entran.",
+   "Es correcta. Pensionistas de clases pasivas con jubilación o retiro por incapacidad.",
+   "Es esta, la incorrecta. Habla de personas **excluidas** del ámbito y de **incapacidad temporal**: no tiene sentido."
+  ],
+  "ojo": "Truco: si una opción habla de gente \"excluida\" del ámbito, no puede ser la que se beneficia."
+ },
+ "vo-25-035": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Art. 4.2 de la Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No son seis meses desde la primera resolución.",
+   "Es esta. **Tres meses desde la solicitud** de revisión (**art. 4.2**).",
+   "No. Seis meses no.",
+   "No. Sí hay plazo: no es de oficio."
+  ],
+  "ojo": "Truco: **3 meses desde la solicitud**."
+ },
+ "vo-25-036": {
+  "bloque": "igualdad-ley3-2024",
+  "precepto": "Disposición adicional octava de la Ley 3/2024",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Un año no.",
+   "Es esta. **Dos años** desde la publicación en el BOE (**DA 8ª**).",
+   "No. Tres años no.",
+   "No. Seis meses no."
+  ],
+  "ojo": "Truco: 2 años para analizar el cumplimiento."
+ }
+}
