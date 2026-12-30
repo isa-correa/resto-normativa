@@ -829,7 +829,7 @@
     p.opciones.forEach(function (o, i) {
       h += '<div class="razon' + (ok.indexOf(i) >= 0 ? " es" : "") + '"><b class="l">' + LETRAS[i] + ")</b><span>" + rico(p.justificaciones[i]) + "</span></div>";
     });
-    if (p.ojo) h += '<p class="ojo"><b>Ojo:</b> ' + rico(p.ojo) + "</p>";
+    if (p.ojo) h += '<p class="ojo"><b>Truco:</b> ' + rico(p.ojo) + "</p>";
     if (p.revisar) h += '<p class="revisar"><b>Por confirmar:</b> ' + rico(p.revisar) + " Comprueba esta respuesta con tu academia.</p>";
     if (tieneApuntes(id)) h += '<button type="button" class="btn-apoyo" data-a="apuntes" data-v="' + id + '">' + ICONOS.libro + "Consultar apuntes</button>";
     return h + "</div></article>";

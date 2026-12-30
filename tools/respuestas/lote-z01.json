@@ -1,92 +1,182 @@
 {
-"au-47-001": {"bloque": "igualdad-lo1-2004", "precepto": "Art. 21.1 de la LO 1/2004", "correcta": 1, "justificaciones": [
- "No. La movilidad **funcional** (cambiar de tareas dentro de la empresa) no está en la lista. La ley habla de movilidad **geográfica**, o sea, cambiar de ciudad o de centro.",
- "Es esta. El **art. 21.1** da a la trabajadora víctima derecho a **reducir o reordenar su jornada**, para que pueda ir a juzgados, citas y recursos de ayuda sin perder el empleo.",
- "No. Se puede extinguir el contrato, sí, pero eso da derecho a **paro** (situación legal de desempleo), no a jubilación. Mezclar con jubilación es la trampa.",
- "No. Es la misma idea que la movilidad geográfica, pero con otro nombre. La ley no dice “territorial”: dice **geográfica**."],
- "ojo": "Truco: el art. 21 es el de **derechos de trabajo**. Piensa en lo que necesitaría una trabajadora para protegerse: menos horas o horario distinto, irse a otro sitio, y poder dejar el trabajo sin perder el paro."},
-"au-47-002": {"bloque": "igualdad-lo1-2004", "precepto": "Art. 23 de la LO 1/2004", "correcta": 0, "justificaciones": [
- "Es esta. El **art. 23** abre su lista de formas de acreditar la violencia con la **sentencia condenatoria**. Es la prueba más fuerte.",
- "No. Una baja médica dice que estás enferma, pero no prueba que haya habido violencia de género.",
- "No. Ese parte no es un medio del art. 23. Para menores sí valen documentos sanitarios, pero comunicados a la Fiscalía o al juzgado.",
- "No. Haber denunciado no basta por sí solo: la denuncia empieza el proceso, pero no lo prueba. Hace falta una orden de protección, una resolución del juez o un informe de la Fiscalía."],
- "ojo": "Ojo: el art. 23 tiene más opciones que la sentencia (orden de protección, informe del Fiscal, informe de servicios sociales). La pregunta del aula es de las que se quedan con la primera de la lista. La **denuncia sola nunca** acredita."},
-"au-47-003": {"bloque": "igualdad-lo1-2004", "precepto": "Art. 10 de la LO 1/2004", "correcta": 1, "justificaciones": [
- "No. Que una publicidad sea pública no la hace ilegal.",
- "Es esta. El **art. 10** declara ilícita la publicidad que use la imagen de la mujer de forma **discriminatoria** (la ley añade vejatoria).",
- "No. “Sexista” es una palabra de la calle, pero la ley no la usa en este artículo.",
- "No. Que sea comercial es lo normal en un anuncio. Lo ilegal es el trato a la mujer."],
- "ojo": "Truco: esta ley **protege a la mujer**, así que lo ilícito es la publicidad que la trata como inferior: discriminatoria o vejatoria. Las otras palabras son de relleno."},
-"au-47-004": {"bloque": "igualdad-lo1-2004", "precepto": "Arts. 27 y 28 de la LO 1/2004", "correcta": 2, "justificaciones": [
- "No. No tienen acceso **directo**: son colectivo **prioritario**. Prioridad significa pasar por delante de otros, no saltarse la cola.",
- "No. La ayuda no es para **todas** las víctimas, y no son dieciocho meses.",
- "Es esta. El **art. 28** las considera **colectivo prioritario** para viviendas protegidas y residencias públicas de mayores.",
- "No. La ayuda de pago único no es para todas: solo para quien tenga pocos ingresos y difícil acceso al empleo. Y son **seis meses** de subsidio (doce si hay discapacidad del 33 % o más), con lo que aquí fallan dos cosas."],
- "ojo": "Truco: fíjate en las palabras **“todas”**, **“directo”** y **“en todo caso”**. En esta ley casi todo tiene condiciones, y esas palabras suelen ser la trampa."},
-"au-47-005": {"bloque": "igualdad-lo1-2004", "precepto": "Arts. 1, 10 y 20 de la LO 1/2004", "correcta": 3, "justificaciones": [
- "No. El asesoramiento jurídico gratuito es **antes** de denunciar (justo antes de interponer la denuncia), no solo después. Así sabe qué hacer antes de dar el paso.",
- "No. No todas las víctimas reciben una prestación económica “en todo caso”: depende de sus circunstancias.",
- "No. La violencia de género incluye **mucho más** que la física: psicológica, agresiones a la libertad sexual, amenazas, coacciones y privación arbitraria de libertad.",
- "Es esta. El **art. 10** declara ilícita la publicidad que use la imagen de la mujer de forma vejatoria o discriminatoria."],
- "ojo": "Truco: cuando una opción diga “**solo** actos de violencia física” o “**únicamente** después de…”, desconfía. Esta ley siempre amplía, nunca reduce."},
-"au-47-006": {"bloque": "igualdad-lo1-2004", "precepto": "Art. 27.1 de la LO 1/2004", "correcta": 3, "justificaciones": [
- "No. El límite no es el salario mínimo entero, sino **menos**.",
- "No. El 90 % tampoco: es más alto que el límite real.",
- "No. No se da “en todos los supuestos”: hace falta tener pocos ingresos y especiales dificultades para encontrar empleo.",
- "Es esta. La ayuda es para quien tenga rentas **no superiores al 75 % del SMI**, y además lo tenga difícil para trabajar por su edad, su formación o su situación."],
- "ojo": "Truco: **75 % del SMI** y **6 meses** de subsidio (12 si discapacidad igual o superior al 33 %). Dos números que caen siempre juntos."},
-"au-47-007": {"bloque": "igualdad-lo1-2004", "precepto": "Art. 21.1 y 21.2 de la LO 1/2004", "correcta": 1, "justificaciones": [
- "Sí es un derecho real (cambio de centro de trabajo), así que no es la respuesta.",
- "Es esta, y es la falsa que hay que marcar. La suspensión del contrato y la extinción **sí dan derecho a paro** (art. 21.2). La opción dice lo contrario, y por eso es incorrecta.",
- "Sí es un derecho real (movilidad geográfica), así que no se marca.",
- "Sí es un derecho real (reducir o reordenar el tiempo de trabajo), así que no se marca."],
- "ojo": "Truco: si una víctima tiene que dejar el trabajo para protegerse, sería absurdo que se quedara sin paro. Por eso la ley lo cubre. Si ves “no dando lugar a desempleo”, es falso."},
-"au-47-008": {"bloque": "igualdad-lo1-2004", "precepto": "Art. 1.3 de la LO 1/2004", "correcta": 0, "justificaciones": [
- "Es esta. La violencia de género es **toda** violencia física y psicológica, e incluye agresiones a la libertad sexual, amenazas, coacciones y privación arbitraria de libertad (**art. 1.3**).",
- "No. “Se limita a” recorta la lista, y la ley no limita nada.",
- "No. También recorta: deja fuera amenazas y coacciones.",
- "No. Deja fuera la privación arbitraria de libertad, que sí está incluida."],
- "ojo": "Truco: aprende la lista completa como un paquete: **física, psicológica, libertad sexual, amenazas, coacciones y privación arbitraria de libertad**. Las trampas siempre quitan una."},
-"au-47-009": {"bloque": "igualdad-lo1-2004", "precepto": "Art. 21.5 de la LO 1/2004", "correcta": 3, "justificaciones": [
- "No. La ley sí lo contempla: está en el art. 21.5.",
- "No. No es un año.",
- "No. No es indefinido: tiene límite.",
- "Es esta. A la autónoma que cese su actividad para protegerse se le suspende la obligación de cotizar durante **seis meses**, y esos meses cuentan igualmente como cotizados."],
- "ojo": "Truco: **seis meses** sale varias veces en esta ley (cotización de la autónoma, bonificación de la interinidad por movilidad, ayuda de pago único). No los confundas: aquí son seis meses de **no pagar cuota**."},
-"au-47-010": {"bloque": "igualdad-lo1-2004", "precepto": "LO 1/2004", "correcta": 0, "justificaciones": [
- "Es esta. La ley de medidas de protección integral contra la violencia de género es la **LO 1/2004, de 28 de diciembre**.",
- "No. No existe una LO 1/2006 de esa fecha.",
- "No. Mezcla un número y una fecha que no van juntos.",
- "No. La ley es de 2004, no de 2005."],
- "ojo": "Truco: **1/2004 = violencia de género; 3/2007 = igualdad**. El número 1 de 2004 y el 3 de 2007 son los dos que más se piden."},
-"au-47-011": {"bloque": "igualdad-lo1-2004", "precepto": "Art. 1.1 de la LO 1/2004", "correcta": 0, "justificaciones": [
- "Es esta. Abarca a **parejas actuales y pasadas**, **aun sin convivencia**. Lo que cuenta es la relación de afectividad, no vivir juntos.",
- "No. Incluye las parejas pasadas, sí, pero **no exige convivencia**.",
- "No. Solo recoge parejas actuales y además exige convivir. Falla dos veces.",
- "No. Solo recoge parejas actuales, y la ley incluye también a las que ya han terminado."],
- "ojo": "Truco: marca siempre la opción que tenga **“sean o hayan sido”** y **“aun sin convivencia”**. Las otras quitan una de las dos."},
-"au-47-012": {"bloque": "igualdad-lo1-2004", "precepto": "Art. 1.3 de la LO 1/2004", "correcta": 2, "justificaciones": [
- "Sí está incluida (coacciones), así que no es la respuesta.",
- "Sí está incluida (amenazas), así que no se marca.",
- "Es esta. La ley habla de **privación arbitraria** de libertad. La privación **legal** (por ejemplo, una detención con orden del juez) no es violencia, y por eso no entra.",
- "Sí está incluida (agresiones a la libertad sexual), así que no se marca."],
- "ojo": "Truco: **arbitraria** es lo que está prohibido, **legal** es lo normal. Una sola palabra cambia la respuesta."},
-"au-47-013": {"bloque": "igualdad-lo1-2004", "precepto": "Art. 30 de la LO 1/2004", "correcta": 0, "justificaciones": [
- "Es esta. El **Observatorio Estatal de Violencia sobre la Mujer** es el que asesora, evalúa, colabora con las instituciones, hace informes y estudios y propone actuaciones.",
- "No. El Consejo de Participación de la Mujer no es el órgano de esta ley.",
- "No. El Consejo Interterritorial es de **salud**, coordina el Sistema Nacional de Salud con las comunidades. Solo aparece aquí por el protocolo sanitario.",
- "No. Los juzgados **juzgan**: no asesoran ni hacen estudios."],
- "ojo": "Truco para el organigrama: **Observatorio = el que mira y aconseja** (informes, estudios, propuestas). **Delegación del Gobierno = la que decide y dirige** (formula políticas, Macroencuesta). **Juzgados = juzgan**. **Fuerzas de Seguridad = protegen y vigilan**."},
-"au-47-014": {"bloque": "igualdad-lo1-2004", "precepto": "Art. 23 de la LO 1/2004", "correcta": 3, "justificaciones": [
- "Sí vale, así que no es la respuesta: la sentencia condenatoria es el primer medio de la lista.",
- "Sí vale, así que no se marca: el informe de servicios sociales, especializados o de acogida.",
- "Sí vale, así que no se marca: la orden de protección.",
- "Es esta. Un informe del Ministerio de Igualdad **no está** entre los medios del art. 23. Igualdad **diseña la política**, pero no certifica casos concretos. Quien informa es la Fiscalía o los servicios sociales."],
- "ojo": "Truco: acreditan los que **ven el caso de cerca**: el juez (sentencia, orden de protección), el Fiscal y los servicios sociales. Un ministerio queda lejos."},
-"au-47-015": {"bloque": "igualdad-lo1-2004", "precepto": "Art. 30.2 de la LO 1/2004", "correcta": 0, "justificaciones": [
- "Es esta. El Observatorio envía **cada año** un informe sobre cómo evoluciona la violencia, con los delitos aplicados y si las medidas de protección funcionan.",
- "No. No es cada seis meses.",
- "No. No es cada tres meses.",
- "No. No es cada cuatro meses."],
- "ojo": "Truco: **Observatorio = informe anual. Macroencuesta (Delegación) = cada tres años.** Se confunden mucho: uno es anual, el otro trienal."}
+ "au-47-001": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 21.1 de la LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La movilidad **funcional** (cambiar de tareas dentro de la empresa) no está en la lista. La ley habla de movilidad **geográfica**, o sea, cambiar de ciudad o de centro.",
+   "Es esta. El **art. 21.1** da a la trabajadora víctima derecho a **reducir o reordenar su jornada**, para que pueda ir a juzgados, citas y recursos de ayuda sin perder el empleo.",
+   "No. Se puede extinguir el contrato, sí, pero eso da derecho a **paro** (situación legal de desempleo), no a jubilación. Mezclar con jubilación es la trampa.",
+   "No. Es la misma idea que la movilidad geográfica, pero con otro nombre. La ley no dice “territorial”: dice **geográfica**."
+  ],
+  "ojo": "el art. 21 es el de **derechos de trabajo**. Piensa en lo que necesitaría una trabajadora para protegerse: menos horas o horario distinto, irse a otro sitio, y poder dejar el trabajo sin perder el paro."
+ },
+ "au-47-002": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 23 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **art. 23** abre su lista de formas de acreditar la violencia con la **sentencia condenatoria**. Es la prueba más fuerte.",
+   "No. Una baja médica dice que estás enferma, pero no prueba que haya habido violencia de género.",
+   "No. Ese parte no es un medio del art. 23. Para menores sí valen documentos sanitarios, pero comunicados a la Fiscalía o al juzgado.",
+   "No. Haber denunciado no basta por sí solo: la denuncia empieza el proceso, pero no lo prueba. Hace falta una orden de protección, una resolución del juez o un informe de la Fiscalía."
+  ],
+  "ojo": "Ojo: el art. 23 tiene más opciones que la sentencia (orden de protección, informe del Fiscal, informe de servicios sociales). La pregunta del aula es de las que se quedan con la primera de la lista. La **denuncia sola nunca** acredita."
+ },
+ "au-47-003": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 10 de la LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Que una publicidad sea pública no la hace ilegal.",
+   "Es esta. El **art. 10** declara ilícita la publicidad que use la imagen de la mujer de forma **discriminatoria** (la ley añade vejatoria).",
+   "No. “Sexista” es una palabra de la calle, pero la ley no la usa en este artículo.",
+   "No. Que sea comercial es lo normal en un anuncio. Lo ilegal es el trato a la mujer."
+  ],
+  "ojo": "esta ley **protege a la mujer**, así que lo ilícito es la publicidad que la trata como inferior: discriminatoria o vejatoria. Las otras palabras son de relleno."
+ },
+ "au-47-004": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Arts. 27 y 28 de la LO 1/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No tienen acceso **directo**: son colectivo **prioritario**. Prioridad significa pasar por delante de otros, no saltarse la cola.",
+   "No. La ayuda no es para **todas** las víctimas, y no son dieciocho meses.",
+   "Es esta. El **art. 28** las considera **colectivo prioritario** para viviendas protegidas y residencias públicas de mayores.",
+   "No. La ayuda de pago único no es para todas: solo para quien tenga pocos ingresos y difícil acceso al empleo. Y son **seis meses** de subsidio (doce si hay discapacidad del 33 % o más), con lo que aquí fallan dos cosas."
+  ],
+  "ojo": "fíjate en las palabras **“todas”**, **“directo”** y **“en todo caso”**. En esta ley casi todo tiene condiciones, y esas palabras suelen ser la trampa."
+ },
+ "au-47-005": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Arts. 1, 10 y 20 de la LO 1/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El asesoramiento jurídico gratuito es **antes** de denunciar (justo antes de interponer la denuncia), no solo después. Así sabe qué hacer antes de dar el paso.",
+   "No. No todas las víctimas reciben una prestación económica “en todo caso”: depende de sus circunstancias.",
+   "No. La violencia de género incluye **mucho más** que la física: psicológica, agresiones a la libertad sexual, amenazas, coacciones y privación arbitraria de libertad.",
+   "Es esta. El **art. 10** declara ilícita la publicidad que use la imagen de la mujer de forma vejatoria o discriminatoria."
+  ],
+  "ojo": "cuando una opción diga “**solo** actos de violencia física” o “**únicamente** después de…”, desconfía. Esta ley siempre amplía, nunca reduce."
+ },
+ "au-47-006": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 27.1 de la LO 1/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El límite no es el salario mínimo entero, sino **menos**.",
+   "No. El 90 % tampoco: es más alto que el límite real.",
+   "No. No se da “en todos los supuestos”: hace falta tener pocos ingresos y especiales dificultades para encontrar empleo.",
+   "Es esta. La ayuda es para quien tenga rentas **no superiores al 75 % del SMI**, y además lo tenga difícil para trabajar por su edad, su formación o su situación."
+  ],
+  "ojo": "**75 % del SMI** y **6 meses** de subsidio (12 si discapacidad igual o superior al 33 %). Dos números que caen siempre juntos."
+ },
+ "au-47-007": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 21.1 y 21.2 de la LO 1/2004",
+  "correcta": 1,
+  "justificaciones": [
+   "Sí es un derecho real (cambio de centro de trabajo), así que no es la respuesta.",
+   "Es esta, y es la falsa que hay que marcar. La suspensión del contrato y la extinción **sí dan derecho a paro** (art. 21.2). La opción dice lo contrario, y por eso es incorrecta.",
+   "Sí es un derecho real (movilidad geográfica), así que no se marca.",
+   "Sí es un derecho real (reducir o reordenar el tiempo de trabajo), así que no se marca."
+  ],
+  "ojo": "si una víctima tiene que dejar el trabajo para protegerse, sería absurdo que se quedara sin paro. Por eso la ley lo cubre. Si ves “no dando lugar a desempleo”, es falso."
+ },
+ "au-47-008": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 1.3 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La violencia de género es **toda** violencia física y psicológica, e incluye agresiones a la libertad sexual, amenazas, coacciones y privación arbitraria de libertad (**art. 1.3**).",
+   "No. “Se limita a” recorta la lista, y la ley no limita nada.",
+   "No. También recorta: deja fuera amenazas y coacciones.",
+   "No. Deja fuera la privación arbitraria de libertad, que sí está incluida."
+  ],
+  "ojo": "aprende la lista completa como un paquete: **física, psicológica, libertad sexual, amenazas, coacciones y privación arbitraria de libertad**. Las trampas siempre quitan una."
+ },
+ "au-47-009": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 21.5 de la LO 1/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La ley sí lo contempla: está en el art. 21.5.",
+   "No. No es un año.",
+   "No. No es indefinido: tiene límite.",
+   "Es esta. A la autónoma que cese su actividad para protegerse se le suspende la obligación de cotizar durante **seis meses**, y esos meses cuentan igualmente como cotizados."
+  ],
+  "ojo": "**seis meses** sale varias veces en esta ley (cotización de la autónoma, bonificación de la interinidad por movilidad, ayuda de pago único). No los confundas: aquí son seis meses de **no pagar cuota**."
+ },
+ "au-47-010": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La ley de medidas de protección integral contra la violencia de género es la **LO 1/2004, de 28 de diciembre**.",
+   "No. No existe una LO 1/2006 de esa fecha.",
+   "No. Mezcla un número y una fecha que no van juntos.",
+   "No. La ley es de 2004, no de 2005."
+  ],
+  "ojo": "**1/2004 = violencia de género; 3/2007 = igualdad**. El número 1 de 2004 y el 3 de 2007 son los dos que más se piden."
+ },
+ "au-47-011": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 1.1 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Abarca a **parejas actuales y pasadas**, **aun sin convivencia**. Lo que cuenta es la relación de afectividad, no vivir juntos.",
+   "No. Incluye las parejas pasadas, sí, pero **no exige convivencia**.",
+   "No. Solo recoge parejas actuales y además exige convivir. Falla dos veces.",
+   "No. Solo recoge parejas actuales, y la ley incluye también a las que ya han terminado."
+  ],
+  "ojo": "marca siempre la opción que tenga **“sean o hayan sido”** y **“aun sin convivencia”**. Las otras quitan una de las dos."
+ },
+ "au-47-012": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 1.3 de la LO 1/2004",
+  "correcta": 2,
+  "justificaciones": [
+   "Sí está incluida (coacciones), así que no es la respuesta.",
+   "Sí está incluida (amenazas), así que no se marca.",
+   "Es esta. La ley habla de **privación arbitraria** de libertad. La privación **legal** (por ejemplo, una detención con orden del juez) no es violencia, y por eso no entra.",
+   "Sí está incluida (agresiones a la libertad sexual), así que no se marca."
+  ],
+  "ojo": "**arbitraria** es lo que está prohibido, **legal** es lo normal. Una sola palabra cambia la respuesta."
+ },
+ "au-47-013": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 30 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **Observatorio Estatal de Violencia sobre la Mujer** es el que asesora, evalúa, colabora con las instituciones, hace informes y estudios y propone actuaciones.",
+   "No. El Consejo de Participación de la Mujer no es el órgano de esta ley.",
+   "No. El Consejo Interterritorial es de **salud**, coordina el Sistema Nacional de Salud con las comunidades. Solo aparece aquí por el protocolo sanitario.",
+   "No. Los juzgados **juzgan**: no asesoran ni hacen estudios."
+  ],
+  "ojo": "Truco para el organigrama: **Observatorio = el que mira y aconseja** (informes, estudios, propuestas). **Delegación del Gobierno = la que decide y dirige** (formula políticas, Macroencuesta). **Juzgados = juzgan**. **Fuerzas de Seguridad = protegen y vigilan**."
+ },
+ "au-47-014": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 23 de la LO 1/2004",
+  "correcta": 3,
+  "justificaciones": [
+   "Sí vale, así que no es la respuesta: la sentencia condenatoria es el primer medio de la lista.",
+   "Sí vale, así que no se marca: el informe de servicios sociales, especializados o de acogida.",
+   "Sí vale, así que no se marca: la orden de protección.",
+   "Es esta. Un informe del Ministerio de Igualdad **no está** entre los medios del art. 23. Igualdad **diseña la política**, pero no certifica casos concretos. Quien informa es la Fiscalía o los servicios sociales."
+  ],
+  "ojo": "acreditan los que **ven el caso de cerca**: el juez (sentencia, orden de protección), el Fiscal y los servicios sociales. Un ministerio queda lejos."
+ },
+ "au-47-015": {
+  "bloque": "igualdad-lo1-2004",
+  "precepto": "Art. 30.2 de la LO 1/2004",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El Observatorio envía **cada año** un informe sobre cómo evoluciona la violencia, con los delitos aplicados y si las medidas de protección funcionan.",
+   "No. No es cada seis meses.",
+   "No. No es cada tres meses.",
+   "No. No es cada cuatro meses."
+  ],
+  "ojo": "**Observatorio = informe anual. Macroencuesta (Delegación) = cada tres años.** Se confunden mucho: uno es anual, el otro trienal."
+ }
 }
