@@ -1,0 +1,386 @@
+{
+ "au-49-001": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26 de la Ley 39/2006",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El **Grado I** es el más leve: ayuda **una vez al día**, o apoyo intermitente.",
+   "No. Sí es dependencia: necesita ayuda varias veces al día.",
+   "No. El **Grado III** es el de apoyo continuo e indispensable de otra persona.",
+   "Es esta. **Grado II (severa)**: ayuda **dos o tres veces al día**, sin necesitar apoyo permanente de un cuidador (**art. 26**)."
+  ],
+  "ojo": "Truco: cuenta las veces al día. **Grado I = 1 vez al día**, **Grado II = 2 o 3 veces**, **Grado III = varias veces y apoyo continuo**. Y los nombres: I moderada, II severa, III gran dependencia."
+ },
+ "au-49-002": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 28 de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La Administración no lo inicia de oficio.",
+   "No. La trabajadora social valora, pero no inicia el procedimiento.",
+   "Es esta. Se inicia **a instancia de la persona** que pueda estar afectada o de su representante (**art. 28**).",
+   "No. Los servicios sociales locales tampoco lo inician."
+  ],
+  "ojo": "Truco: el trámite lo pone en marcha **la propia persona** (o quien la represente). Plazo máximo de resolución: **3 meses**."
+ },
+ "au-49-003": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 29 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El PIA lo establecen los **servicios sociales** del sistema público, de acuerdo con la persona dependiente, eligiendo la intervención adecuada a su grado (**art. 29**).",
+   "No. No lo hacen los servicios sanitarios.",
+   "No. No hace falta el área de Salud.",
+   "No. No existe esa \"comisión mixta del Sistema Nacional de Salud\"."
+  ],
+  "ojo": "Truco: la dependencia es cosa de **servicios sociales** (no de sanidad). PIA = su \"plan personal\" de cuidados."
+ },
+ "au-49-004": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 2.8 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Organizaciones privadas, sin ánimo de lucro y de interés general = **tercer sector** (**art. 2**).",
+   "No. \"Organizaciones gubernamentales\" son públicas.",
+   "No. Asistencia personal es un servicio, no un tipo de organización.",
+   "No. Cuidados no profesionales es la atención de familiares."
+  ],
+  "ojo": "Truco: primer sector = público, segundo = empresas, **tercer sector** = ONG y asociaciones sin ánimo de lucro."
+ },
+ "au-49-005": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 5 de la Ley 39/2006",
+  "correcta": 3,
+  "justificaciones": [
+   "No, sí es requisito. Ser español (con excepciones para asilo y otros casos).",
+   "No, sí es requisito. Estar en situación de dependencia en algún grado.",
+   "No, sí es requisito. Residir en España **cinco años**, dos de ellos justo antes de pedirla.",
+   "Es esta. Contar con el **consentimiento de los cuidadores** no es un requisito (**art. 5**)."
+  ],
+  "ojo": "Truco: los requisitos son de **la persona dependiente**: nacionalidad, dependencia y residencia. Nunca dependen de lo que opine un cuidador."
+ },
+ "au-49-006": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 15 de la Ley 39/2006",
+  "correcta": 3,
+  "justificaciones": [
+   "No, sí está. **Centros de día** están en el catálogo (art. 15).",
+   "No, sí está. La **atención residencial**.",
+   "No, sí está. La **teleasistencia**.",
+   "Es esta. La prestación económica vinculada al servicio **no es un servicio**: es una prestación económica (art. 17)."
+  ],
+  "ojo": "Truco: **servicios** (art. 15) y **prestaciones económicas** (arts. 17 a 19) son dos listas distintas. Si lo que ves es \"prestación económica\", no es del catálogo de servicios."
+ },
+ "au-49-007": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. \"Severa\" es el **Grado II** (**art. 26**).",
+   "No. El grado IV no existe.",
+   "No. El Grado I es moderada.",
+   "No. El Grado III es gran dependencia."
+  ],
+  "ojo": "Truco: **I moderada, II severa, III gran dependencia**. Ordenado de menos a más."
+ },
+ "au-49-008": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 15 de la Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No, sí está. **Promoción de la autonomía personal**.",
+   "Es esta. \"Centro de día de atención **no** especializada\" no es una de las modalidades de la lista.",
+   "No, sí estaba. Centro de día para **menores de 65 años**.",
+   "No, sí estaba. **Centro de noche**."
+  ],
+  "ojo": "Truco: en el catálogo clásico había: centro de día para mayores, para menores de 65 y de atención especializada. Ojo: tras la reforma de 2026 (Ley 4/2026) la ley habla ya solo de \"servicio de centro de día y de noche\"."
+ },
+ "au-49-009": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 15 de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No, sí está. **Centro de día y de noche**.",
+   "No, sí está. **Ayuda a domicilio**.",
+   "Es esta. Los **hospitales de cuidados paliativos** son sanitarios, no del catálogo social de la dependencia.",
+   "No, sí está. **Teleasistencia**."
+  ],
+  "ojo": "Truco: el catálogo es de **servicios sociales** (en casa, de día, residencia). Un hospital es sanidad."
+ },
+ "au-49-010": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 17 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La prestación económica vinculada al servicio se concede **solo si no hay acceso a un servicio público o concertado**, según el grado y la capacidad económica (**art. 17**).",
+   "No. Tiene carácter **periódico**.",
+   "No. Varía según el grado.",
+   "No. Cuenta la capacidad económica **personal** del beneficiario, no la de toda la unidad de convivencia."
+  ],
+  "ojo": "Truco: la regla es \"**servicio primero, dinero después**\". El dinero es el plan B."
+ },
+ "au-49-011": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 33 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los beneficiarios pagan según el **tipo y coste del servicio** y su **capacidad económica** (**art. 33**).",
+   "No. No depende solo del servicio: también de su capacidad económica.",
+   "No. No es solo dar información.",
+   "No. Sí pueden participar en el coste."
+  ],
+  "ojo": "Truco: copago = **servicio + bolsillo**."
+ },
+ "au-49-012": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Arts. 17 a 19 de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No, sí está. **Prestación vinculada al servicio** (art. 17).",
+   "No, sí está. **Cuidados en el entorno familiar** y apoyo a cuidadores (art. 18).",
+   "Es esta. \"Vinculadas al entorno familiar y al grado de discapacidad\" es un invento.",
+   "No, sí está. **Asistencia personal** (art. 19)."
+  ],
+  "ojo": "Truco: tres prestaciones económicas: **vinculada al servicio, cuidados en el entorno familiar y asistencia personal**. Cualquier cuarta es falsa."
+ },
+ "au-49-013": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Grado II = dependencia severa** (**art. 26**).",
+   "No. Grado I es moderada, no \"ligera\".",
+   "No. Grado III es gran dependencia, no moderada.",
+   "No. Grado II es severa, no gran dependencia."
+  ],
+  "ojo": "Truco: cuidado con \"ligera\": no existe en esta ley. Solo **moderada, severa y gran dependencia**."
+ },
+ "au-49-014": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 15 de la Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No, sí está. **Atención residencial**.",
+   "Es esta. \"Centro de día para menores de **60** años\" no existe: el corte era **65**.",
+   "No, sí está. **Teleasistencia**.",
+   "No, sí está. **Prevención y promoción** de la autonomía."
+  ],
+  "ojo": "Truco: el número es **65**, no 60. Los números \"casi iguales\" son la trampa."
+ },
+ "au-49-015": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 15 de la Ley 39/2006",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los programas de vacaciones del Imserso no son un servicio del catálogo.",
+   "No. La manutención no está.",
+   "No. El transporte a centros de día no es un servicio del catálogo.",
+   "Es esta. **Teleasistencia** (**art. 15**)."
+  ],
+  "ojo": "Truco: busca lo \"técnico\" (teleasistencia, ayuda a domicilio, centros, residencia). Vacaciones, comida y transporte no son del catálogo."
+ },
+ "au-49-016": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 18 de la Ley 39/2006",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí prevé prestaciones económicas.",
+   "No. Sí tiene carácter periódico.",
+   "No. Los servicios van **primero**, no el dinero.",
+   "Es esta. La prestación para cuidados familiares se da cuando el beneficiario está atendido por su entorno familiar y se dan las condiciones (**art. 18**). En la ley antigua era \"excepcionalmente\"."
+  ],
+  "ojo": "Truco: cuidados en casa por la familia = el **plan B** frente al servicio profesional."
+ },
+ "au-49-017": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Disposición adicional decimoséptima de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Grado II es severa.",
+   "No. No existe Grado IV.",
+   "Es esta. **Grado III+** = dependencia **extrema** (DA 17).",
+   "No. El Grado III es gran dependencia."
+  ],
+  "ojo": "Truco: **III+** es el grado nuevo para personas con ELA en fase avanzada. Se crea con la Ley 3/2024. Es un \"extra\" sobre el Grado III."
+ },
+ "au-49-018": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 17 de la Ley 39/2006",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El cuidador sí debe ajustarse a las normas de afiliación, alta y cotización.",
+   "No. Sí están **siempre vinculadas** a adquirir un servicio.",
+   "No. Eso es la prestación para cuidados en el entorno familiar.",
+   "Es esta. Se reconoce **solo cuando no hay servicio público o concertado** disponible, según el grado y la capacidad económica (**art. 17**)."
+  ],
+  "ojo": "Truco: **vinculada** = vinculada a comprar un servicio. Si no hay servicio, se te da dinero para comprarlo fuera."
+ },
+ "au-49-019": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Arts. 17 a 19 de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No, sí existe. Cuidados en el entorno familiar.",
+   "No, sí existe. Vinculada al servicio.",
+   "Es esta. \"Prestación económica **sustitutiva** de servicios sociales\" no existe.",
+   "No, sí existe. Asistencia personal."
+  ],
+  "ojo": "Truco: las tres: **vinculada, entorno familiar, asistencia personal**."
+ },
+ "au-49-020": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 2.3 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las **actividades básicas de la vida diaria (ABVD)**: cuidado personal, tareas domésticas, movilidad... (**art. 2**). Tras la reforma de 2026 se llaman simplemente \"actividades de la vida diaria\".",
+   "No. \"ACAB\" es un chiste.",
+   "No. Esa sigla no es la de la ley.",
+   "No. Tampoco."
+  ],
+  "ojo": "Truco: ABVD es la sigla que conoce el examen. Si algo suena a broma, es trampa."
+ },
+ "au-50-001": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26 de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Esa descripción es del **Grado III** (pérdida total de autonomía).",
+   "No. También es descripción del Grado III.",
+   "Es esta. **Grado II**: ayuda **dos o tres veces al día**, sin apoyo permanente de cuidador (**art. 26**).",
+   "No. Esa es del **Grado I** (una vez al día)."
+  ],
+  "ojo": "Truco: **I = 1 vez**, **II = 2 o 3 veces**, **III = varias veces y apoyo continuo**."
+ },
+ "au-50-002": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 2.2 de la Ley 39/2006",
+  "correcta": 3,
+  "justificaciones": [
+   "No, sí está. Falta o pérdida de autonomía física, mental, intelectual o sensorial.",
+   "No, sí está. Estado de carácter permanente (por edad, enfermedad o discapacidad).",
+   "No, sí está. Precisar atención de otras personas para las actividades de la vida diaria.",
+   "Es esta. La **falta de recursos económicos** no define la dependencia: se puede ser dependiente siendo rico."
+  ],
+  "ojo": "Truco: dependencia = **autonomía + permanencia + necesitar a otro**. El dinero no entra."
+ },
+ "au-50-003": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 7 de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No hay un único nivel.",
+   "No. Tampoco lo establece cada CCAA como único.",
+   "Es esta. El **nivel mínimo** lo establece la **Administración General del Estado** (**art. 7**).",
+   "No. No lo establecen las CCAA."
+  ],
+  "ojo": "Truco: tres niveles: **mínimo (AGE)**, **convenio (AGE + CCAA)** y **adicional (cada CCAA)**. Lo mínimo lo pone el Estado, lo extra, la comunidad."
+ },
+ "au-50-004": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26 de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Grado II es severa y necesita ayuda 2 o 3 veces al día.",
+   "No. Grado III es gran dependencia.",
+   "Es esta. **Grado I = dependencia moderada**: ayuda **al menos una vez al día** o apoyo intermitente o limitado (**art. 26**).",
+   "No. No existe el \"Grado 0\"."
+  ],
+  "ojo": "Truco: \"una vez al día\" = **Grado I**. Grado 0 no existe."
+ },
+ "au-50-005": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 33.1 de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La capacidad económica es **personal**, no familiar.",
+   "No. No participan solo en centros de día y de noche.",
+   "Es esta. Participan según el **tipo y coste del servicio** y su **capacidad económica personal** (**art. 33**).",
+   "No. Sí participan."
+  ],
+  "ojo": "Truco: **personal**, no \"familiar\". El copago se calcula con los ingresos del dependiente."
+ },
+ "au-50-006": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 2.5 de la Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. \"Cuidados informales\" no es el término de la ley.",
+   "Es esta. **Cuidados no profesionales**: atención en el domicilio por familiares o allegados no vinculados a un servicio profesional (**art. 2**).",
+   "No. \"Cuidados principales\" no existe: existe la **persona cuidadora principal**.",
+   "No. \"Cuidados domiciliarios\" tampoco."
+  ],
+  "ojo": "Truco: no profesionales = **familia o entorno**. Profesionales = entidad o autónomo."
+ },
+ "au-50-007": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 2.6 de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Pueden ser con o sin ánimo de lucro.",
+   "No. Eso describe los cuidados **no** profesionales.",
+   "Es esta. **Cuidados profesionales**: los presta una institución pública o entidad, con o sin ánimo de lucro, o un autónomo (**art. 2**).",
+   "No. Eso es la **asistencia personal**."
+  ],
+  "ojo": "Truco: **profesional** = es su trabajo. **No profesional** = familia."
+ },
+ "au-50-008": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 5 de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Hay más requisitos: nacionalidad y cinco años de residencia.",
+   "No. Sí se exige residencia.",
+   "Es esta. Los **españoles** en situación de dependencia que **residan en España cinco años** (dos inmediatamente anteriores a la solicitud) (**art. 5**).",
+   "No. No basta con ser extranjero."
+  ],
+  "ojo": "Truco: **5 años de residencia, 2 justo antes**. Con excepciones (asilo y otros)."
+ },
+ "au-50-009": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Grado III, gran dependencia**: varias veces al día y apoyo indispensable y continuo (**art. 26**).",
+   "No. Grado II es severa.",
+   "No. Grado I es moderada.",
+   "No. Es moderada y es del Grado I."
+  ],
+  "ojo": "Truco: \"indispensable y continuo\" = **gran dependencia**."
+ },
+ "au-50-010": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 14 de la Ley 39/2006",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Al revés: los servicios tienen prioridad.",
+   "No. También hay prestaciones económicas.",
+   "No. También hay servicios.",
+   "Es esta. Servicios y prestaciones económicas, y los **servicios tienen carácter prioritario** (**art. 14**)."
+  ],
+  "ojo": "Truco: **servicio primero**, dinero después."
+ },
+ "au-50-011": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 40 de la Ley 39/2006",
+  "correcta": 3,
+  "justificaciones": [
+   "No, sí lo es. El **Consejo Estatal de Personas Mayores**.",
+   "No, sí lo es. El **Comité Consultivo del Sistema** (art. 40).",
+   "No, sí lo es. El **Consejo Nacional de la Discapacidad**.",
+   "Es esta. El \"Consejo Nacional de la Dependencia\" **no existe**."
+  ],
+  "ojo": "Truco: si el nombre suena a lógico pero no lo has visto, es invento. El real: **Comité Consultivo** (art. 40)."
+ },
+ "au-50-012": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 15 de la Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No, sí está. **Ayuda a domicilio**.",
+   "Es esta, según el aula. La \"vivienda tutelada\" no estaba como servicio propio. Ojo: tras la Ley 4/2026 el art. 15 incluye ya el \"servicio de cuidados y apoyos en viviendas\".",
+   "No, sí está. **Teleasistencia**.",
+   "No, sí está. **Atención residencial**."
+  ],
+  "ojo": "Truco: cuidado con la fecha del examen. Con la ley antigua, vivienda tutelada no estaba. Con la ley actual (2026), hay un servicio de **cuidados y apoyos en viviendas**."
+ }
+}

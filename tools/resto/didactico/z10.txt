@@ -1,0 +1,188 @@
+@au-50-013 a
+a: Es esta. La prioridad en el acceso a los servicios la marca el **grado de dependencia** y, a igual grado, la **capacidad económica** (**art. 14**).
+b: No. Las prestaciones económicas **no** son embargables.
+c: No. No cuenta la edad como criterio de prioridad.
+d: No. Hay servicios **y** prestaciones económicas.
+! Truco: la cola se ordena por **quién lo necesita más** (grado). Si hay empate, entra antes quien tiene **menos dinero**.
+
+@au-50-014 d
+a: No, sí aparece. **Consejo Nacional de la Discapacidad**.
+b: No, sí aparece. **Comité Consultivo del Sistema**.
+c: No, sí aparece. **Consejo Estatal de ONG de Acción Social**.
+d: Es esta. El **Consejo Territorial** no es consultivo de participación social: es el instrumento de **cooperación entre administraciones** (art. 8).
+! Truco: en el art. 41 son **cuatro** consultivos de participación social (Comité Consultivo, Personas Mayores, Discapacidad, ONG). El Consejo Territorial (art. 8) es otro tipo: administraciones coordinándose.
+
+@au-50-015 b
+a: No. "Dependencia leve" no existe en la ley.
+b: Es esta. Apoyo **intermitente o limitado** = **Grado I, dependencia moderada** (**art. 26**).
+c: No. La severa es de apoyo **extenso**.
+d: No. "Intermitente" no es un grado.
+! Truco: intermitente o limitado = **moderada**. Extenso = **severa**. Generalizado = **gran dependencia**. Es una escalera: limitado, extenso, generalizado.
+
+@au-50-016 b
+a: No. No es solo acceder a servicios sociales.
+b: Es esta. La asistencia personal facilita el acceso a la **educación y al trabajo** y una vida más autónoma (**art. 19**).
+c: No. No habla de ocio y deporte.
+d: No. No habla de salud.
+! Truco: asistencia personal = **vida independiente**: estudiar, trabajar, moverse. Tú decides, el asistente te ayuda.
+
+@au-50-017 d
+a: Es correcta. Necesidades de apoyo: las que requieren personas con discapacidad **intelectual o mental**.
+b: Es correcta. Dependencia: estado **permanente** por edad, enfermedad o discapacidad.
+c: Es correcta. ABVD: tareas elementales de la persona.
+d: Es esta, la incorrecta. La **autonomía** es la capacidad de **la propia persona**, no la del cuidador principal.
+! Truco: autonomía = **tu** capacidad de decidir cómo vivir. Nunca la del cuidador.
+
+@au-50-018 a
+a: Es esta. **Necesidades de apoyo para la autonomía personal** (**art. 2**): las de personas con discapacidad intelectual o mental.
+b: No. La asistencia personal es un **servicio**, el del asistente.
+c: No. "Necesidades de ayuda para la gestión de vida" no existe.
+d: No. Dependencia es otro concepto, más amplio.
+! Truco: "necesidades de apoyo" = discapacidad **intelectual o mental**.
+
+@au-50-019 d
+a: No. Parte del **Grado III**, no del I, y con **ELA** en fase avanzada.
+b: No. El "apoyo generalizado" es la descripción del Grado III.
+c: No. Esa es la definición del Grado III.
+d: Es esta. Al **Grado III+** se le asigna un **nivel mínimo de protección específico**, garantizado por la **AGE** (**DA 17ª**).
+! Truco: **III+** = Grado III + **ELA avanzada**. Protección extra garantizada por el **Estado**.
+
+@au-50-020 b
+a: No. Centros sociales para menores no son de dependencia.
+b: Es esta. Los **centros de noche** están en el catálogo (dentro del servicio de centro de día y de noche) (**art. 15**).
+c: No. Centros de acogida y albergues son de otro tipo de servicios sociales.
+d: No. "Centros sociales para mayores" no es el servicio de la ley.
+! Truco: catálogo de dependencia = **cuidados** (casa, centro de día/noche, residencia). Acogida y albergues son de exclusión social.
+
+@c11-i1-011 b
+a: No. No participan **solo** la AGE y las CCAA: también las **entidades locales**.
+b: Es esta. La AGE garantiza un **contenido mínimo común de derechos** para todo el territorio (**art. 9**).
+! Truco: el Sistema es de **tres niveles** de administración. Mínimo común: Estado.
+
+@c11-i1-012 a
+a: Es esta. La AGE paga el **nivel mínimo** y fija los recursos cada año en los **Presupuestos Generales del Estado** (**art. 9.2**).
+b: No. El Gobierno lo determina **oído el Consejo Territorial**, no el Ministerio de Igualdad.
+! Truco: el mínimo lo marca el Gobierno **oyendo al Consejo Territorial**, es decir, a las comunidades.
+
+@c11-i1-013 a
+a: Es esta, la incorrecta según el aula. Las prestaciones económicas son incompatibles entre sí y con los servicios, con excepciones muy concretas, y el centro de día no es la que se cita en la ley.
+b: Es correcta. Los servicios son incompatibles entre sí, salvo la **teleasistencia**, que es compatible con prevención, ayuda a domicilio y centro de día y de noche.
+! Truco: la **teleasistencia** es la "comodín": se lleva bien con otros servicios.
+
+@c11-i2-001 c
+a: No. Discapacidad es otra cosa.
+b: No. Autonomía es capacidad de decidir.
+c: Es esta. **Dependencia**: estado permanente en que se precisa atención de otras personas para las actividades de la vida diaria (**art. 2**).
+d: No. Asistencia personal es un servicio.
+! Truco: dependencia = **permanente + necesitar a alguien**.
+
+@c11-i2-003 b
+a: No. Asistencia personal es el asistente que ayuda a tener vida independiente.
+b: Es esta. **Cuidados profesionales**: los presta una institución, entidad o autónomo (**art. 2**).
+c: No. Los no profesionales son de la familia.
+d: No. Las necesidades de apoyo son otro concepto.
+! Truco: **profesional** = empresa o autónomo que lo hace como trabajo.
+
+@c11-i2-004 c
+a: No. "Leve" no existe.
+b: No. Moderada es Grado I.
+c: Es esta. **Grado II, dependencia severa**: 2 o 3 veces al día y apoyo extenso (**art. 26**).
+d: No. Grado III es gran dependencia.
+! Truco: **2 o 3 veces = II severa**.
+
+@c11-i3-011 a
+a: Es esta. Verdadero: el **Consejo Territorial** se crea como instrumento de **cooperación** entre administraciones (**art. 8**).
+b: No. Es verdadero.
+! Truco: Consejo Territorial = **coopera y coordina** AGE, CCAA y locales. No es un órgano social.
+
+@c11-i3-012 b
+a: No. Es falso.
+b: Es esta. Falso: mezcla dos artículos. La prestación **vinculada al servicio** (art. 17) se da cuando no hay servicio, y las **condiciones de vivienda** son de la prestación de **cuidados en el entorno familiar** (art. 18).
+! Truco: **vivienda y convivencia = cuidados familiares** (art. 18). **No hay servicio = vinculada** (art. 17).
+
+@c11-i3-013 a
+a: Es esta. Verdadero: la cuantía la acuerda el **Consejo Territorial** y la aprueba el Gobierno por **Real Decreto** (**art. 8.2**).
+b: No. Es verdadero.
+! Truco: lo acuerdan las administraciones (Consejo Territorial) y lo aprueba el **Gobierno**.
+
+@c11-i3-014 b
+a: No. Es falso.
+b: Es esta. Falso: la capacidad económica **sí** se tiene en cuenta para la **cuantía de las prestaciones económicas** (**art. 33.2**).
+! Truco: la capacidad económica cuenta para **dos cosas**: cuánto pagas del servicio y cuánto cobras en prestaciones económicas.
+
+@c11-i5-008 c
+a: No. "Varias" es del Grado III.
+b: No. "Dos o tres veces" es del Grado II.
+c: Es esta. **Dependencia moderada (Grado I)**: **al menos una vez al día**.
+d: No. "Más de tres veces" no sale en la ley.
+! Truco: **I = 1**, **II = 2 o 3**, **III = varias**.
+
+@c11-i5-009 b
+a: No. "Varias" es del Grado III.
+b: Es esta. **Dependencia severa (Grado II)**: **dos o tres veces al día**.
+c: No. "Al menos una vez" es del Grado I.
+d: No. No sale en la ley.
+! Truco: **2 o 3 = severa**.
+
+@c11-i5-010 a
+a: Es esta. **Gran dependencia (Grado III)**: **varias veces al día**.
+b: No. Dos o tres es el Grado II.
+c: No. Al menos una vez es el Grado I.
+d: No. No sale en la ley.
+! Truco: "varias veces" + apoyo continuo = **III**.
+
+@of-27-001 c
+a: No. "Leve" no existe.
+b: No. Son tres grados, no cuatro, y no hay "leve".
+c: Es esta. **Moderada, severa y gran dependencia** (**art. 26**).
+d: No. "Grave" no existe: es "severa".
+! Truco: **moderada, severa, gran dependencia**. Ni leve ni grave.
+
+@of-27-002 a
+a: Es esta. **Grado II = dependencia severa** (**art. 26**).
+b: No. Moderada es Grado I.
+c: No. Gran dependencia es Grado III.
+d: No. "Autónoma" no es un grado.
+! Truco: el II es "el del medio": severa.
+
+@of-27-003 d
+a: No. Eso es la **dependencia**.
+b: No. Eso son las **actividades básicas de la vida diaria**.
+c: No. Eso es la **asistencia personal**.
+d: Es esta. **Autonomía**: la capacidad de controlar, afrontar y tomar por propia iniciativa decisiones personales sobre cómo vivir (**art. 2.1**).
+! Truco: autonomía = **decidir tú**.
+
+@of-27-004 a
+a: Es esta. **Grado II (severa)**: necesidades de **apoyo extenso** (**art. 26**).
+b: No. Intermitente o limitado es del Grado I.
+c: No. Generalizado es del Grado III.
+d: No. Indispensable y continuo es del Grado III.
+! Truco: limitado (I), **extenso (II)**, generalizado (III).
+
+@of-27-005 a
+a: Es esta. La capacidad económica se tiene en cuenta para la **cuantía de las prestaciones** y para la **participación en el coste** (**art. 33**).
+b: No. No es "exclusivamente" para la cuantía.
+c: No. Sí se tiene en cuenta para el copago.
+d: No. Sí se tiene en cuenta para la cuantía.
+! Truco: las dos cosas. Cuando veas "exclusivamente" o "no se tendrá en cuenta", sospecha.
+
+@of-27-006 c
+a: No. Sí hay definición fija.
+b: No. La define la ley estatal, no cada CCAA.
+c: Es esta. **ABVD**: tareas elementales que permiten desenvolverse con mínimo de autonomía: cuidado personal, tareas domésticas, movilidad... (**art. 2.3**).
+d: No. La ley sí lo especifica.
+! Truco: la ley **define** sus conceptos en el art. 2. Si una opción dice "no hay definición", es falsa.
+
+@of-27-007 a
+a: Es esta. Se concede **excepcionalmente**, si hay condiciones de convivencia y habitabilidad y lo establece el **Programa Individual de Atención** (**art. 18**).
+b: No. Falta el carácter excepcional y el PIA.
+c: No. No lo determina cada CCAA: es una norma estatal.
+d: No. No hay "jornada" que cumplir.
+! Truco: cuidadores no profesionales = **excepcional** + **vivienda adecuada** + **PIA**.
+
+@of-27-008 b
+a: No. "Temporal, permanente, total" no son los nombres.
+b: Es esta. **Moderada, severa y gran dependencia**.
+c: No. Mezcla.
+d: No. "Permanente" no es un grado.
+! Truco: **moderada, severa, gran dependencia**.

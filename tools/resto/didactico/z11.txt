@@ -1,0 +1,216 @@
+@c11-i4-004 b
+a: No. El Observatorio Estatal de la Discapacidad es de otra materia.
+b: Es esta. El **Consejo Territorial de Servicios Sociales y del Sistema** es el instrumento de **cooperación** entre administraciones (**art. 8**).
+c: No. El Consejo Nacional de la Discapacidad es **consultivo** (art. 41).
+d: No. El Consejo Estatal de ONG es **consultivo** (art. 41).
+! Truco: **Territorial = coopera** (AGE + CCAA + locales). **Consultivos = aconsejan** (participación social).
+
+@of-27-009 a
+a: Es esta. **Moderada, severa y gran dependencia**.
+b: No. "Incapacidad" es de la Seguridad Social, no de esta ley.
+c: No. Esos nombres se inventan.
+d: No. La ley no clasifica por tipo de limitación.
+! Truco: grados de **dependencia**, no de incapacidad.
+
+@of-27-010 a
+a: Es esta. La ley regula las condiciones básicas **creando un Sistema para la Autonomía y Atención a la Dependencia** (**art. 1**).
+b: No. No crea un "catálogo de grados".
+c: No. El Consejo Territorial forma parte del Sistema, pero no es lo que "crea" la ley como objeto.
+d: No. No es un sistema de información exclusivo.
+! Truco: la ley crea **un Sistema**. Su nombre largo: Sistema para la Autonomía y Atención a la Dependencia (SAAD).
+
+@of-27-011 b
+a: No. Grado II es severa.
+b: Es esta. **Grado II, dependencia severa** (**art. 26**).
+c: No. Grado I no es gran dependencia.
+d: No. Grado III no es severa.
+! Truco: cada grado tiene su nombre fijo: **I moderada, II severa, III gran dependencia**.
+
+@of-27-012 b
+a: No. La teleasistencia es un servicio ordinario.
+b: Es esta. La prestación económica para **cuidadores no profesionales** es **excepcional** (**art. 18**).
+c: No. La ayuda a domicilio es ordinaria.
+d: No. El centro de día es ordinario.
+! Truco: **servicios = la regla**. **Dinero para cuidar en casa = la excepción**.
+
+@of-27-013 a
+a: Es esta. El **Gobierno**, **oído el Consejo Territorial** (**art. 9**).
+b: No. La Secretaría de Estado de la Seguridad Social no.
+c: No. Tampoco la de Servicios Sociales con ese dictamen.
+d: No. No lo determinan las CCAA.
+! Truco: mínimo común = lo marca el **Estado**, pero escuchando a las comunidades.
+
+@of-27-014 b
+a: No. "Apoyo para la autonomía personal" no es el servicio.
+b: Es esta. **Asistencia personal**: un asistente que ayuda a una vida independiente (**art. 2**).
+c: No. Cuidados profesionales es una definición más general.
+d: No. No profesionales es la familia.
+! Truco: **asistente personal = vida independiente**.
+
+@of-27-015 c
+a: No. No hay nivel único del Estado.
+b: No. Ni único de cada comunidad.
+c: Es esta. El nivel **mínimo** lo establece la **AGE** (**art. 7**).
+d: No. No lo establecen las comunidades.
+! Truco: tres niveles: **mínimo (Estado)**, **convenio (Estado + comunidad)**, **adicional (comunidad)**.
+
+@of-27-016 d
+a: No, sí está. **Prevención de la dependencia**.
+b: No, sí está. Atención del hogar dentro de la **ayuda a domicilio**.
+c: No, sí estaba. **Centro de día para menores de 65 años**.
+d: Es esta. El **acompañamiento a consultas médicas** no es un servicio del catálogo.
+! Truco: servicios del catálogo = **casa, centro, residencia, prevención**. Acompañar al médico no es un servicio propio de la lista.
+
+@of-27-017 d
+a: No. "Leve" no existe.
+b: No. Moderada no es del Grado II.
+c: No. Severa es otra cosa.
+d: Es esta. **Grado I, dependencia moderada**: al menos una vez al día.
+! Truco: **una vez = I moderada**.
+
+@of-27-018 c
+a: No, sí estaba. **Centro de día para menores de 65 años**.
+b: No, sí está. **Ayuda a domicilio**.
+c: Es esta. Un **centro médico** es sanidad.
+d: No, sí está. **Teleasistencia**.
+! Truco: "centro médico", "hospital": sanidad, no dependencia.
+
+@of-27-019 a
+a: Es esta. **Grado I, dependencia moderada**: ayuda al menos una vez al día (**art. 26**).
+b: No. "Leve" no existe.
+c: No. Severa es dos o tres veces.
+d: No. Gran dependencia es varias veces y continuo.
+! Truco: una vez al día = **moderada**.
+
+@of-27-020 c
+a: No. Eso son "necesidades de apoyo".
+b: No. Eso no es la dependencia.
+c: Es esta. **Dependencia**: estado permanente por edad, enfermedad o discapacidad, que exige atención de otras personas (**art. 2**).
+d: No. Eso es lo contrario de autonomía, y no es la definición.
+! Truco: **permanente** es la palabra clave.
+
+@of-27-021 a
+a: Es esta. Lo reconoce la **Administración autonómica de residencia** (**art. 28**).
+b: No. No lo hace el Ministerio.
+c: No. No lo hace el Ayuntamiento.
+d: No. No lo hace el Ministerio de Sanidad.
+! Truco: la dependencia se reconoce **donde vives**, y vale en toda España.
+
+@of-27-022 c
+a: No. No es por edad.
+b: No. No es por situación familiar.
+c: Es esta. A igual grado, por **capacidad económica** (**art. 14**).
+d: No. No es por situación prestacional y familiar.
+! Truco: primero **grado**, después **bolsillo**.
+
+@of-27-023 a
+a: Es esta. La financiación pública del **nivel mínimo** la paga la **AGE** (el Gobierno) (**art. 9**).
+b: No. No son los servicios de salud.
+c: No. No son los ayuntamientos.
+d: No. No son las comunidades en este nivel.
+! Truco: mínimo = **lo determina y lo paga el Estado**.
+
+@of-27-024 b
+a: No. El nombre exacto es otro: **Consejo Territorial del Sistema para la Autonomía y Atención a la Dependencia** (la trampa es el nombre).
+b: Es esta. La cuantía de la prestación económica de asistencia personal la acuerda el **Consejo Territorial del Sistema** (**art. 8**), y luego la aprueba el Gobierno.
+c: No. Se aprueba por Real **Decreto**, no por Real Decreto-ley.
+d: No. No lo acuerda un ministro.
+! Truco: ojo con el nombre. Lo acuerdan las administraciones (Consejo Territorial) y lo aprueba el Gobierno.
+
+@of-27-025 c
+a: No. De 42 a 68 no es el Grado II.
+b: No. De 20 a 37 es el Grado I.
+c: Es esta. Según el **Real Decreto 675/2023**, en el Grado II la ayuda a domicilio es de **38 a 64 horas** al mes.
+d: No. De 65 a 94 es el Grado III.
+! Truco: dato de memoria: cada grado sube. **I: 20 a 37, II: 38 a 64, III: 65 a 94** (dato del aula, no sale de la ley).
+
+@of-27-026 d
+a: No. Está al revés.
+b: No. "Leve, grave y muy grave" no existen.
+c: No. No son niveles.
+d: Es esta. **I moderada, II severa, III gran dependencia**.
+! Truco: ordenado de menos a más.
+
+@pr-41-060 b
+a: No. Apoyo extenso es del Grado II.
+b: Es esta. **Grado I, moderada**: necesidades de apoyo **intermitente o limitado** (**art. 26**).
+c: No. Generalizado es del Grado III.
+d: No. Indispensable y continuo es del Grado III.
+! Truco: limitado (I), extenso (II), generalizado (III).
+
+@vo-24-007 b
+a: No. "Apoyo para la autonomía personal" no es ese servicio.
+b: Es esta. **Asistencia personal**.
+c: No. Cuidados profesionales es más general.
+d: No. Los no profesionales son la familia.
+! Truco: asistente personal = vida independiente.
+
+@vo-24-008 c
+a: No. Los ayuntamientos no.
+b: No. Los servicios de salud no.
+c: Es esta. El **Gobierno** (**art. 9**).
+d: No. Las comunidades no.
+! Truco: nivel mínimo = el Estado.
+
+@vo-24-009 c
+a: No, sí estaba. Centro de día para menores de 65.
+b: No, sí está. Ayuda a domicilio.
+c: Es esta. **Centro médico** = sanidad.
+d: No, sí está. Teleasistencia.
+! Truco: sanidad ≠ dependencia.
+
+@vo-24-011 a
+a: Es esta. **Grado I: dependencia moderada**.
+b: No. "Leve" no existe.
+c: No. Severa es Grado II.
+d: No. Gran dependencia es Grado III.
+! Truco: una vez al día = I.
+
+@vo-25-009 c
+a: No. La ley fija condiciones **básicas**, no "máximas".
+b: No. No crea "servicios sociales para la adaptación": crea un **Sistema**.
+c: Es esta. El Sistema responde a una **acción coordinada y cooperativa** de la AGE y las CCAA (art. 1).
+d: No. Esa es la finalidad de la LO 1/2004, no de esta.
+! Truco: Ley 39/2006 = **sistema coordinado** entre el Estado y las comunidades.
+
+@vo-25-010 a
+a: Es esta. **Tercer sector**: organizaciones privadas de iniciativa social, de interés general y sin ánimo de lucro (**art. 2**).
+b: No. Eso es la asistencia personal.
+c: No. Eso son las necesidades de apoyo.
+d: No. Eso son los cuidados no profesionales.
+! Truco: tercer sector = **ONG y asociaciones**.
+
+@vo-25-011 c
+a: No. Son **cinco** años, no cuatro.
+b: No. Es territorio **español**, no europeo.
+c: Es esta. **Cinco años** de residencia, **dos** inmediatamente anteriores (**art. 5**).
+d: No. Cuatro no.
+! Truco: **5 años en total, 2 inmediatos**.
+
+@vo-25-012 d
+a: No. Eso es el Grado II, no el I.
+b: No. El III+ es para ELA, no para "al menos una vez al día".
+c: No. Grado II no es moderada.
+d: Es esta. **Grado II, severa**: dos o tres veces al día (**art. 26**).
+! Truco: no mezcles nombre y grado: **II = severa**.
+
+@vo-25-013 c
+a: No. Los servicios son prioritarios, pero se prestan por la red de **cada comunidad**, no de las entidades locales en general.
+b: No. La prioridad es por el **grado** y, a igual grado, por capacidad económica. Aquí está al revés.
+c: Es esta. Las prestaciones se destinan a **promover la autonomía personal** y atender a quienes tienen dificultades en las actividades de la vida diaria (**art. 14**).
+d: No. La prestación para cuidadores es para **no profesionales** (familia), no profesionales.
+! Truco: ojo al **orden**: primero grado, luego dinero.
+
+@vo-25-014 b
+a: No, sí forma parte. **Centro de día para mayores**.
+b: Es esta. "Centro de día para **mayores** de 65" es un error: el servicio era "para **menores** de 65".
+c: No, sí forma parte. **Atención especializada**.
+d: No, sí forma parte. **Centro de noche**.
+! Truco: el corte es **menores de 65**, no mayores.
+
+@vo-25-015 a
+a: Es esta. Las prestaciones económicas son **incompatibles entre sí y con los servicios**, salvo con **prevención, promoción de la autonomía y teleasistencia** (**art. 25 bis**).
+b: No. La ayuda a domicilio **no** es compatible con la prestación económica.
+c: No. Mezcla.
+d: No. No son "compatibles entre sí".
+! Truco: las tres compatibles con el dinero: **prevención, promoción de la autonomía y teleasistencia**. Ayuda a domicilio, centro de día y residencia, no.

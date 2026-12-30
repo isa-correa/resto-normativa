@@ -1,0 +1,223 @@
+@au-49-001 d
+a: No. El **Grado I** es el más leve: ayuda **una vez al día**, o apoyo intermitente.
+b: No. Sí es dependencia: necesita ayuda varias veces al día.
+c: No. El **Grado III** es el de apoyo continuo e indispensable de otra persona.
+d: Es esta. **Grado II (severa)**: ayuda **dos o tres veces al día**, sin necesitar apoyo permanente de un cuidador (**art. 26**).
+! Truco: cuenta las veces al día. **Grado I = 1 vez al día**, **Grado II = 2 o 3 veces**, **Grado III = varias veces y apoyo continuo**. Y los nombres: I moderada, II severa, III gran dependencia.
+
+@au-49-002 c
+a: No. La Administración no lo inicia de oficio.
+b: No. La trabajadora social valora, pero no inicia el procedimiento.
+c: Es esta. Se inicia **a instancia de la persona** que pueda estar afectada o de su representante (**art. 28**).
+d: No. Los servicios sociales locales tampoco lo inician.
+! Truco: el trámite lo pone en marcha **la propia persona** (o quien la represente). Plazo máximo de resolución: **3 meses**.
+
+@au-49-003 a
+a: Es esta. El PIA lo establecen los **servicios sociales** del sistema público, de acuerdo con la persona dependiente, eligiendo la intervención adecuada a su grado (**art. 29**).
+b: No. No lo hacen los servicios sanitarios.
+c: No. No hace falta el área de Salud.
+d: No. No existe esa "comisión mixta del Sistema Nacional de Salud".
+! Truco: la dependencia es cosa de **servicios sociales** (no de sanidad). PIA = su "plan personal" de cuidados.
+
+@au-49-004 a
+a: Es esta. Organizaciones privadas, sin ánimo de lucro y de interés general = **tercer sector** (**art. 2**).
+b: No. "Organizaciones gubernamentales" son públicas.
+c: No. Asistencia personal es un servicio, no un tipo de organización.
+d: No. Cuidados no profesionales es la atención de familiares.
+! Truco: primer sector = público, segundo = empresas, **tercer sector** = ONG y asociaciones sin ánimo de lucro.
+
+@au-49-005 d
+a: No, sí es requisito. Ser español (con excepciones para asilo y otros casos).
+b: No, sí es requisito. Estar en situación de dependencia en algún grado.
+c: No, sí es requisito. Residir en España **cinco años**, dos de ellos justo antes de pedirla.
+d: Es esta. Contar con el **consentimiento de los cuidadores** no es un requisito (**art. 5**).
+! Truco: los requisitos son de **la persona dependiente**: nacionalidad, dependencia y residencia. Nunca dependen de lo que opine un cuidador.
+
+@au-49-006 d
+a: No, sí está. **Centros de día** están en el catálogo (art. 15).
+b: No, sí está. La **atención residencial**.
+c: No, sí está. La **teleasistencia**.
+d: Es esta. La prestación económica vinculada al servicio **no es un servicio**: es una prestación económica (art. 17).
+! Truco: **servicios** (art. 15) y **prestaciones económicas** (arts. 17 a 19) son dos listas distintas. Si lo que ves es "prestación económica", no es del catálogo de servicios.
+
+@au-49-007 a
+a: Es esta. "Severa" es el **Grado II** (**art. 26**).
+b: No. El grado IV no existe.
+c: No. El Grado I es moderada.
+d: No. El Grado III es gran dependencia.
+! Truco: **I moderada, II severa, III gran dependencia**. Ordenado de menos a más.
+
+@au-49-008 b
+a: No, sí está. **Promoción de la autonomía personal**.
+b: Es esta. "Centro de día de atención **no** especializada" no es una de las modalidades de la lista.
+c: No, sí estaba. Centro de día para **menores de 65 años**.
+d: No, sí estaba. **Centro de noche**.
+! Truco: en el catálogo clásico había: centro de día para mayores, para menores de 65 y de atención especializada. Ojo: tras la reforma de 2026 (Ley 4/2026) la ley habla ya solo de "servicio de centro de día y de noche".
+
+@au-49-009 c
+a: No, sí está. **Centro de día y de noche**.
+b: No, sí está. **Ayuda a domicilio**.
+c: Es esta. Los **hospitales de cuidados paliativos** son sanitarios, no del catálogo social de la dependencia.
+d: No, sí está. **Teleasistencia**.
+! Truco: el catálogo es de **servicios sociales** (en casa, de día, residencia). Un hospital es sanidad.
+
+@au-49-010 a
+a: Es esta. La prestación económica vinculada al servicio se concede **solo si no hay acceso a un servicio público o concertado**, según el grado y la capacidad económica (**art. 17**).
+b: No. Tiene carácter **periódico**.
+c: No. Varía según el grado.
+d: No. Cuenta la capacidad económica **personal** del beneficiario, no la de toda la unidad de convivencia.
+! Truco: la regla es "**servicio primero, dinero después**". El dinero es el plan B.
+
+@au-49-011 a
+a: Es esta. Los beneficiarios pagan según el **tipo y coste del servicio** y su **capacidad económica** (**art. 33**).
+b: No. No depende solo del servicio: también de su capacidad económica.
+c: No. No es solo dar información.
+d: No. Sí pueden participar en el coste.
+! Truco: copago = **servicio + bolsillo**.
+
+@au-49-012 c
+a: No, sí está. **Prestación vinculada al servicio** (art. 17).
+b: No, sí está. **Cuidados en el entorno familiar** y apoyo a cuidadores (art. 18).
+c: Es esta. "Vinculadas al entorno familiar y al grado de discapacidad" es un invento.
+d: No, sí está. **Asistencia personal** (art. 19).
+! Truco: tres prestaciones económicas: **vinculada al servicio, cuidados en el entorno familiar y asistencia personal**. Cualquier cuarta es falsa.
+
+@au-49-013 a
+a: Es esta. **Grado II = dependencia severa** (**art. 26**).
+b: No. Grado I es moderada, no "ligera".
+c: No. Grado III es gran dependencia, no moderada.
+d: No. Grado II es severa, no gran dependencia.
+! Truco: cuidado con "ligera": no existe en esta ley. Solo **moderada, severa y gran dependencia**.
+
+@au-49-014 b
+a: No, sí está. **Atención residencial**.
+b: Es esta. "Centro de día para menores de **60** años" no existe: el corte era **65**.
+c: No, sí está. **Teleasistencia**.
+d: No, sí está. **Prevención y promoción** de la autonomía.
+! Truco: el número es **65**, no 60. Los números "casi iguales" son la trampa.
+
+@au-49-015 d
+a: No. Los programas de vacaciones del Imserso no son un servicio del catálogo.
+b: No. La manutención no está.
+c: No. El transporte a centros de día no es un servicio del catálogo.
+d: Es esta. **Teleasistencia** (**art. 15**).
+! Truco: busca lo "técnico" (teleasistencia, ayuda a domicilio, centros, residencia). Vacaciones, comida y transporte no son del catálogo.
+
+@au-49-016 d
+a: No. Sí prevé prestaciones económicas.
+b: No. Sí tiene carácter periódico.
+c: No. Los servicios van **primero**, no el dinero.
+d: Es esta. La prestación para cuidados familiares se da cuando el beneficiario está atendido por su entorno familiar y se dan las condiciones (**art. 18**). En la ley antigua era "excepcionalmente".
+! Truco: cuidados en casa por la familia = el **plan B** frente al servicio profesional.
+
+@au-49-017 c
+a: No. El Grado II es severa.
+b: No. No existe Grado IV.
+c: Es esta. **Grado III+** = dependencia **extrema** (DA 17).
+d: No. El Grado III es gran dependencia.
+! Truco: **III+** es el grado nuevo para personas con ELA en fase avanzada. Se crea con la Ley 3/2024. Es un "extra" sobre el Grado III.
+
+@au-49-018 d
+a: No. El cuidador sí debe ajustarse a las normas de afiliación, alta y cotización.
+b: No. Sí están **siempre vinculadas** a adquirir un servicio.
+c: No. Eso es la prestación para cuidados en el entorno familiar.
+d: Es esta. Se reconoce **solo cuando no hay servicio público o concertado** disponible, según el grado y la capacidad económica (**art. 17**).
+! Truco: **vinculada** = vinculada a comprar un servicio. Si no hay servicio, se te da dinero para comprarlo fuera.
+
+@au-49-019 c
+a: No, sí existe. Cuidados en el entorno familiar.
+b: No, sí existe. Vinculada al servicio.
+c: Es esta. "Prestación económica **sustitutiva** de servicios sociales" no existe.
+d: No, sí existe. Asistencia personal.
+! Truco: las tres: **vinculada, entorno familiar, asistencia personal**.
+
+@au-49-020 a
+a: Es esta. Las **actividades básicas de la vida diaria (ABVD)**: cuidado personal, tareas domésticas, movilidad... (**art. 2**). Tras la reforma de 2026 se llaman simplemente "actividades de la vida diaria".
+b: No. "ACAB" es un chiste.
+c: No. Esa sigla no es la de la ley.
+d: No. Tampoco.
+! Truco: ABVD es la sigla que conoce el examen. Si algo suena a broma, es trampa.
+
+@au-50-001 c
+a: No. Esa descripción es del **Grado III** (pérdida total de autonomía).
+b: No. También es descripción del Grado III.
+c: Es esta. **Grado II**: ayuda **dos o tres veces al día**, sin apoyo permanente de cuidador (**art. 26**).
+d: No. Esa es del **Grado I** (una vez al día).
+! Truco: **I = 1 vez**, **II = 2 o 3 veces**, **III = varias veces y apoyo continuo**.
+
+@au-50-002 d
+a: No, sí está. Falta o pérdida de autonomía física, mental, intelectual o sensorial.
+b: No, sí está. Estado de carácter permanente (por edad, enfermedad o discapacidad).
+c: No, sí está. Precisar atención de otras personas para las actividades de la vida diaria.
+d: Es esta. La **falta de recursos económicos** no define la dependencia: se puede ser dependiente siendo rico.
+! Truco: dependencia = **autonomía + permanencia + necesitar a otro**. El dinero no entra.
+
+@au-50-003 c
+a: No. No hay un único nivel.
+b: No. Tampoco lo establece cada CCAA como único.
+c: Es esta. El **nivel mínimo** lo establece la **Administración General del Estado** (**art. 7**).
+d: No. No lo establecen las CCAA.
+! Truco: tres niveles: **mínimo (AGE)**, **convenio (AGE + CCAA)** y **adicional (cada CCAA)**. Lo mínimo lo pone el Estado, lo extra, la comunidad.
+
+@au-50-004 c
+a: No. Grado II es severa y necesita ayuda 2 o 3 veces al día.
+b: No. Grado III es gran dependencia.
+c: Es esta. **Grado I = dependencia moderada**: ayuda **al menos una vez al día** o apoyo intermitente o limitado (**art. 26**).
+d: No. No existe el "Grado 0".
+! Truco: "una vez al día" = **Grado I**. Grado 0 no existe.
+
+@au-50-005 c
+a: No. La capacidad económica es **personal**, no familiar.
+b: No. No participan solo en centros de día y de noche.
+c: Es esta. Participan según el **tipo y coste del servicio** y su **capacidad económica personal** (**art. 33**).
+d: No. Sí participan.
+! Truco: **personal**, no "familiar". El copago se calcula con los ingresos del dependiente.
+
+@au-50-006 b
+a: No. "Cuidados informales" no es el término de la ley.
+b: Es esta. **Cuidados no profesionales**: atención en el domicilio por familiares o allegados no vinculados a un servicio profesional (**art. 2**).
+c: No. "Cuidados principales" no existe: existe la **persona cuidadora principal**.
+d: No. "Cuidados domiciliarios" tampoco.
+! Truco: no profesionales = **familia o entorno**. Profesionales = entidad o autónomo.
+
+@au-50-007 c
+a: No. Pueden ser con o sin ánimo de lucro.
+b: No. Eso describe los cuidados **no** profesionales.
+c: Es esta. **Cuidados profesionales**: los presta una institución pública o entidad, con o sin ánimo de lucro, o un autónomo (**art. 2**).
+d: No. Eso es la **asistencia personal**.
+! Truco: **profesional** = es su trabajo. **No profesional** = familia.
+
+@au-50-008 c
+a: No. Hay más requisitos: nacionalidad y cinco años de residencia.
+b: No. Sí se exige residencia.
+c: Es esta. Los **españoles** en situación de dependencia que **residan en España cinco años** (dos inmediatamente anteriores a la solicitud) (**art. 5**).
+d: No. No basta con ser extranjero.
+! Truco: **5 años de residencia, 2 justo antes**. Con excepciones (asilo y otros).
+
+@au-50-009 a
+a: Es esta. **Grado III, gran dependencia**: varias veces al día y apoyo indispensable y continuo (**art. 26**).
+b: No. Grado II es severa.
+c: No. Grado I es moderada.
+d: No. Es moderada y es del Grado I.
+! Truco: "indispensable y continuo" = **gran dependencia**.
+
+@au-50-010 d
+a: No. Al revés: los servicios tienen prioridad.
+b: No. También hay prestaciones económicas.
+c: No. También hay servicios.
+d: Es esta. Servicios y prestaciones económicas, y los **servicios tienen carácter prioritario** (**art. 14**).
+! Truco: **servicio primero**, dinero después.
+
+@au-50-011 d
+a: No, sí lo es. El **Consejo Estatal de Personas Mayores**.
+b: No, sí lo es. El **Comité Consultivo del Sistema** (art. 40).
+c: No, sí lo es. El **Consejo Nacional de la Discapacidad**.
+d: Es esta. El "Consejo Nacional de la Dependencia" **no existe**.
+! Truco: si el nombre suena a lógico pero no lo has visto, es invento. El real: **Comité Consultivo** (art. 40).
+
+@au-50-012 b
+a: No, sí está. **Ayuda a domicilio**.
+b: Es esta, según el aula. La "vivienda tutelada" no estaba como servicio propio. Ojo: tras la Ley 4/2026 el art. 15 incluye ya el "servicio de cuidados y apoyos en viviendas".
+c: No, sí está. **Teleasistencia**.
+d: No, sí está. **Atención residencial**.
+! Truco: cuidado con la fecha del examen. Con la ley antigua, vivienda tutelada no estaba. Con la ley actual (2026), hay un servicio de **cuidados y apoyos en viviendas**.

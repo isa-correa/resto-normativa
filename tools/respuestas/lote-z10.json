@@ -1,0 +1,336 @@
+{
+ "au-50-013": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 14 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La prioridad en el acceso a los servicios la marca el **grado de dependencia** y, a igual grado, la **capacidad económica** (**art. 14**).",
+   "No. Las prestaciones económicas **no** son embargables.",
+   "No. No cuenta la edad como criterio de prioridad.",
+   "No. Hay servicios **y** prestaciones económicas."
+  ],
+  "ojo": "Truco: la cola se ordena por **quién lo necesita más** (grado). Si hay empate, entra antes quien tiene **menos dinero**."
+ },
+ "au-50-014": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 41 de la Ley 39/2006",
+  "correcta": 3,
+  "justificaciones": [
+   "No, sí aparece. **Consejo Nacional de la Discapacidad**.",
+   "No, sí aparece. **Comité Consultivo del Sistema**.",
+   "No, sí aparece. **Consejo Estatal de ONG de Acción Social**.",
+   "Es esta. El **Consejo Territorial** no es consultivo de participación social: es el instrumento de **cooperación entre administraciones** (art. 8)."
+  ],
+  "ojo": "Truco: en el art. 41 son **cuatro** consultivos de participación social (Comité Consultivo, Personas Mayores, Discapacidad, ONG). El Consejo Territorial (art. 8) es otro tipo: administraciones coordinándose."
+ },
+ "au-50-015": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26 de la Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. \"Dependencia leve\" no existe en la ley.",
+   "Es esta. Apoyo **intermitente o limitado** = **Grado I, dependencia moderada** (**art. 26**).",
+   "No. La severa es de apoyo **extenso**.",
+   "No. \"Intermitente\" no es un grado."
+  ],
+  "ojo": "Truco: intermitente o limitado = **moderada**. Extenso = **severa**. Generalizado = **gran dependencia**. Es una escalera: limitado, extenso, generalizado."
+ },
+ "au-50-016": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 19 de la Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es solo acceder a servicios sociales.",
+   "Es esta. La asistencia personal facilita el acceso a la **educación y al trabajo** y una vida más autónoma (**art. 19**).",
+   "No. No habla de ocio y deporte.",
+   "No. No habla de salud."
+  ],
+  "ojo": "Truco: asistencia personal = **vida independiente**: estudiar, trabajar, moverse. Tú decides, el asistente te ayuda."
+ },
+ "au-50-017": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 2 de la Ley 39/2006",
+  "correcta": 3,
+  "justificaciones": [
+   "Es correcta. Necesidades de apoyo: las que requieren personas con discapacidad **intelectual o mental**.",
+   "Es correcta. Dependencia: estado **permanente** por edad, enfermedad o discapacidad.",
+   "Es correcta. ABVD: tareas elementales de la persona.",
+   "Es esta, la incorrecta. La **autonomía** es la capacidad de **la propia persona**, no la del cuidador principal."
+  ],
+  "ojo": "Truco: autonomía = **tu** capacidad de decidir cómo vivir. Nunca la del cuidador."
+ },
+ "au-50-018": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 2.4 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Necesidades de apoyo para la autonomía personal** (**art. 2**): las de personas con discapacidad intelectual o mental.",
+   "No. La asistencia personal es un **servicio**, el del asistente.",
+   "No. \"Necesidades de ayuda para la gestión de vida\" no existe.",
+   "No. Dependencia es otro concepto, más amplio."
+  ],
+  "ojo": "Truco: \"necesidades de apoyo\" = discapacidad **intelectual o mental**."
+ },
+ "au-50-019": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Disposición adicional decimoséptima de la Ley 39/2006",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Parte del **Grado III**, no del I, y con **ELA** en fase avanzada.",
+   "No. El \"apoyo generalizado\" es la descripción del Grado III.",
+   "No. Esa es la definición del Grado III.",
+   "Es esta. Al **Grado III+** se le asigna un **nivel mínimo de protección específico**, garantizado por la **AGE** (**DA 17ª**)."
+  ],
+  "ojo": "Truco: **III+** = Grado III + **ELA avanzada**. Protección extra garantizada por el **Estado**."
+ },
+ "au-50-020": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 15 de la Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Centros sociales para menores no son de dependencia.",
+   "Es esta. Los **centros de noche** están en el catálogo (dentro del servicio de centro de día y de noche) (**art. 15**).",
+   "No. Centros de acogida y albergues son de otro tipo de servicios sociales.",
+   "No. \"Centros sociales para mayores\" no es el servicio de la ley."
+  ],
+  "ojo": "Truco: catálogo de dependencia = **cuidados** (casa, centro de día/noche, residencia). Acogida y albergues son de exclusión social."
+ },
+ "c11-i1-011": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 9 Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No participan **solo** la AGE y las CCAA: también las **entidades locales**.",
+   "Es esta. La AGE garantiza un **contenido mínimo común de derechos** para todo el territorio (**art. 9**)."
+  ],
+  "ojo": "Truco: el Sistema es de **tres niveles** de administración. Mínimo común: Estado."
+ },
+ "c11-i1-012": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 32.2 Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La AGE paga el **nivel mínimo** y fija los recursos cada año en los **Presupuestos Generales del Estado** (**art. 9.2**).",
+   "No. El Gobierno lo determina **oído el Consejo Territorial**, no el Ministerio de Igualdad."
+  ],
+  "ojo": "Truco: el mínimo lo marca el Gobierno **oyendo al Consejo Territorial**, es decir, a las comunidades."
+ },
+ "c11-i1-013": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Arts. 8.2 y 10.3 Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta, la incorrecta según el aula. Las prestaciones económicas son incompatibles entre sí y con los servicios, con excepciones muy concretas, y el centro de día no es la que se cita en la ley.",
+   "Es correcta. Los servicios son incompatibles entre sí, salvo la **teleasistencia**, que es compatible con prevención, ayuda a domicilio y centro de día y de noche."
+  ],
+  "ojo": "Truco: la **teleasistencia** es la \"comodín\": se lleva bien con otros servicios."
+ },
+ "c11-i2-001": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 2.2 Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Discapacidad es otra cosa.",
+   "No. Autonomía es capacidad de decidir.",
+   "Es esta. **Dependencia**: estado permanente en que se precisa atención de otras personas para las actividades de la vida diaria (**art. 2**).",
+   "No. Asistencia personal es un servicio."
+  ],
+  "ojo": "Truco: dependencia = **permanente + necesitar a alguien**."
+ },
+ "c11-i2-003": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 2.6 Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Asistencia personal es el asistente que ayuda a tener vida independiente.",
+   "Es esta. **Cuidados profesionales**: los presta una institución, entidad o autónomo (**art. 2**).",
+   "No. Los no profesionales son de la familia.",
+   "No. Las necesidades de apoyo son otro concepto."
+  ],
+  "ojo": "Truco: **profesional** = empresa o autónomo que lo hace como trabajo."
+ },
+ "c11-i2-004": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26.1.b Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. \"Leve\" no existe.",
+   "No. Moderada es Grado I.",
+   "Es esta. **Grado II, dependencia severa**: 2 o 3 veces al día y apoyo extenso (**art. 26**).",
+   "No. Grado III es gran dependencia."
+  ],
+  "ojo": "Truco: **2 o 3 veces = II severa**."
+ },
+ "c11-i3-011": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 8 Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero: el **Consejo Territorial** se crea como instrumento de **cooperación** entre administraciones (**art. 8**).",
+   "No. Es verdadero."
+  ],
+  "ojo": "Truco: Consejo Territorial = **coopera y coordina** AGE, CCAA y locales. No es un órgano social."
+ },
+ "c11-i3-012": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Arts. 14.4, 17 y 18 Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es falso.",
+   "Es esta. Falso: mezcla dos artículos. La prestación **vinculada al servicio** (art. 17) se da cuando no hay servicio, y las **condiciones de vivienda** son de la prestación de **cuidados en el entorno familiar** (art. 18)."
+  ],
+  "ojo": "Truco: **vivienda y convivencia = cuidados familiares** (art. 18). **No hay servicio = vinculada** (art. 17)."
+ },
+ "c11-i3-013": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 8.2.c Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero: la cuantía la acuerda el **Consejo Territorial** y la aprueba el Gobierno por **Real Decreto** (**art. 8.2**).",
+   "No. Es verdadero."
+  ],
+  "ojo": "Truco: lo acuerdan las administraciones (Consejo Territorial) y lo aprueba el **Gobierno**."
+ },
+ "c11-i3-014": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 33 Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es falso.",
+   "Es esta. Falso: la capacidad económica **sí** se tiene en cuenta para la **cuantía de las prestaciones económicas** (**art. 33.2**)."
+  ],
+  "ojo": "Truco: la capacidad económica cuenta para **dos cosas**: cuánto pagas del servicio y cuánto cobras en prestaciones económicas."
+ },
+ "c11-i5-008": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26.1.a Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. \"Varias\" es del Grado III.",
+   "No. \"Dos o tres veces\" es del Grado II.",
+   "Es esta. **Dependencia moderada (Grado I)**: **al menos una vez al día**.",
+   "No. \"Más de tres veces\" no sale en la ley."
+  ],
+  "ojo": "Truco: **I = 1**, **II = 2 o 3**, **III = varias**."
+ },
+ "c11-i5-009": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26.1.b Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. \"Varias\" es del Grado III.",
+   "Es esta. **Dependencia severa (Grado II)**: **dos o tres veces al día**.",
+   "No. \"Al menos una vez\" es del Grado I.",
+   "No. No sale en la ley."
+  ],
+  "ojo": "Truco: **2 o 3 = severa**."
+ },
+ "c11-i5-010": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26.1.c Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Gran dependencia (Grado III)**: **varias veces al día**.",
+   "No. Dos o tres es el Grado II.",
+   "No. Al menos una vez es el Grado I.",
+   "No. No sale en la ley."
+  ],
+  "ojo": "Truco: \"varias veces\" + apoyo continuo = **III**."
+ },
+ "of-27-001": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26 de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. \"Leve\" no existe.",
+   "No. Son tres grados, no cuatro, y no hay \"leve\".",
+   "Es esta. **Moderada, severa y gran dependencia** (**art. 26**).",
+   "No. \"Grave\" no existe: es \"severa\"."
+  ],
+  "ojo": "Truco: **moderada, severa, gran dependencia**. Ni leve ni grave."
+ },
+ "of-27-002": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Grado II = dependencia severa** (**art. 26**).",
+   "No. Moderada es Grado I.",
+   "No. Gran dependencia es Grado III.",
+   "No. \"Autónoma\" no es un grado."
+  ],
+  "ojo": "Truco: el II es \"el del medio\": severa."
+ },
+ "of-27-003": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 2.1 de la Ley 39/2006",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Eso es la **dependencia**.",
+   "No. Eso son las **actividades básicas de la vida diaria**.",
+   "No. Eso es la **asistencia personal**.",
+   "Es esta. **Autonomía**: la capacidad de controlar, afrontar y tomar por propia iniciativa decisiones personales sobre cómo vivir (**art. 2.1**)."
+  ],
+  "ojo": "Truco: autonomía = **decidir tú**."
+ },
+ "of-27-004": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Grado II (severa)**: necesidades de **apoyo extenso** (**art. 26**).",
+   "No. Intermitente o limitado es del Grado I.",
+   "No. Generalizado es del Grado III.",
+   "No. Indispensable y continuo es del Grado III."
+  ],
+  "ojo": "Truco: limitado (I), **extenso (II)**, generalizado (III)."
+ },
+ "of-27-005": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 33 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La capacidad económica se tiene en cuenta para la **cuantía de las prestaciones** y para la **participación en el coste** (**art. 33**).",
+   "No. No es \"exclusivamente\" para la cuantía.",
+   "No. Sí se tiene en cuenta para el copago.",
+   "No. Sí se tiene en cuenta para la cuantía."
+  ],
+  "ojo": "Truco: las dos cosas. Cuando veas \"exclusivamente\" o \"no se tendrá en cuenta\", sospecha."
+ },
+ "of-27-006": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 2.3 de la Ley 39/2006",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí hay definición fija.",
+   "No. La define la ley estatal, no cada CCAA.",
+   "Es esta. **ABVD**: tareas elementales que permiten desenvolverse con mínimo de autonomía: cuidado personal, tareas domésticas, movilidad... (**art. 2.3**).",
+   "No. La ley sí lo especifica."
+  ],
+  "ojo": "Truco: la ley **define** sus conceptos en el art. 2. Si una opción dice \"no hay definición\", es falsa."
+ },
+ "of-27-007": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 18 de la Ley 39/2006",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se concede **excepcionalmente**, si hay condiciones de convivencia y habitabilidad y lo establece el **Programa Individual de Atención** (**art. 18**).",
+   "No. Falta el carácter excepcional y el PIA.",
+   "No. No lo determina cada CCAA: es una norma estatal.",
+   "No. No hay \"jornada\" que cumplir."
+  ],
+  "ojo": "Truco: cuidadores no profesionales = **excepcional** + **vivienda adecuada** + **PIA**."
+ },
+ "of-27-008": {
+  "bloque": "igualdad-ley39-2006",
+  "precepto": "Art. 26 de la Ley 39/2006",
+  "correcta": 1,
+  "justificaciones": [
+   "No. \"Temporal, permanente, total\" no son los nombres.",
+   "Es esta. **Moderada, severa y gran dependencia**.",
+   "No. Mezcla.",
+   "No. \"Permanente\" no es un grado."
+  ],
+  "ojo": "Truco: **moderada, severa, gran dependencia**."
+ }
+}
