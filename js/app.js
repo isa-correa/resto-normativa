@@ -53,6 +53,18 @@
   function leer(k, porDefecto) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : porDefecto; } catch (e) { return porDefecto; } }
   function guardar(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* sin almacenamiento */ } }
   function borrar(k) { try { localStorage.removeItem(k); } catch (e) { /* sin almacenamiento */ } }
+  /* Una sola vez: trae el progreso que ya tenías en ley-39 (mismo dominio, claves test-c1-*).
+     Los ids que no son de este repo no cuentan, así que sobra lo que no corresponde. */
+  (function () {
+    try {
+      if (localStorage.getItem("resto-migrado")) return;
+      ["vistas", "hist", "supuestos"].forEach(function (n) {
+        var v = localStorage.getItem("test-c1-" + n);
+        if (v && !localStorage.getItem("resto-" + n)) localStorage.setItem("resto-" + n, v);
+      });
+      localStorage.setItem("resto-migrado", "1");
+    } catch (e) { /* sin almacenamiento */ }
+  })();
 
   /* ---------- Utilidades ---------- */
   var raiz = document.getElementById("app");

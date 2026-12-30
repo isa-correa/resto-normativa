@@ -12,6 +12,6 @@ Se publica tal cual en GitHub Pages: no hace falta compilar. Solo hay que subir 
 2. `python3 tools/construir.py` valida y genera `data/ley40.js`, `data/jca.js`, `data/fuentes.js` y `data/igualdad.js`. Solo entran las preguntas con respuesta.
 3. Sube el número `?v=` en `index.html` cuando cambien los datos, para que el móvil no use la versión antigua.
 
-Los datos de cada persona se guardan en el navegador con claves `resto-*`, para no mezclarse con `ley-39` (`test-c1-*`) ni con contratos (`contratos-*`), que se publican en el mismo dominio.
+Los datos de cada persona se guardan en el navegador con claves `resto-*`, para no mezclarse con `ley-39` (`test-c1-*`) ni con contratos (`contratos-*`), que se publican en el mismo dominio. La primera vez que se abre, copia el progreso que hubiera en `ley-39` (solo cuentan las preguntas de este repo).
 
 El reparto del Tema 7 por ley lo hace `tools/resto/desglose.py` a partir del test o del artículo citado.
