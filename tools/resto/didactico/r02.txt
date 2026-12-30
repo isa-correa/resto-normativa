@@ -1,0 +1,80 @@
+c11-i1-006 | Plan de la AGE: se **aprueba** al inicio de legislatura y se **evalúa cada año**. La responsabilidad social de las empresas es **voluntaria**: pueden asumir acciones de igualdad, pero no se les obliga. Mnemotecnia: "el Estado, obligado; la empresa, si quiere".
+c11-i2-002 | Dos acosos que se confunden: **sexual** = conducta con **contenido sexual** (verbal o física); **por razón de sexo** = conducta por **ser hombre o mujer**, sin contenido sexual. Pista: si pone "de naturaleza sexual", es acoso sexual.
+c11-i3-001 | Número y tema: **ODS 5 = igualdad de género**; **ODS 11 = ciudades y comunidades sostenibles**. Mnemotecnia: "5 es mujer, 11 es ciudad". Si te dicen que el 11 es igualdad de género, es falso.
+c11-i3-002 | Cuenta el **lugar**, no el pasaporte: se aplica a toda persona física o jurídica que **se encuentre o actúe en España**. Una empresa extranjera con actividad aquí también está obligada. Verdadero.
+c11-i3-003 | Recuerda las **tres causas** del art. 3: **maternidad, obligaciones familiares y estado civil**. Si cambian una por "orientación" o "religión", es falso. El principio de igualdad de trato suma ausencia de discriminación directa e indirecta más esas tres causas.
+c11-i3-004 | Plan Estratégico = "**periódicamente**", sin años. Si en una afirmación aparece "cada 4 años" o "cada legislatura", sospecha: eso es del Plan de la AGE. Verdadero porque dice "periódicamente".
+c11-i3-005 | **1 año** de preferencia en los cursos de formación. Y el **40 %** de plazas reservadas para empleadas en los cursos de directivos. Mnemotecnia: "un año de preferencia, 40 % de plazas".
+c11-i3-006 | "Solo los españoles" es la trampa. El derecho a la tutela judicial de la igualdad es de **cualquier persona** (art. 12). Sin nacionalidad ni condición. Falso.
+c11-i4-001 | **Inter-ministerial** = entre ministerios: el órgano que **coordina** las políticas de igualdad de los ministerios. No asesora (eso es el Consejo de Participación) ni ejecuta (las Unidades). Mnemotecnia: "inter = entre ministerios = coordina".
+c11-i4-002 | **Participación** = las mujeres (la sociedad civil) participan y asesoran. **Consejo = asesora**, **Comisión = coordina**, **Unidades de Igualdad = ejecutan** dentro de cada ministerio. Tres verbos, tres órganos.
+c11-i5-001 | Plan **Estratégico** = "periódicamente". Plan **de la AGE** = al inicio de cada legislatura. Dos planes, dos fórmulas: no las mezcles. Si la cifra es un número, no es el Estratégico.
+c11-i5-002 | **1 año** en el art. 60.1 (preferencia en los cursos). **40 %** en el art. 60.2 (reserva de plazas). Dos números del mismo artículo; no los cambies entre sí.
+c11-i5-003 | No mezcles: **60/40** es la composición equilibrada (DA 1ª) y **40 %** es la reserva de plazas en cursos (art. 60.2). Un 40 aparece en los dos sitios, pero con significados distintos: uno es un margen, el otro una cuota.
+c11-i5-004 | Una legislatura son cuatro años, pero la ley no dice "cada cuatro años": dice "**al inicio de cada legislatura**". El año del Plan de la AGE depende de cuándo empiece el Gobierno, no del calendario.
+c11-i5-005 | Se **aprueba** cada legislatura y se **evalúa cada año**. Dos verbos, dos frecuencias. Quien evalúa es el **Consejo de Ministros**. Mnemotecnia: "aprobar, de vez en cuando; evaluar, siempre".
+of-24-001 | **60 / 40**: cada sexo entre el **40 y el 60 %**. Si una opción dice 50 exacto, es trampa: la ley deja margen. Mnemotecnia: "ni más del 60 ni menos del 40".
+of-24-002 | **50 trabajadores** = obligación del plan de igualdad. Debajo de 50 es **voluntario**. Recuerda que antes era 250 (la reforma lo bajó por fases a 50). Si ves 250, 100 o 25, es el dato antiguo o una trampa.
+of-24-003 | **60 / 40**, siempre el mismo par de cifras. Y no depende del conjunto de personas: se aplica "en el conjunto a que se refiera". Si ves 50/50, es trampa.
+of-24-004 | Plan de la **AGE**: el **Gobierno** aprueba, el **Consejo de Ministros** evalúa. Nada de comunidades autónomas: eso es otro ámbito. Si aparece "evaluado por las CCAA", es falso.
+of-24-005 | **Inversión de la carga de la prueba**: el demandado demuestra que no discriminó. Excepto en los **procesos penales**: allí manda la presunción de inocencia y la prueba corresponde a quien acusa.
+of-24-006 | **Nulos y sin efecto**, más **responsabilidad**. Siempre, sin matices. Ni "anulables" ni "válidos con sanción". Mnemotecnia: "nulos y a pagar".
+of-24-007 | Tres opciones empiezan con "aparentemente neutro" (disposición, criterio, práctica): eso es **indirecta**. La **directa** es la que trata peor a alguien por su sexo, sin disfraz. Mnemotecnia: "neutro = indirecta".
+of-24-008 | **Coordinar ministerios = Interministerial**. La Comisión Interministerial de Igualdad es el órgano que pone de acuerdo a los ministerios; no asesora ni ejecuta.
+of-24-009 | **Por razón de sexo** = "en función del sexo", sin contenido sexual. El acoso **sexual** tiene contenido sexual. Frase pista: "en función del sexo de una persona".
+of-24-010 | Indirecta = "**aparentemente neutro**". Si falta esa expresión, no es indirecta. Ejemplo: exigir 1,80 m para un puesto: parece igual para todos, pero deja fuera a más mujeres.
+of-24-011 | Un plan de la AGE lo aprueba **quien gobierna la AGE**: el Gobierno. Y se negocia antes con los sindicatos (representación legal del personal). Cadena: negocia → aprueba el Gobierno → evalúa el Consejo de Ministros.
+of-24-012 | Dato de memoria, no sale de la ley. El **III Plan** es de **2020** (Acuerdo del Consejo de Ministros de 9 de diciembre). Mnemotecnia: "2020 = III". Si ves otra fecha, piensa cuál es su número.
+of-24-013 | Planes **voluntarios** = pymes = **fomento**. Planes **obligatorios** = 50 o más trabajadores. Mnemotecnia: "pequeña, ayuda; grande, obligación". El Gobierno les da apoyo técnico y económico.
+of-24-014 | **Comparable + menos favorable + por sexo** = directa. Las tres piezas tienen que estar. Si falta "comparable", ya no es la definición exacta.
+of-24-015 | El Plan lo aprueba el **Gobierno entero**, no un ministerio. Si la opción dice "el Ministerio de Igualdad" o "el Consejo de Participación", es falsa.
+of-24-016 | La palabra exacta es "**órganos directivos**". Superior ≠ directivo: los **superiores** son Ministros y Secretarios de Estado, los **directivos** son Subsecretarios, Directores Generales. La presencia equilibrada se pide a los directivos.
+of-24-017 | En función del **sexo** (ser mujer u hombre) = acoso **por razón de sexo**. De **naturaleza sexual** = acoso **sexual**. Fíjate en la expresión clave y no en el resto.
+of-24-018 | Tres verbos: **aprueba** el Gobierno, **evalúa** el Consejo de Ministros, **cada año**. Si te dicen "cada legislatura" para evaluar, es trampa: eso es cuando se aprueba.
+of-24-019 | El informe se hace **siempre**, tenga o no medidas de igualdad. Sirve justo para ver qué efecto tiene la norma o plan sobre mujeres y hombres. Va con los proyectos de disposiciones generales y con los planes de especial relevancia.
+of-24-020 | Busca la palabra "**en función del sexo**" para el acoso por razón de sexo. Para el sexual, "de naturaleza sexual". Son dos frases clave distintas.
+of-24-021 | Tres detalles con trampa: **convocatoria = informe de impacto**, Plan **cada legislatura** (no cada año) y evaluación **anual**. Una sola palabra cambiada en alguna de esas tres delata la opción falsa.
+of-24-022 | **Aparentemente neutro** = indirecta, siempre. Directa es el trato claramente peor por ser mujer o por embarazo. Si el enunciado describe una norma "neutra" con efectos desiguales, es indirecta.
+of-24-023 | Cuando repiten la misma definición con distinto nombre, fíjate en el **nombre**: la definición de "directa" con la etiqueta "indirecta" es falsa, y viceversa. Primero localiza el nombre y luego comprueba la definición.
+of-24-024 | La reforma bajó el umbral por fases (250, 150, 100) hasta **50**. Hoy son **50**. Si la opción dice 250, es el dato antiguo de 2007. Mnemotecnia: "250 → 150 → 100 → 50".
+of-24-025 | **Cada legislatura**, no cada año. Aprobar es al inicio de legislatura; evaluar es cada año. Si ves "anualmente" para aprobar, es trampa.
+of-25-001 | **Dos acosos** en la ley: sexual (contenido sexual) y por razón de sexo (por ser hombre o mujer). La ley los **diferencia**, y los dos son siempre discriminación (art. 7.3). Si la opción dice que no los distingue, es falsa.
+of-25-002 | La ley habla de **presencia equilibrada** (60/40), no de "paridad" estricta del 50 %. Y no exige que todo nombramiento de profesores sea paritario. La opción falsa suele ser la que usa "paridad" o fija un 50 % obligatorio.
+of-25-003 | **Gobierno** (órgano colegiado) y **legislatura**. Dos palabras clave. Si ves "Ministerio de Igualdad" o "cada año", falla.
+of-25-004 | **Conciliación**: permiso y prestación por **paternidad** (art. 44). Hoy es el permiso de nacimiento, pero la pregunta se refiere al derecho que reconoce el artículo. No es excedencia ni reducción de jornada.
+of-25-005 | **Transversal** = recorre todo: sanidad, empleo, urbanismo. La palabra clave de la ley. También se dice "principio informador del ordenamiento", pero aquí la pregunta busca "transversal".
+of-25-006 | Cuatro definiciones, cuatro nombres. Memoriza una palabra clave de cada una: **neutro** (indirecta), **comparable** (directa), **naturaleza sexual** (acoso sexual), **en función del sexo** (por razón de sexo).
+of-25-007 | **Igualdad de trato = todas las empresas**. **Plan de igualdad obligatorio = 50 o más**. Son dos cosas: respetar la igualdad es para todas; el plan es un deber extra para las grandes.
+of-25-008 | **1 año** de preferencia. La reincorporación tras excedencia por cuidado de hijos da preferencia de un año en cursos de formación. 16 semanas es otra cosa: el permiso por nacimiento.
+of-25-009 | Plan de la AGE: **se negocia** con los sindicatos, **lo aprueba** el Gobierno, **lo evalúa** el Consejo de Ministros. Tres verbos, tres sujetos, en el orden de la cadena. Mnemotecnia: "negocia, aprueba, evalúa".
+of-25-010 | **50** o más trabajadores. Antes, 250. La cifra se repite en el tema: el protocolo de la Ley 4/2023 también es para más de 50. Cuando dudes, 50 es la cifra del tema.
+of-25-011 | La fórmula: **sin discriminación directa ni indirecta** y las **tres causas** (maternidad, obligaciones familiares, estado civil). Tres causas, no cuatro, no dos.
+of-25-012 | **1 año**. El art. 60.1 da un año de preferencia en la adjudicación de plazas de formación. Mnemotecnia: "sesenta, un año".
+of-25-013 | En 2007 eran 250. Hoy son **50**. Si ves 250 es el dato antiguo; si ves 100 es una cifra intermedia que ya no vale. La reforma lo bajó por fases hasta 50.
+of-25-014 | Cuando veas "al menos el 50 por ciento" como obligación, sospecha: la ley dice **60/40**, no paridad estricta. Presencia equilibrada = margen, no mitad exacta.
+of-25-015 | Si una palabra rara suena a máquina o a jerga inventada (**heterotutela institucional**), probablemente no existe. La ley usa palabras **normales**: discriminación directa, indirecta, acoso, acción positiva.
+of-25-016 | La palabra mágica es **equilibrada**, nunca "mayoritaria". La ley no pide que las mujeres sean mayoría en las candidaturas, sino que haya presencia equilibrada. Si ves "mayoritaria", es la falsa.
+of-25-017 | Embarazo o maternidad = **directa**. Solo les pasa a las mujeres, así que el sexo es la causa directa del trato. No hace falta comparar con un hombre.
+of-25-018 | **60 / 40**. Ni más del 60 % ni menos del 40 % de cada sexo. Mnemotecnia: "sesenta máximo, cuarenta mínimo".
+of-25-019 | "En ningún caso" y "seis meses" son trampas. La inversión de prueba **no** vale en lo penal. Y el Gobierno atiende a la presencia equilibrada en los nombramientos de órganos directivos, sin plazos de seis meses.
+of-25-020 | Art. 12.1 = **cualquier persona** para la igualdad en general. Art. 12.2 = **solo la persona acosada** en el acoso. Mnemotecnia: "general, cualquiera; acoso, la víctima".
+pr-42-018 | **Al inicio de cada legislatura**: cada vez que empieza una legislatura, el Gobierno aprueba su Plan. No cada año ni cada tres.
+au-49-001 | Cuenta las veces al día: **Grado I = 1 vez al día**, **Grado II = 2 o 3 veces**, **Grado III = varias veces y con apoyo permanente**. Mnemotecnia: "uno, dos-tres, muchas". Si necesita ayuda "varias" veces pero no continuamente, es el II.
+au-49-002 | El trámite lo pone en marcha **la propia persona** (o quien la represente): nadie lo inicia de oficio. Si una opción dice "el médico" o "los servicios sociales de oficio", es trampa.
+au-49-003 | La dependencia es cosa de **servicios sociales** (no de sanidad). El **PIA** es su plan personal: define qué servicios o prestaciones recibe la persona. Si dice "establecido por sanidad", es trampa.
+au-49-004 | Primer sector = **público**, segundo = **empresas**, **tercer sector** = ONG y asociaciones sin ánimo de lucro. Mnemotecnia: "Estado, mercado, solidaridad". Las organizaciones privadas de iniciativa ciudadana y sin ánimo de lucro son tercer sector.
+au-49-005 | Los requisitos son de **la persona dependiente**: nacionalidad (española), dependencia reconocida y residencia en España (**5 años**, 2 inmediatos a la solicitud). Nunca el consentimiento de los cuidadores. Pregúntate: ¿esto depende de ella o de otros?
+au-49-006 | **Servicios** (art. 15) y **prestaciones económicas** (arts. 17 a 19) son dos listas distintas. Si lo que ves es una prestación económica en un catálogo de servicios, sobra. Mnemotecnia: "servicio = cosa que te dan; prestación económica = dinero".
+au-49-007 | **I moderada, II severa, III gran dependencia**. De menos a más. Mnemotecnia: "moderada, severa, gran": MSG. Si el enunciado dice "severa", es el Grado II.
+au-49-008 | El catálogo clásico tenía centro de día para mayores, para menores de 65 y de atención especializada. Un "centro de día de atención **no especializada**" no está como tal. Ojo: la Ley 4/2026 modificó el catálogo, pero la pregunta sigue el texto antiguo.
+au-49-009 | El catálogo es de **servicios sociales**: en casa, de día, residencia. Un **hospital** es sanidad y no entra. Pregúntate: ¿esto lo presta el sistema de servicios sociales o el sanitario?
+au-49-010 | La regla: "**servicio primero, dinero después**". Las prestaciones económicas son el **plan B**, cuando no hay servicio disponible. Si la opción dice que se dan "siempre", es trampa.
+au-49-011 | **Copago** = servicio + bolsillo: el beneficiario participa en la financiación según el tipo y coste del servicio y su capacidad económica. Si dice que no paga nunca, es falso.
+au-49-012 | Tres prestaciones económicas: **vinculada al servicio**, **cuidados en el entorno familiar** y **asistencia personal**. La "vinculada al entorno familiar y al grado de dependencia" mezcla dos nombres: es la que no existe.
+au-49-013 | Cuidado con "**ligera**": no existe en esta ley. Solo **moderada, severa y gran dependencia**. Si ves ligera, leve o media, es la trampa.
+au-49-014 | El número es **65**, no 60. Los números "casi iguales" son la trampa. El catálogo habla de centro de día para **menores de 65**. Mnemotecnia: "65 jubilación, 65 dependencia".
+au-49-015 | Busca lo "técnico": teleasistencia, ayuda a domicilio, centros de día, residencia. Vacaciones, comida y transporte no aparecen como servicio del catálogo. Son cosas de la vida diaria, no del sistema.
+au-49-016 | Cuidados en casa por la familia = el **plan B** frente al servicio profesional. La prestación de cuidados familiares se concede cuando no se puede acceder al servicio. Regla del tema: servicio primero, dinero después.
+au-49-017 | **III+** es el grado para dependencia extrema (como ELA en fase avanzada). Es un "extra" sobre el III. Si la pregunta dice "extrema", es III+; si dice "gran", es III.
+au-49-018 | **Vinculada** = vinculada a comprar un servicio. Si no hay servicio público, se te da dinero para comprarlo en el mercado, y por eso se reconoce solo cuando no hay acceso a un servicio público.
+au-49-019 | Las tres: **vinculada, entorno familiar, asistencia personal**. "Sustitutiva de servicios sociales" no existe. Mnemotecnia: "V-E-A".

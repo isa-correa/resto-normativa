@@ -9,7 +9,7 @@
    "No. No hay reserva de plaza en promoción interna.",
    "Es esta. La **excedencia** por violencia de género es uno de los tres derechos de la funcionaria (**art. 24**)."
   ],
-  "ojo": "funcionaria = **tiempo, sitio y parada**: reducir o reordenar jornada, cambiar de centro y excedencia. Lo demás (reservas, retribución) es invención."
+  "ojo": "Funcionaria = **tiempo, sitio y parada**: reducir o reordenar jornada, cambiar de centro y excedencia. Lo demás (ascenso, retribuciones extra) no es de la lista. La excedencia es la medida **de parada**: pasar a un estado sin trabajar."
  },
  "of-26-008": {
   "bloque": "igualdad-lo1-2004",
@@ -21,7 +21,7 @@
    "No. El contencioso-administrativo es para litigios con la Administración.",
    "Es esta. Los **Juzgados de Violencia sobre la Mujer** llevan lo **penal** (el delito) y lo **civil** (divorcio, hijos, medidas) para que la víctima no tenga que ir a dos juzgados distintos."
   ],
-  "ojo": "la idea es **\"un solo juzgado para todo lo de la víctima\"**: delito y consecuencias familiares. Por eso es civil y penal a la vez."
+  "ojo": "La idea es **\"un solo juzgado para todo lo de la víctima\"**: el delito (penal) y las consecuencias familiares (civil: divorcio, hijos, alimentos). Por eso es **civil y penal** a la vez, para que la víctima no dé vueltas por varios juzgados."
  },
  "of-26-009": {
   "bloque": "igualdad-lo1-2004",
@@ -33,7 +33,7 @@
    "No. El 75 % tampoco.",
    "No. El 80 % tampoco."
   ],
-  "ojo": "la empresa que sustituye a una víctima no paga esas cuotas: **100 %**."
+  "ojo": "La empresa que sustituye a una víctima no paga esas cuotas: **100 %** de bonificación. Pregunta repetida, respuesta idéntica. Si ves una cifra distinta, descártala."
  },
  "of-26-010": {
   "bloque": "igualdad-lo1-2004",
@@ -45,7 +45,7 @@
    "Es esta. La **Delegación del Gobierno contra la Violencia de Género** formula las políticas públicas (**art. 29**).",
    "No. Esa Agencia estatal no existe."
   ],
-  "ojo": "\"formular políticas\" es **dirigir**. Delegación. Si ves \"Agencia\" o \"Consejo Asesor\", son inventados."
+  "ojo": "\"Formular políticas\" es **dirigir**. **Delegación**. Si ves \"Agencia\" o \"Consejo Asesor\", son inventados. Delegación = manda, Observatorio = asesora."
  },
  "of-26-011": {
   "bloque": "igualdad-lo1-2004",
@@ -57,7 +57,7 @@
    "No. Mezcla el Observatorio, que sí es nuevo, con el Instituto de la Mujer, que no.",
    "No. Lo mismo con la Delegación."
   ],
-  "ojo": "tres cosas nuevas, tres verbos: **dirige, aconseja, juzga**. El Instituto de la Mujer ya existía."
+  "ojo": "Tres cosas nuevas, tres verbos: **dirige** (Delegación), **aconseja** (Observatorio), **juzga** (Juzgados). El Instituto de la Mujer ya existía antes de la ley. Si la lista incluye el Instituto como \"creado\", es falsa."
  },
  "of-26-012": {
   "bloque": "igualdad-lo1-2004",
@@ -69,7 +69,7 @@
    "No. \"Prioritaria y universal\" no es la expresión de la ley.",
    "No. Al revés: no es individual y personal, es **integral**."
   ],
-  "ojo": "su nombre lo dice: \"Protección **Integral**\". Integral = toca la educación, los medios, el trabajo, la justicia y la seguridad."
+  "ojo": "Su nombre lo dice: \"Protección **Integral**\". Integral = toca la educación, los medios, el trabajo, la justicia, la sanidad: todos los ámbitos a la vez y de forma **multidisciplinar**. Si dice \"solo penal\" o \"solo asistencial\", falla."
  },
  "of-26-013": {
   "bloque": "igualdad-lo1-2004",
@@ -81,7 +81,7 @@
    "Es esta. La **Abogacía del Estado** no está en la lista. Defiende al Estado, no las causas de las mujeres.",
    "No, sí está legitimado. El **Instituto de la Mujer** (o equivalente autonómico)."
   ],
-  "ojo": "la lista (que realmente es el **art. 12**) es: Delegación, Instituto de la Mujer, Fiscal y asociaciones de mujeres. Nada de abogados del Estado."
+  "ojo": "La lista (que en realidad es el **art. 12**) es: Delegación, Instituto de la Mujer, Fiscal y asociaciones de mujeres. La **Abogacía del Estado** defiende al Estado y no está legitimada. Ojo: la pregunta cita el art. 13, pero el contenido es del 12."
  },
  "of-26-014": {
   "bloque": "igualdad-lo1-2004",
@@ -93,7 +93,7 @@
    "No. Los hijos que están bajo la patria potestad del **agresor** no. Se trata de los menores que dependen de **la víctima**.",
    "No. No es solo la mujer."
   ],
-  "ojo": "mira de quién dependen los menores: **de la víctima**, no del agresor. Es lógico: se protege a los hijos que viven con ella."
+  "ojo": "Mira de quién dependen los menores: **de la víctima**, no del agresor. Es lógico: se protege a los hijos que viven la situación con ella. Si la opción habla de menores \"a cargo del agresor\", es la trampa."
  },
  "of-26-015": {
   "bloque": "igualdad-lo1-2004",
@@ -105,7 +105,7 @@
    "Es esta. La **Delegación del Gobierno** elabora la Macroencuesta (**art. 29**).",
    "No. Los juzgados **juzgan**, no hacen encuestas."
   ],
-  "ojo": "cada institución con su verbo: Delegación dirige y encuesta, Observatorio aconseja, Fuerzas protegen, juzgados juzgan."
+  "ojo": "Cada institución con su verbo: **Delegación** dirige y encuesta, **Observatorio** aconseja, **Fuerzas** protegen, **juzgados** juzgan. Si dudas con quién hace la Macroencuesta, piensa en quién dirige."
  },
  "of-26-016": {
   "bloque": "igualdad-lo1-2004",
@@ -117,7 +117,7 @@
    "No. A la Delegación no se manda según el art. 16.",
    "No. Al Fiscal tampoco."
   ],
-  "ojo": "es una comisión **sanitaria**, así que su informe se queda en \"casa\": el Observatorio (que recopila informes) y el pleno del Consejo de Salud."
+  "ojo": "Es una comisión **sanitaria**: su informe se queda en \"casa\" (sanidad) y llega al Observatorio y al Pleno del Consejo Interterritorial. No va al Gobierno directamente ni a las Cortes. Tres niveles: comisión, Consejo, Observatorio."
  },
  "of-26-017": {
   "bloque": "igualdad-lo1-2004",
@@ -129,7 +129,7 @@
    "No. No hace falta sentencia firme para pedir las medidas de protección.",
    "Es esta. La violencia ejercida sobre la mujer por quien sea o haya sido su **cónyuge o pareja** (relación similar de afectividad), aunque no convivan (**art. 1**)."
   ],
-  "ojo": "la clave es la **relación**: pareja o expareja. No importa que convivan, ni que haya sentencia previa."
+  "ojo": "La clave es la **relación**: pareja o expareja con afectividad similar al matrimonio. No importa que convivan, ni que haya sentencia previa, ni la edad. Si una opción añade convivencia o condena previa, es trampa."
  },
  "of-26-018": {
   "bloque": "igualdad-lo1-2004",
@@ -141,7 +141,7 @@
    "No. Una Subdirección General es más baja.",
    "Es esta. Tiene rango de **Dirección General**. La ley (art. 29.3) deja el rango al reglamento, y el reglamento se lo da."
   ],
-  "ojo": "jerarquía: Secretaría de Estado > Secretaría General > **Dirección General** > Subdirección General. La Delegación está en el medio."
+  "ojo": "Jerarquía: Secretaría de Estado > Secretaría General > **Dirección General** > Subdirección General. La Delegación tiene rango de **Dirección General**. Mnemotecnia: \"Delegación = Dirección\". Misma D inicial."
  },
  "of-26-019": {
   "bloque": "igualdad-lo1-2004",
@@ -153,7 +153,7 @@
    "No. 251 a 725 tampoco.",
    "No. 100 a 180 tampoco."
   ],
-  "ojo": "dato suelto para memorizar: **290 → 461**. Piensa \"casi se duplica\": de unas trescientas a unas cuatrocientas sesenta."
+  "ojo": "Dato suelto para memorizar: **290 → 461**. Piensa \"casi se duplica\": de unas trescientas a unas cuatrocientas sesenta. Es una cifra que viene del aula, no de la ley, así que solo se pregunta como dato de actualidad."
  },
  "vo-24-001": {
   "bloque": "igualdad-lo1-2004",
@@ -165,7 +165,7 @@
    "No. Falta incluir a las **exparejas** (\"o hayan sido\").",
    "Es esta. Cubre a **cónyuges, exparejas y relaciones similares de afectividad**, **aun sin convivencia** (**art. 1.1**)."
   ],
-  "ojo": "dos palabras mágicas: **\"sean o hayan sido\"** y **\"aun sin convivencia\"**. Las dos tienen que estar."
+  "ojo": "Dos palabras mágicas: \"**sean o hayan sido**\" y \"**aun sin convivencia**\". Las dos tienen que estar. Si una opción dice \"solo cónyuges\" o \"que convivan\", es falsa. La ley protege también a exparejas y a parejas sin vivir juntas."
  },
  "vo-24-005": {
   "bloque": "igualdad-lo1-2004",
@@ -177,7 +177,7 @@
    "No, sí está. Reducir o reordenar el tiempo de trabajo.",
    "No, sí está. La movilidad geográfica."
   ],
-  "ojo": "el art. 21 te saca del problema: jornada, sitio, adaptar el puesto, suspender o extinguir contrato. Un ascenso preferente no está."
+  "ojo": "El art. 21 te saca del problema: jornada, sitio, adaptar el puesto, suspender o extinguir contrato. Un **ascenso** no te saca de nada, y por eso no está. Es la opción que suena a premio, no a protección."
  },
  "vo-25-001": {
   "bloque": "igualdad-lo1-2004",
@@ -189,7 +189,7 @@
    "Es esta. La violencia de género (**art. 1.3**) comprende **todo acto de violencia física y psicológica**, incluidas las agresiones a la libertad sexual, las amenazas, las coacciones y la privación arbitraria de libertad.",
    "No. Deja fuera la privación de libertad, que sí entra."
   ],
-  "ojo": "la regla de oro: **todo entra**. Física, psicológica, sexual, amenazas, coacciones, privación de libertad. Si una opción dice \"excepto\", es trampa."
+  "ojo": "La regla de oro: **todo entra**. Física, psicológica, sexual, amenazas, coacciones, privación arbitraria de libertad. Si una opción dice \"solo física\", es falsa. La ley quiere cubrir todas las formas de violencia de pareja."
  },
  "vo-25-002": {
   "bloque": "igualdad-lo1-2004",
@@ -201,7 +201,7 @@
    "No. Dice relaciones de \"amistad\" y la ley habla de **afectividad**.",
    "No. Dice \"no similares\", que no tiene sentido."
   ],
-  "ojo": "afectividad **similar a la del matrimonio**, no amistad. Y sin necesidad de convivir."
+  "ojo": "Es \"afectividad **similar a la del matrimonio**\", no amistad. Y no hace falta convivir. Quien es o ha sido cónyuge, o ha tenido esa relación sin convivencia, está dentro. Las trampas añaden \"convivencia\" o quitan \"hayan sido\"."
  },
  "vo-25-003": {
   "bloque": "igualdad-lo1-2004",
@@ -213,7 +213,7 @@
    "Es correcta. La Delegación elabora el informe anual y lo remite a las Cortes Generales.",
    "Es correcta. Las campañas deben ser accesibles a personas con discapacidad."
   ],
-  "ojo": "Plan = **permanente**. Macroencuesta = **trienal**. No mezcles."
+  "ojo": "**Plan = permanente. Macroencuesta = trienal.** No mezcles. Si la opción dice que el Plan se actualiza cada tres años, mezcla las dos cadencias: eso es lo incorrecto."
  },
  "vo-25-004": {
   "bloque": "igualdad-lo1-2004",
@@ -225,7 +225,7 @@
    "Es esta. El **Observatorio Estatal** no. Solo **aconseja** y hace informes, no va a los tribunales.",
    "No, sí están legitimadas. Las **asociaciones** que tengan como único objetivo la defensa de la mujer."
   ],
-  "ojo": "el Observatorio **mira y aconseja**, no litiga. Quien va a los tribunales: Delegación Especial, Instituto de la Mujer, Fiscal y asociaciones."
+  "ojo": "El Observatorio **mira y aconseja**, no litiga. Quien va a los tribunales: Delegación Especial, Instituto de la Mujer, Fiscal y asociaciones. El que observa no demanda."
  },
  "vo-25-005": {
   "bloque": "igualdad-lo1-2004",
@@ -237,7 +237,7 @@
    "No, sí acredita. El **informe de los servicios sociales, especializados o de acogida**.",
    "No, sí acredita. Los **documentos sanitarios** a Fiscalía o juzgado, en el caso de menores."
   ],
-  "ojo": "acreditar = **que alguien con autoridad lo reconozca** (juez, Fiscal, servicios sociales, sanidad en menores). Que la propia víctima denuncie no basta por sí solo para acreditar."
+  "ojo": "Acreditar = **que alguien con autoridad lo reconozca** (juez, Fiscal, servicios sociales, sanidad en menores). Una denuncia ante la policía **no** acredita por sí sola: abre el procedimiento, pero hace falta que un juez o el Fiscal lo reconozcan."
  },
  "vo-25-006": {
   "bloque": "igualdad-lo1-2004",
@@ -249,7 +249,7 @@
    "No, sí tiene. La reducción o reordenación del tiempo de trabajo.",
    "No, sí tiene. La excedencia."
   ],
-  "ojo": "el art. 24 solo tiene **tres derechos** (tiempo, sitio y parada). Una indemnización no está ahí."
+  "ojo": "El art. 24 solo tiene **tres derechos** (tiempo, sitio y parada). Una **indemnización** no está ahí. Mnemotecnia: \"reducir, mover, parar\". Todo lo que sea dinero o ascenso, fuera."
  },
  "vo-25-007": {
   "bloque": "igualdad-lo1-2004",
@@ -261,7 +261,7 @@
    "No. Las unidades especializadas controlan la ejecución de **medidas judiciales**, no \"administrativas\".",
    "No. \"Planes de cooperación\" no es lo que dice el art. 30."
   ],
-  "ojo": "lee las trampas con calma: el control es de medidas **judiciales** (las decide un juez), no administrativas."
+  "ojo": "Lee las trampas con calma: el control es de medidas **judiciales** (las decide un juez), no administrativas. El **Observatorio remite al Gobierno y a las CCAA** un informe anual. Si la opción mete a otras instituciones, es la trampa."
  },
  "vo-25-008": {
   "bloque": "igualdad-lo1-2004",
@@ -273,6 +273,6 @@
    "No. Con reserva de puesto es la **suspensión** del contrato, no la extinción.",
    "No. La bonificación a la empresa que sustituye es del **100 %**, no del 50 %."
   ],
-  "ojo": "tres detalles a vigilar: **100 %** (no 50), **suspensión** con reserva de puesto (extinción no tiene reserva) y asesoramiento **antes** de la denuncia."
+  "ojo": "Tres detalles a vigilar: **100 %** (no 50), **suspensión** con reserva de puesto (la extinción no tiene reserva) y asesoramiento jurídico **gratuito** e inmediato. Si cambian el porcentaje o hablan de reserva en la extinción, es falsa."
  }
 }

@@ -9,7 +9,7 @@
    "No. El **Grado III** es el de apoyo continuo e indispensable de otra persona.",
    "Es esta. **Grado II (severa)**: ayuda **dos o tres veces al día**, sin necesitar apoyo permanente de un cuidador (**art. 26**)."
   ],
-  "ojo": "cuenta las veces al día. **Grado I = 1 vez al día**, **Grado II = 2 o 3 veces**, **Grado III = varias veces y apoyo continuo**. Y los nombres: I moderada, II severa, III gran dependencia."
+  "ojo": "Cuenta las veces al día: **Grado I = 1 vez al día**, **Grado II = 2 o 3 veces**, **Grado III = varias veces y con apoyo permanente**. Mnemotecnia: \"uno, dos-tres, muchas\". Si necesita ayuda \"varias\" veces pero no continuamente, es el II."
  },
  "au-49-002": {
   "bloque": "igualdad-ley39-2006",
@@ -21,7 +21,7 @@
    "Es esta. Se inicia **a instancia de la persona** que pueda estar afectada o de su representante (**art. 28**).",
    "No. Los servicios sociales locales tampoco lo inician."
   ],
-  "ojo": "el trámite lo pone en marcha **la propia persona** (o quien la represente). Plazo máximo de resolución: **3 meses**."
+  "ojo": "El trámite lo pone en marcha **la propia persona** (o quien la represente): nadie lo inicia de oficio. Si una opción dice \"el médico\" o \"los servicios sociales de oficio\", es trampa."
  },
  "au-49-003": {
   "bloque": "igualdad-ley39-2006",
@@ -33,7 +33,7 @@
    "No. No hace falta el área de Salud.",
    "No. No existe esa \"comisión mixta del Sistema Nacional de Salud\"."
   ],
-  "ojo": "la dependencia es cosa de **servicios sociales** (no de sanidad). PIA = su \"plan personal\" de cuidados."
+  "ojo": "La dependencia es cosa de **servicios sociales** (no de sanidad). El **PIA** es su plan personal: define qué servicios o prestaciones recibe la persona. Si dice \"establecido por sanidad\", es trampa."
  },
  "au-49-004": {
   "bloque": "igualdad-ley39-2006",
@@ -45,7 +45,7 @@
    "No. Asistencia personal es un servicio, no un tipo de organización.",
    "No. Cuidados no profesionales es la atención de familiares."
   ],
-  "ojo": "primer sector = público, segundo = empresas, **tercer sector** = ONG y asociaciones sin ánimo de lucro."
+  "ojo": "Primer sector = **público**, segundo = **empresas**, **tercer sector** = ONG y asociaciones sin ánimo de lucro. Mnemotecnia: \"Estado, mercado, solidaridad\". Las organizaciones privadas de iniciativa ciudadana y sin ánimo de lucro son tercer sector."
  },
  "au-49-005": {
   "bloque": "igualdad-ley39-2006",
@@ -57,7 +57,7 @@
    "No, sí es requisito. Residir en España **cinco años**, dos de ellos justo antes de pedirla.",
    "Es esta. Contar con el **consentimiento de los cuidadores** no es un requisito (**art. 5**)."
   ],
-  "ojo": "los requisitos son de **la persona dependiente**: nacionalidad, dependencia y residencia. Nunca dependen de lo que opine un cuidador."
+  "ojo": "Los requisitos son de **la persona dependiente**: nacionalidad (española), dependencia reconocida y residencia en España (**5 años**, 2 inmediatos a la solicitud). Nunca el consentimiento de los cuidadores. Pregúntate: ¿esto depende de ella o de otros?"
  },
  "au-49-006": {
   "bloque": "igualdad-ley39-2006",
@@ -69,7 +69,7 @@
    "No, sí está. La **teleasistencia**.",
    "Es esta. La prestación económica vinculada al servicio **no es un servicio**: es una prestación económica (art. 17)."
   ],
-  "ojo": "**servicios** (art. 15) y **prestaciones económicas** (arts. 17 a 19) son dos listas distintas. Si lo que ves es \"prestación económica\", no es del catálogo de servicios."
+  "ojo": "**Servicios** (art. 15) y **prestaciones económicas** (arts. 17 a 19) son dos listas distintas. Si lo que ves es una prestación económica en un catálogo de servicios, sobra. Mnemotecnia: \"servicio = cosa que te dan; prestación económica = dinero\"."
  },
  "au-49-007": {
   "bloque": "igualdad-ley39-2006",
@@ -81,7 +81,7 @@
    "No. El Grado I es moderada.",
    "No. El Grado III es gran dependencia."
   ],
-  "ojo": "**I moderada, II severa, III gran dependencia**. Ordenado de menos a más."
+  "ojo": "**I moderada, II severa, III gran dependencia**. De menos a más. Mnemotecnia: \"moderada, severa, gran\": MSG. Si el enunciado dice \"severa\", es el Grado II."
  },
  "au-49-008": {
   "bloque": "igualdad-ley39-2006",
@@ -93,7 +93,7 @@
    "No, sí estaba. Centro de día para **menores de 65 años**.",
    "No, sí estaba. **Centro de noche**."
   ],
-  "ojo": "en el catálogo clásico había: centro de día para mayores, para menores de 65 y de atención especializada. Ojo: tras la reforma de 2026 (Ley 4/2026) la ley habla ya solo de \"servicio de centro de día y de noche\"."
+  "ojo": "El catálogo clásico tenía centro de día para mayores, para menores de 65 y de atención especializada. Un \"centro de día de atención **no especializada**\" no está como tal. Ojo: la Ley 4/2026 modificó el catálogo, pero la pregunta sigue el texto antiguo."
  },
  "au-49-009": {
   "bloque": "igualdad-ley39-2006",
@@ -105,7 +105,7 @@
    "Es esta. Los **hospitales de cuidados paliativos** son sanitarios, no del catálogo social de la dependencia.",
    "No, sí está. **Teleasistencia**."
   ],
-  "ojo": "el catálogo es de **servicios sociales** (en casa, de día, residencia). Un hospital es sanidad."
+  "ojo": "El catálogo es de **servicios sociales**: en casa, de día, residencia. Un **hospital** es sanidad y no entra. Pregúntate: ¿esto lo presta el sistema de servicios sociales o el sanitario?"
  },
  "au-49-010": {
   "bloque": "igualdad-ley39-2006",
@@ -117,7 +117,7 @@
    "No. Varía según el grado.",
    "No. Cuenta la capacidad económica **personal** del beneficiario, no la de toda la unidad de convivencia."
   ],
-  "ojo": "la regla es \"**servicio primero, dinero después**\". El dinero es el plan B."
+  "ojo": "La regla: \"**servicio primero, dinero después**\". Las prestaciones económicas son el **plan B**, cuando no hay servicio disponible. Si la opción dice que se dan \"siempre\", es trampa."
  },
  "au-49-011": {
   "bloque": "igualdad-ley39-2006",
@@ -129,7 +129,7 @@
    "No. No es solo dar información.",
    "No. Sí pueden participar en el coste."
   ],
-  "ojo": "copago = **servicio + bolsillo**."
+  "ojo": "**Copago** = servicio + bolsillo: el beneficiario participa en la financiación según el tipo y coste del servicio y su capacidad económica. Si dice que no paga nunca, es falso."
  },
  "au-49-012": {
   "bloque": "igualdad-ley39-2006",
@@ -141,7 +141,7 @@
    "Es esta. \"Vinculadas al entorno familiar y al grado de discapacidad\" es un invento.",
    "No, sí está. **Asistencia personal** (art. 19)."
   ],
-  "ojo": "tres prestaciones económicas: **vinculada al servicio, cuidados en el entorno familiar y asistencia personal**. Cualquier cuarta es falsa."
+  "ojo": "Tres prestaciones económicas: **vinculada al servicio**, **cuidados en el entorno familiar** y **asistencia personal**. La \"vinculada al entorno familiar y al grado de dependencia\" mezcla dos nombres: es la que no existe."
  },
  "au-49-013": {
   "bloque": "igualdad-ley39-2006",
@@ -153,7 +153,7 @@
    "No. Grado III es gran dependencia, no moderada.",
    "No. Grado II es severa, no gran dependencia."
   ],
-  "ojo": "cuidado con \"ligera\": no existe en esta ley. Solo **moderada, severa y gran dependencia**."
+  "ojo": "Cuidado con \"**ligera**\": no existe en esta ley. Solo **moderada, severa y gran dependencia**. Si ves ligera, leve o media, es la trampa."
  },
  "au-49-014": {
   "bloque": "igualdad-ley39-2006",
@@ -165,7 +165,7 @@
    "No, sí está. **Teleasistencia**.",
    "No, sí está. **Prevención y promoción** de la autonomía."
   ],
-  "ojo": "el número es **65**, no 60. Los números \"casi iguales\" son la trampa."
+  "ojo": "El número es **65**, no 60. Los números \"casi iguales\" son la trampa. El catálogo habla de centro de día para **menores de 65**. Mnemotecnia: \"65 jubilación, 65 dependencia\"."
  },
  "au-49-015": {
   "bloque": "igualdad-ley39-2006",
@@ -177,7 +177,7 @@
    "No. El transporte a centros de día no es un servicio del catálogo.",
    "Es esta. **Teleasistencia** (**art. 15**)."
   ],
-  "ojo": "busca lo \"técnico\" (teleasistencia, ayuda a domicilio, centros, residencia). Vacaciones, comida y transporte no son del catálogo."
+  "ojo": "Busca lo \"técnico\": teleasistencia, ayuda a domicilio, centros de día, residencia. Vacaciones, comida y transporte no aparecen como servicio del catálogo. Son cosas de la vida diaria, no del sistema."
  },
  "au-49-016": {
   "bloque": "igualdad-ley39-2006",
@@ -189,7 +189,7 @@
    "No. Los servicios van **primero**, no el dinero.",
    "Es esta. La prestación para cuidados familiares se da cuando el beneficiario está atendido por su entorno familiar y se dan las condiciones (**art. 18**). En la ley antigua era \"excepcionalmente\"."
   ],
-  "ojo": "cuidados en casa por la familia = el **plan B** frente al servicio profesional."
+  "ojo": "Cuidados en casa por la familia = el **plan B** frente al servicio profesional. La prestación de cuidados familiares se concede cuando no se puede acceder al servicio. Regla del tema: servicio primero, dinero después."
  },
  "au-49-017": {
   "bloque": "igualdad-ley39-2006",
@@ -201,7 +201,7 @@
    "Es esta. **Grado III+** = dependencia **extrema** (DA 17).",
    "No. El Grado III es gran dependencia."
   ],
-  "ojo": "**III+** es el grado nuevo para personas con ELA en fase avanzada. Se crea con la Ley 3/2024. Es un \"extra\" sobre el Grado III."
+  "ojo": "**III+** es el grado para dependencia extrema (como ELA en fase avanzada). Es un \"extra\" sobre el III. Si la pregunta dice \"extrema\", es III+; si dice \"gran\", es III."
  },
  "au-49-018": {
   "bloque": "igualdad-ley39-2006",
@@ -213,7 +213,7 @@
    "No. Eso es la prestación para cuidados en el entorno familiar.",
    "Es esta. Se reconoce **solo cuando no hay servicio público o concertado** disponible, según el grado y la capacidad económica (**art. 17**)."
   ],
-  "ojo": "**vinculada** = vinculada a comprar un servicio. Si no hay servicio, se te da dinero para comprarlo fuera."
+  "ojo": "**Vinculada** = vinculada a comprar un servicio. Si no hay servicio público, se te da dinero para comprarlo en el mercado, y por eso se reconoce solo cuando no hay acceso a un servicio público."
  },
  "au-49-019": {
   "bloque": "igualdad-ley39-2006",
@@ -225,7 +225,7 @@
    "Es esta. \"Prestación económica **sustitutiva** de servicios sociales\" no existe.",
    "No, sí existe. Asistencia personal."
   ],
-  "ojo": "las tres: **vinculada, entorno familiar, asistencia personal**."
+  "ojo": "Las tres: **vinculada, entorno familiar, asistencia personal**. \"Sustitutiva de servicios sociales\" no existe. Mnemotecnia: \"V-E-A\"."
  },
  "au-49-020": {
   "bloque": "igualdad-ley39-2006",
