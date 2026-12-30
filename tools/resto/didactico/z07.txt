@@ -1,0 +1,160 @@
+@c11-i1-006 b
+a: No. El Plan sí se aprueba al inicio de cada legislatura, pero se evalúa **cada año**, no cada semestre (**art. 64**).
+b: Es esta. Las empresas pueden asumir **voluntariamente** acciones de responsabilidad social para promover la igualdad (**art. 73**).
+! Truco: Plan de la AGE: se **aprueba** al inicio de legislatura y se **evalúa cada año**. La responsabilidad social de las empresas es **voluntaria**.
+
+@c11-i2-002 b
+a: No. El acoso por razón de sexo no tiene contenido sexual: es una conducta por ser hombre o mujer.
+b: Es esta. **Acoso sexual**: comportamiento verbal o físico **de naturaleza sexual** que atenta contra la dignidad (**art. 7.1**).
+c: No. La discriminación directa es un trato peor por sexo, no un comportamiento sexual.
+d: No. La indirecta es la norma "aparentemente neutra".
+! Truco: **sexual** = tiene contenido sexual. Si no lo tiene, es "por razón de sexo".
+
+@c11-i3-001 b
+a: No. Es falso.
+b: Es esta. La igualdad de género es el **ODS 5**, no el 11. El ODS 11 es ciudades y comunidades sostenibles.
+! Truco: **5 = igualdad de género**. **11 = ciudades**.
+
+@c11-i3-002 a
+a: Es esta. Es verdadero: se aplica a toda persona física o jurídica que **esté o actúe en España**, sea cual sea su nacionalidad o residencia (**art. 2.2**).
+b: No. Es verdadero.
+! Truco: cuenta el **lugar**, no el pasaporte.
+
+@c11-i3-003 b
+a: No. Es falso.
+b: Es esta. Falso: las causas que cita el art. 3 son **maternidad, obligaciones familiares y estado civil**. "Desigualdad laboral y conciliación" no son las palabras de la ley.
+! Truco: cuando te cambien las causas del art. 3, recuerda las tres: **maternidad, obligaciones familiares, estado civil**.
+
+@c11-i3-004 a
+a: Es esta. Verdadero: el Gobierno aprueba **periódicamente** un Plan Estratégico de Igualdad de Oportunidades (**art. 17**).
+b: No. Es verdadero.
+! Truco: Plan Estratégico = "periódicamente". Sin años.
+
+@c11-i3-005 a
+a: Es esta. Verdadero: se da **preferencia durante un año** en los cursos a quienes vuelven de una excedencia por cuidado de familiar (**art. 60.1**).
+b: No. Es verdadero.
+! Truco: **1 año** de preferencia en los cursos. Es el número de este artículo.
+
+@c11-i3-006 b
+a: No. Es falso.
+b: Es esta. Falso: **cualquier persona** puede pedir la tutela de los tribunales, no solo los españoles (**art. 12**).
+! Truco: "solo los españoles" = trampa. En esta ley el derecho es de **cualquier persona**.
+
+@c11-i4-001 b
+a: No. El Consejo de Participación **asesora** y canaliza la participación de las mujeres, no coordina ministerios.
+b: Es esta. La **Comisión Interministerial** coordina las políticas de igualdad **entre los ministerios** (**art. 76**).
+c: No. Las Unidades de Igualdad están **dentro** de cada ministerio.
+d: No. El Observatorio Estatal de Violencia es de la LO 1/2004.
+! Truco: **Inter-ministerial** = entre ministerios. Coordina.
+
+@c11-i4-002 a
+a: Es esta. El **Consejo de Participación de la Mujer** es el órgano de asesoramiento y cauce de participación de las mujeres (**art. 78**).
+b: No. La Comisión Interministerial **coordina** ministerios.
+c: No. Las Unidades de Igualdad son internas de cada ministerio.
+d: No. El Observatorio de violencia es otra ley.
+! Truco: **Participación** = las mujeres participan. Consejo asesora, Comisión coordina, Unidades ejecutan dentro del ministerio.
+
+@c11-i5-001 d
+a: No. No es anual.
+b: No. No es cuatrienal.
+c: No. "Al inicio de cada legislatura" es el Plan de la AGE (art. 64), no este.
+d: Es esta. El Plan Estratégico se aprueba **periódicamente** (**art. 17**).
+! Truco: Plan **Estratégico** = periódicamente. Plan **de la AGE** = inicio de cada legislatura.
+
+@c11-i5-002 b
+a: No. 6 meses se queda corto.
+b: Es esta. La preferencia dura **un año** (**art. 60.1**).
+c: No. Dos años es demasiado.
+d: No. 18 meses tampoco.
+! Truco: **1 año** en el art. 60.1. **40 %** en el art. 60.2.
+
+@c11-i5-003 d
+a: No. 60 % es el máximo de la composición equilibrada, otro asunto.
+b: No. 30 % se queda corto.
+c: No. 50 % es demasiado.
+d: Es esta. Se reserva **al menos un 40 %** de las plazas para empleadas públicas en los cursos para acceder a puestos directivos (**art. 60.2**).
+! Truco: no mezcles: **60/40** es la composición equilibrada (DA 1ª) y **40 %** es la reserva en cursos (art. 60.2). Uno es un tope, otro un mínimo.
+
+@c11-i5-004 c
+a: No. No es anual.
+b: No. No es cuatrienal.
+c: Es esta. El Plan de la AGE se aprueba **al inicio de cada legislatura** (**art. 64**).
+d: No. "Periódicamente" es del Plan Estratégico (art. 17).
+! Truco: una legislatura = cuatro años, pero la ley no dice "cada cuatro años", dice "al inicio de cada legislatura".
+
+@c11-i5-005 a
+a: Es esta. El Consejo de Ministros evalúa el Plan **anualmente** (**art. 64.3**).
+b: No. No es cada dos años.
+c: No. Tampoco semestralmente.
+d: No. No se evalúa "cada cambio de plan".
+! Truco: aprueba **cada legislatura**, evalúa **cada año**.
+
+@of-24-001 c
+a: No. El 50 % sería exacto, y la ley deja margen.
+b: No. 70/30 es demasiado desequilibrio.
+c: Es esta. Cada sexo **no supera el 60 % ni baja del 40 %** (disposición adicional primera).
+d: No. No se deja a un reglamento: lo fija la propia ley.
+! Truco: **60 / 40**. Cada sexo entre el 40 y el 60.
+
+@of-24-002 b
+a: No. La ley incorpora **directivas** comunitarias, no reglamentos.
+b: Es esta. La ley prevé el **deber de negociar planes de igualdad** en empresas de **50 o más trabajadores** (**art. 45**).
+c: No. El permiso de paternidad que creó la ley no es de 15 días en ese supuesto.
+d: No. La excedencia por cuidado de familiares se amplía a **dos años**, no a uno.
+! Truco: **50 trabajadores** = obligación del plan de igualdad. Debajo de 50, voluntario.
+
+@of-24-003 a
+a: Es esta. Composición equilibrada: cada sexo **no supera el 60 % ni baja del 40 %** (disposición adicional primera).
+b: No. Mezcla 50 y 40, que no cuadra.
+c: No. Solo habla del 40 %, y falta el tope.
+d: No. Sí está regulado en la ley.
+! Truco: **60 / 40**. Siempre el mismo par de cifras.
+
+@of-24-004 a
+a: Es esta. El cumplimiento del Plan lo evalúa **anualmente el Consejo de Ministros** (**art. 64.3**).
+b: No. No lo aprueban las Asambleas Legislativas de las CCAA: es un plan de la **AGE**.
+c: No. Sí afecta a los organismos públicos vinculados o dependientes de la AGE.
+d: No. No se determina con carácter bianual.
+! Truco: Plan de la **AGE** = Gobierno aprueba, Consejo de Ministros evalúa. Nada de comunidades autónomas.
+
+@of-24-005 a
+a: Es esta. Se invierte la prueba: la **persona demandada** debe probar que **no hay discriminación** y que las medidas son **proporcionadas** (**art. 13**).
+b: No. No corresponde al demandante probarla.
+c: No. No es la Administración quien valora eso.
+d: No. Los órganos judiciales no fomentan instrumentos de colaboración.
+! Truco: **inversión de la carga de la prueba**: el demandado demuestra que no discriminó. (Excepto en procesos penales.)
+
+@of-24-006 a
+a: Es esta. Nulos y sin efecto (**art. 10**).
+b: No. No son anulables.
+c: No. No hay distinción por gravedad.
+d: No. Tampoco.
+! Truco: **nulos y sin efecto**, más **responsabilidad**. Siempre, sin matices.
+
+@of-24-007 c
+a: No. Eso es discriminación **indirecta** ("disposición aparentemente neutra").
+b: No. También indirecta ("criterio aparentemente neutro").
+c: Es esta. Directa: la persona **sea, haya sido o pudiera ser** tratada, por su sexo, peor que otra en situación comparable (**art. 6.1**).
+d: No. Indirecta ("práctica aparentemente neutra").
+! Truco: tres opciones empiezan con "aparentemente neutro": disposición, criterio, práctica. Las tres son **indirecta**.
+
+@of-24-008 c
+a: No. El Instituto de la Mujer es un organismo, no un órgano de coordinación entre ministerios.
+b: No. El Observatorio de la Igualdad no es el que coordina ministerios.
+c: Es esta. La **Comisión Interministerial** coordina las políticas entre los ministerios (**art. 76**).
+d: No. El Consejo de Participación **asesora**, no coordina.
+! Truco: **coordinar ministerios = Interministerial**.
+
+@of-24-009 d
+a: No. Discriminación directa es un trato peor por sexo, no un comportamiento hostil.
+b: No. La indirecta es la norma "aparentemente neutra".
+c: No. El acoso sexual tiene contenido **sexual**.
+d: Es esta. **Acoso por razón de sexo**: conducta en función del sexo que atenta contra la dignidad y crea entorno intimidatorio, degradante u ofensivo (**art. 7.2**).
+! Truco: **por razón de sexo** = "en función del sexo". Sin contenido sexual.
+
+@of-24-010 b
+a: No. Eso es la discriminación **directa**.
+b: Es esta. Indirecta: **disposición, criterio o práctica aparentemente neutros** que ponen a un sexo en desventaja particular (**art. 6.2**).
+c: No. El embarazo o maternidad es discriminación **directa**.
+d: No. Toda orden de discriminar **sí** es discriminatoria, la afirmación es falsa.
+! Truco: indirecta = "**aparentemente neutro**". Si falta esa expresión, no es indirecta.

@@ -1,0 +1,242 @@
+{
+ "au-45-001": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 15 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. \"Sesgado\" significa inclinado hacia un lado, justo lo contrario de la igualdad.",
+   "No. \"General\" suena parecido, pero la palabra de la ley es otra.",
+   "Es esta. El **art. 15** dice que el principio de igualdad informa la actuación de todos los poderes públicos con carácter **transversal**: entra en todas las políticas, no solo en las \"de igualdad\".",
+   "No. \"Subsidiario\" sería \"solo si no hay otra cosa\", y no es así."
+  ],
+  "ojo": "Truco: **transversal** = atraviesa todo (sanidad, empleo, urbanismo...). Es la palabra clave de esta ley. Piensa en una línea que cruza todas las áreas."
+ },
+ "au-45-002": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 8 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El acoso por razón de sexo es otra cosa: un comportamiento hostil, no una desventaja por estar embarazada.",
+   "No. \"Discriminación sexual\" no es una categoría de esta ley.",
+   "Es esta. El **art. 8** dice que todo trato desfavorable por embarazo o maternidad es **discriminación directa por razón de sexo**.",
+   "No. La indirecta es la de la norma aparentemente neutra. Aquí el trato desfavorable es directo, la causa es clarísima."
+  ],
+  "ojo": "Truco: embarazo y maternidad solo les pasan a las mujeres, así que el sexo es la causa **directa**. Directa = se nota a simple vista."
+ },
+ "au-45-003": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 11 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. \"Acciones indirectas\" no existe como concepto de esta ley.",
+   "No. La socialización de género es un proceso educativo, no una medida correctora.",
+   "No. El **mainstreaming** es la transversalidad (meter la igualdad en todas las políticas), no las medidas a favor de las mujeres.",
+   "Es esta. Las medidas específicas a favor de las mujeres para corregir desigualdades son **acciones positivas** (**art. 11**)."
+  ],
+  "ojo": "Truco: acción **positiva** = un empujón a favor de quien está en desventaja. **Mainstreaming** = igualdad en todas las políticas (transversal). No las mezcles."
+ },
+ "au-45-004": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Disposición adicional primera de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El 50 % sería la igualdad exacta, y la ley admite algo más de margen.",
+   "No. El 70 % es demasiado desequilibrio.",
+   "Es esta. Composición equilibrada: ningún sexo supera el **60 %** ni baja del **40 %** (**disposición adicional primera**).",
+   "No. El 40 % es el mínimo, no el máximo."
+  ],
+  "ojo": "Truco: **60 / 40**. Cada sexo entre el 40 y el 60. Si una opción dice 50 exacto, es trampa: la ley deja margen."
+ },
+ "au-45-005": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 10 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Anulables sería que se pueden salvar. Aquí la sanción es más fuerte.",
+   "Es esta. Los actos y cláusulas que discriminan son **nulos y sin efecto**, y dan lugar a **responsabilidad** (**art. 10**).",
+   "No. Sí hay responsabilidad: no es solo nulidad, también hay consecuencias.",
+   "No. No son \"inexistentes\": son nulos."
+  ],
+  "ojo": "Truco: nulo + **responsabilidad**. Ni anulable ni sin consecuencias."
+ },
+ "au-45-006": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 19 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los proyectos de ley llevan otros informes. Aquí hablamos de **planes**.",
+   "No. Se aprueban en el **Consejo de Ministros**, no en el Congreso.",
+   "No. No se limita a proyectos legislativos, y la relevancia es económica, social, cultural y artística, no jurídica.",
+   "Es esta. El **art. 19** exige informe de impacto de género en los **planes de especial relevancia económica, social, cultural y artística** que apruebe el **Consejo de Ministros**."
+  ],
+  "ojo": "Truco: informe de impacto de género = para **planes** que aprueba el **Consejo de Ministros**. Los proyectos de ley llevan además su propia memoria de impacto, aparte."
+ },
+ "au-45-007": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Arts. 1 y 3 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La ley da criterios de actuación para **todas las políticas públicas**, con especial atención al ámbito laboral.",
+   "No. No afecta solo a las políticas estatales: también a las autonómicas y locales.",
+   "No. La composición equilibrada no es 50/50 exacto: es **60/40**.",
+   "No. La discriminación **por asociación** es de otra ley (la Ley 15/2022), no de la LO 3/2007."
+  ],
+  "ojo": "Truco: la LO 3/2007 es la **ley general de igualdad hombre-mujer**, y de ahí cuelga todo. La discriminación por asociación pertenece a la Ley 15/2022."
+ },
+ "au-45-008": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 7.4 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es solo para el sector público: también el privado.",
+   "No. El principio de igualdad se integra **también en la interpretación y aplicación** de las normas, no solo en los planes.",
+   "Es esta. Es también discriminación condicionar un derecho o expectativa a aceptar un acoso (**art. 7.4**).",
+   "No. Esa definición (norma aparentemente neutra que perjudica) es la **discriminación indirecta**, no la directa."
+  ],
+  "ojo": "Truco: **directa** = te tratan peor por ser mujer, se ve. **Indirecta** = la norma parece neutra pero te perjudica. \"Aparentemente neutra\" = indirecta, siempre."
+ },
+ "au-45-009": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hay plazo de dos años.",
+   "Es esta. El Gobierno aprueba el Plan para la Igualdad en la AGE **al inicio de cada legislatura** (**art. 64**).",
+   "No. \"Periódicamente\" es la fórmula del Plan Estratégico (art. 17), no de este plan.",
+   "No. No hay plazo de tres años."
+  ],
+  "ojo": "Truco: dos planes, dos fórmulas. **Plan Estratégico** (art. 17) = \"periódicamente\". **Plan de la AGE** (art. 64) = \"al inicio de cada legislatura\"."
+ },
+ "au-45-010": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 17 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se aprueba cada seis meses.",
+   "No. No es anual.",
+   "No. No es cada dos años.",
+   "Es esta. El Plan Estratégico de Igualdad de Oportunidades se aprueba **periódicamente** (**art. 17**), sin plazo fijo."
+  ],
+  "ojo": "Truco: si una opción trae un número, es trampa: la ley dice solo \"periódicamente\"."
+ },
+ "au-45-011": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 7.1 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es muy vaga: habla de libertad en general, no de naturaleza sexual.",
+   "No. Eso describe el **acoso por razón de sexo**, no el acoso sexual.",
+   "No. Habla de \"sexualidad\", y el acoso por razón de sexo se funda en el **sexo**, no en la sexualidad.",
+   "Es esta. Acoso sexual: comportamiento **verbal o físico, de naturaleza sexual**, que atenta contra la dignidad y crea un entorno intimidatorio, degradante u ofensivo (**art. 7.1**)."
+  ],
+  "ojo": "Truco: **sexual** = conducta de **contenido sexual** (verbal o física). **Por razón de sexo** = conducta por ser hombre o mujer, sin contenido sexual."
+ },
+ "au-45-012": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 2 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Se queda exagerada: no se aplica a quien no está ni actúa en España.",
+   "No. Exige nacionalidad, domicilio o residencia españolas, y no hace falta.",
+   "No. Falta incluir a las **personas jurídicas** (empresas, entidades).",
+   "Es esta. Se aplica a **toda persona física o jurídica** que se encuentre o actúe en **territorio español**, sea cual sea su nacionalidad, domicilio o residencia (**art. 2**)."
+  ],
+  "ojo": "Truco: **donde estás o actúas**, no de dónde eres. Y vale para personas **físicas y jurídicas**."
+ },
+ "au-45-013": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 3 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es \"la norma más favorable\". El principio es otro.",
+   "Es esta. El principio de igualdad de trato supone la **ausencia de toda discriminación, directa o indirecta**, por razón de sexo (**art. 3**).",
+   "No. No se limita al ámbito laboral.",
+   "No. No es \"equiparar\" derechos y deberes entre géneros: la ley habla de **sexo** y de ausencia de discriminación."
+  ],
+  "ojo": "Truco: igualdad de trato = **cero discriminación, directa o indirecta**. Las dos juntas."
+ },
+ "au-45-014": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 7.1 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Acoso sexual: comportamiento verbal o físico de naturaleza sexual que busca o produce atentar contra la dignidad (**art. 7.1**).",
+   "No. Eso es discriminación por **embarazo o maternidad**.",
+   "No. Fuerza o violencia física sobre las mujeres: es violencia de género, no acoso sexual.",
+   "No. Eso es **acoso por razón de sexo** (sin contenido sexual)."
+  ],
+  "ojo": "Truco: sexual = **naturaleza sexual**. Por razón de sexo = **en función del sexo**."
+ },
+ "au-45-015": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 4 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. \"Singular\" no es la palabra.",
+   "Es esta. La igualdad de trato y de oportunidades es un **principio informador** del ordenamiento jurídico (**art. 4**): inspira todas las normas.",
+   "No. \"Recurrente\" no es la palabra.",
+   "No. \"Legislativo\" tampoco."
+  ],
+  "ojo": "Truco: **informador** = informa, es decir, \"da forma\" a todas las leyes. Por eso se interpreta y aplica toda norma según este principio."
+ },
+ "au-45-016": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Arts. 7, 8 y 10 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Son **nulos**, no anulables.",
+   "Es esta. Todo trato desfavorable a las mujeres por embarazo o maternidad es **discriminación directa** (**art. 8**).",
+   "No. Se aplica a quien está o actúa en **España**, no por nacionalidad o residencia.",
+   "No. Los dos acosos (sexual y por razón de sexo) son **siempre** discriminatorios."
+  ],
+  "ojo": "Truco: en el art. 7.3 los dos acosos son **en todo caso** discriminación. No hay \"solo en determinados casos\"."
+ },
+ "au-45-017": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 12 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No solo la persona acosada: cualquiera.",
+   "No. No solo españolas.",
+   "Es esta. **Cualquier persona** puede pedir a los tribunales la tutela del derecho a la igualdad (**art. 12**).",
+   "No. Tampoco solo españoles."
+  ],
+  "ojo": "Truco: derecho a la igualdad = **cualquier persona**. Sin nacionalidad ni condición."
+ },
+ "au-45-018": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 11 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No hay límite de veinticuatro meses.",
+   "No. Tampoco de dieciocho.",
+   "Es esta. Las acciones positivas serán aplicables **en tanto subsistan** las situaciones de desigualdad (**art. 11**).",
+   "No. Tampoco hay límite de un año."
+  ],
+  "ojo": "Truco: acción positiva = hasta que el problema desaparezca. Si ves plazos en meses o años, es falso."
+ },
+ "au-45-019": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 78 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. \"Consejo de Colaboración\" no existe.",
+   "Es esta. El **Consejo de Participación de la Mujer** es el órgano colegiado de consulta y asesoramiento para la participación de las mujeres (**art. 78**).",
+   "No. La **Unidad de Igualdad** es de los ministerios.",
+   "No. La **Comisión Interministerial** coordina entre ministerios."
+  ],
+  "ojo": "Truco: **Participación** = las mujeres (la sociedad civil) participan. **Comisión Interministerial** = ministerios que se coordinan. **Unidad de Igualdad** = dentro de cada ministerio."
+ },
+ "au-45-020": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 13.1 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es la demandada quien prueba la discriminación: la parte actora solo aporta indicios.",
+   "No. No corresponde al demandante probar la discriminación.",
+   "No. No corresponde al demandante probar la discriminación en las medidas adoptadas.",
+   "Es esta. Se invierte la carga de la prueba: la persona **demandada** debe probar que **no hay discriminación**, salvo en procesos penales (**art. 13**)."
+  ],
+  "ojo": "Truco: **carga invertida**: normalmente prueba quien acusa. Aquí no: el que tiene los datos (la empresa o administración) debe demostrar que **no** discriminó. Excepto en lo **penal**, donde rige la presunción de inocencia."
+ }
+}
