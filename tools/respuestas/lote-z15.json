@@ -1,0 +1,478 @@
+{
+ "au-53-001": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Disposición final de la Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. 1 de enero de 2023 es anterior a la ley.",
+   "No. 28 de febrero es la fecha de la ley, no de su entrada en vigor.",
+   "No. 1 de marzo es la fecha de su publicación en el BOE.",
+   "Es esta. Entró en vigor el **2 de marzo de 2023**, el día siguiente a su publicación."
+  ],
+  "ojo": "Truco: **ley del 28 de febrero**, publicada el **1 de marzo**, en vigor el **2 de marzo**. Tres fechas seguidas."
+ },
+ "au-53-002": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 1 de la Ley 4/2023",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Se queda corta: no es solo trans.",
+   "Es esta. Protege a las personas **lesbianas, gais, trans, bisexuales, intersexuales** y sus **familias** (**art. 1**).",
+   "No. No es solo trans.",
+   "No. Falta incluir a las familias."
+  ],
+  "ojo": "Truco: LGTBI **y sus familias**. Las familias van siempre."
+ },
+ "au-53-003": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 1 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Uno de los objetivos es fomentar la **participación de las personas LGTBI** en todos los ámbitos de la vida social (**art. 1**).",
+   "No. La educación gratuita no es objetivo de esta ley.",
+   "No. Eliminar la discriminación entre mujeres y hombres es de la LO 3/2007.",
+   "No. Regular la adopción no es su objetivo."
+  ],
+  "ojo": "Truco: cada ley, su materia. Mujeres-hombres es la LO 3/2007; LGTBI es la Ley 4/2023."
+ },
+ "au-53-004": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 1 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Regula la **rectificación registral relativa al sexo** (**art. 1**).",
+   "No. No es el estado civil.",
+   "No. No regula el \"cambio de sexo en menores de 12 años\".",
+   "No. No regula el cambio de todos los documentos nacionales."
+  ],
+  "ojo": "Truco: el procedimiento estrella es la **rectificación de la mención de sexo** en el Registro Civil."
+ },
+ "au-53-005": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 2 de la Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es solo para españoles.",
+   "No. No solo a miembros del colectivo.",
+   "No. Sí incluye a extranjeros.",
+   "Es esta. **Toda persona física o jurídica**, pública o privada, que **resida, se encuentre o actúe en España** (**art. 2**)."
+  ],
+  "ojo": "Truco: misma fórmula que en la Ley 15/2022: física **o** jurídica, pública **o** privada."
+ },
+ "au-53-006": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 6 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Trato menos favorable que otra persona en situación comparable por su orientación sexual = **discriminación directa** (**art. 6**).",
+   "No. La indirecta es la norma \"aparentemente neutra\".",
+   "No. La por asociación es por la relación con otra persona.",
+   "No. El acoso es una conducta hostil."
+  ],
+  "ojo": "Truco: **comparable + menos favorable** = directa."
+ },
+ "au-53-007": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 3 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Orientación sexual**: atracción física, sexual o afectiva hacia una persona (**art. 3**).",
+   "No. Eso es la **expresión de género**.",
+   "No. Eso es una **persona trans**.",
+   "No. Eso es la **identidad sexual**."
+  ],
+  "ojo": "Truco: **orientación** = a quién me atrae. **Identidad** = quién soy. **Expresión** = cómo me muestro."
+ },
+ "au-53-008": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 3 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **LGTBIfobia**: toda actitud, conducta o discurso de rechazo, repudio, discriminación o intolerancia hacia las personas LGTBI (**art. 3**).",
+   "No. El acoso sexual es otra cosa.",
+   "No. Bifobia es solo hacia bisexuales.",
+   "No. Transfobia es solo hacia personas trans."
+  ],
+  "ojo": "Truco: la palabra **general** es LGTBIfobia. Las otras son específicas."
+ },
+ "au-53-009": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 3 de la Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso es la identidad sexual.",
+   "No. Eso es la bisexualidad.",
+   "Es esta. **Intersexualidad**: personas nacidas con características biológicas, anatómicas o fisiológicas que no se corresponden con las nociones típicas de hombre o mujer (**art. 3**).",
+   "No. Eso es la heterosexualidad."
+  ],
+  "ojo": "Truco: **intersexual** = nace con características biológicas distintas. Es algo del **cuerpo**, no de la atracción."
+ },
+ "au-53-010": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 3 de la Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Bisexual es la atracción hacia personas de varios sexos.",
+   "No. Homosexual es la atracción hacia el mismo sexo.",
+   "No. Intersexual es de características biológicas.",
+   "Es esta. **Persona trans**: su identidad sexual no se corresponde con el sexo asignado al nacer."
+  ],
+  "ojo": "Truco: **trans = identidad** distinta a la asignada. **Intersexual = cuerpo**."
+ },
+ "au-53-011": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 5 de la Ley 4/2023",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La estrategia para personas trans no es un órgano de participación.",
+   "Es esta. El **Consejo de Participación de las Personas LGTBI** (**art. 5**): institucionaliza el diálogo entre administraciones y organizaciones.",
+   "No. \"Consejo Estatal LGTBI\" no es el nombre.",
+   "No. Eso es otra estrategia."
+  ],
+  "ojo": "Truco: **Participación = órgano con asociaciones**. **Estrategia = plan**."
+ },
+ "au-53-012": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 7 de la Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Esa es la estrategia de la Ley 15/2022, general.",
+   "No. El Consejo de Participación no es el instrumento de colaboración territorial.",
+   "Es esta. La **Estrategia estatal para la igualdad de trato y no discriminación de las personas LGTBI** (**art. 7**).",
+   "No. La Comisión Interministerial es de la LO 3/2007."
+  ],
+  "ojo": "Truco: la Ley 4/2023 tiene **dos estrategias**: la **general LGTBI** (art. 7) y la de **inclusión de personas trans** (art. 56)."
+ },
+ "au-53-013": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 7 de la Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El Consejo de Ministros la aprueba, pero no la elabora.",
+   "No. Presidencia no.",
+   "No. Cultura y Deporte no.",
+   "Es esta. Lo elabora el **Ministerio de Igualdad** (**art. 7**)."
+  ],
+  "ojo": "Truco: Igualdad **elabora**, el Consejo de Ministros **aprueba**."
+ },
+ "au-53-014": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 15 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las empresas de **más de cincuenta personas trabajadoras** (**art. 15**).",
+   "No. No solo las públicas.",
+   "No. 250 no.",
+   "No. No todas."
+  ],
+  "ojo": "Truco: **50 trabajadores** otra vez. Mismo umbral que el plan de igualdad entre mujeres y hombres."
+ },
+ "au-53-015": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 17 de la Ley 4/2023",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No están permitidas.",
+   "Es esta. Las terapias de conversión están **prohibidas** (**art. 17**).",
+   "No. Ni con consentimiento.",
+   "No. Ni para modificar la expresión de género."
+  ],
+  "ojo": "Truco: **prohibidas siempre**. \"Con consentimiento\" es la trampa."
+ },
+ "au-54-001": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 19 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se prohíben las prácticas de modificación genital en **menores de 12 años**, salvo que las indicaciones médicas exijan lo contrario por la salud (**art. 19**).",
+   "No. No son dieciséis.",
+   "No. Sí hay edad.",
+   "No. No son dieciocho."
+  ],
+  "ojo": "Truco: **12 años** en intersexualidad. En la rectificación de sexo: **16** (por sí mismo)."
+ },
+ "au-54-002": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 44 de la Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La Autoridad Independiente no tramita esto.",
+   "No. La Secretaría de Estado no.",
+   "Es esta. Lo tramita la persona encargada de la **Oficina del Registro Civil** donde se presentó la solicitud (**art. 44**).",
+   "No. El ministro no."
+  ],
+  "ojo": "Truco: es un trámite **registral**: lo lleva el Registro Civil."
+ },
+ "au-54-003": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 44 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. En la primera comparecencia, la persona manifiesta su **disconformidad con el sexo registrado** y elige un **nuevo nombre** (**art. 44**).",
+   "No. No hace falta informe médico ni psicológico.",
+   "No. No hace falta autorización del servicio de salud.",
+   "No. No hay que acreditar un proceso de modificación corporal."
+  ],
+  "ojo": "Truco: la ley **no pide diagnóstico médico**: basta la **declaración** de la persona."
+ },
+ "au-54-004": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 44 de la Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No hay que esperar seis meses.",
+   "No. Tampoco dos meses.",
+   "No. No es al dictarse la resolución.",
+   "Es esta. La rectificación tiene efectos constitutivos **desde su inscripción** en el Registro Civil (**art. 44**)."
+  ],
+  "ojo": "Truco: **constitutivo** = el cambio existe desde que se **inscribe**."
+ },
+ "au-54-005": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 43 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Toda persona de nacionalidad española, mayor de dieciséis años**, puede pedirlo por sí misma (**art. 43**).",
+   "No. 13 años no.",
+   "No. No basta residir en España.",
+   "No. No son dieciocho."
+  ],
+  "ojo": "Truco: **16 años**: por sí mismo. De 14 a 16 con sus representantes legales."
+ },
+ "au-54-006": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 44 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El Registro cita a la persona **en un plazo máximo de tres meses** desde la primera comparecencia (**art. 44**).",
+   "No. No son diez días.",
+   "No. No son seis meses.",
+   "No. No es un mes."
+  ],
+  "ojo": "Truco: **3 meses** para la segunda cita, **1 mes** para resolver."
+ },
+ "au-54-007": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 44 de la Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No son tres meses (esos son para la segunda comparecencia).",
+   "No. No es un año.",
+   "No. No son seis meses.",
+   "Es esta. Se resuelve en **un mes** desde la segunda comparecencia (**art. 44**)."
+  ],
+  "ojo": "Truco: **3 meses + 1 mes**. Primera cita, tres meses hasta la segunda, un mes hasta resolver."
+ },
+ "au-54-008": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 46 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se expide un nuevo DNI ajustado a la inscripción rectificada **conservando el mismo número** (**art. 46**).",
+   "No. No cambia la numeración.",
+   "No. El carnet de conducir no es lo que dice la ley en este punto.",
+   "No. No se modifican de oficio todos los documentos: es **a petición**."
+  ],
+  "ojo": "Truco: el DNI cambia de datos pero **no de número**."
+ },
+ "au-54-009": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 56 de la Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Trimestral no.",
+   "No. Anual no.",
+   "Es esta. **Cuatrienal** (**art. 56**).",
+   "No. Bianual no."
+  ],
+  "ojo": "Truco: cuatro años. Igual que la Estrategia de la Ley 15/2022."
+ },
+ "au-54-010": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 56 de la Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sanidad no.",
+   "No. Igualdad la elabora pero no la aprueba.",
+   "Es esta. La aprueba el **Consejo de Ministros** (**art. 56**).",
+   "No. El Presidente solo no."
+  ],
+  "ojo": "Truco: **estrategias** = las aprueba el Consejo de Ministros."
+ },
+ "au-54-011": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 56 de la Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sanidad no.",
+   "No. El Consejo de Ministros la aprueba, no la elabora.",
+   "No. El \"Consejo Estatal LGTBI\" no existe.",
+   "Es esta. El **Ministerio de Igualdad** la elabora, hace el seguimiento y la evalúa (**art. 56**)."
+  ],
+  "ojo": "Truco: **Igualdad elabora, hace seguimiento y evalúa. Consejo de Ministros aprueba**."
+ },
+ "au-54-012": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 12 de la Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las cláusulas contractuales que vulneren este derecho son **nulas y se tienen por no puestas** (**art. 12**).",
+   "No. No son \"anulables\".",
+   "No. No hay que ir al Defensor del Pueblo antes.",
+   "No. Ese \"Consejo de Igualdad en personas LGTBI\" no existe."
+  ],
+  "ojo": "Truco: **nulas y por no puestas**. Se las ignora, como si no existieran."
+ },
+ "au-54-013": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 63 de la Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los órganos judiciales no fomentan instrumentos.",
+   "No. No corresponde al demandante probar.",
+   "Es esta. Si hay **indicios fundados**, corresponde a la **persona demandada** justificar sus medidas y su proporcionalidad (**art. 63**).",
+   "No. No lo valora la Administración."
+  ],
+  "ojo": "Truco: carga de la prueba invertida, igual que en las otras leyes de igualdad."
+ },
+ "au-54-014": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 79 de la Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Un mes no.",
+   "No. Un año no.",
+   "Es esta. **Seis meses** para los procedimientos sancionadores (**art. 79**).",
+   "No. Tres meses no."
+  ],
+  "ojo": "Truco: sancionador de esta ley = **6 meses**."
+ },
+ "au-54-015": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 2 del RD 1026/2024",
+  "correcta": 3,
+  "justificaciones": [
+   "No. 250 no.",
+   "No. No solo las públicas.",
+   "No. No todas.",
+   "Es esta. Las empresas de **más de 50 trabajadores** (**art. 2 del RD 1026/2024**)."
+  ],
+  "ojo": "Truco: **más de 50**, siempre el mismo número."
+ },
+ "au-54-016": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Disposición transitoria del RD 1026/2024",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Deben iniciar la negociación **3 meses** desde la entrada en vigor del Real Decreto (**disposición transitoria**).",
+   "No. No es un año.",
+   "No. No son seis meses.",
+   "No. No es un mes."
+  ],
+  "ojo": "Truco: **3 meses** para empezar a negociar."
+ },
+ "au-54-017": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 7 del RD 1026/2024",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No solo indefinidos.",
+   "No. No se excluye a temporales.",
+   "No. No solo al colectivo LGTBI.",
+   "Es esta. A **todas las personas que trabajen en la empresa**, sea cual sea su vínculo jurídico (**art. 7**)."
+  ],
+  "ojo": "Truco: protocolo de acoso = **todo el mundo** de la empresa."
+ },
+ "au-54-018": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 5 del RD 1026/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No obliga a cláusulas de contratación LGTBI.",
+   "No. No son solo medidas contra el acoso.",
+   "Es esta. Deben contemplar, al menos, las **medidas planificadas del Anexo I** (**art. 5**).",
+   "No. Eso es el contenido del protocolo, no de los convenios."
+  ],
+  "ojo": "Truco: **mínimo = Anexo I**."
+ },
+ "au-54-019": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 9 del RD 1026/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es por la primera infracción.",
+   "No. No lo determina el colectivo.",
+   "Es esta. Se revisan cuando se vea su **falta de adecuación** a los requisitos legales por la actuación de la **Inspección de Trabajo** (**art. 9**).",
+   "No. No es cada tres años."
+  ],
+  "ojo": "Truco: lo revisa quien detecta el fallo: **Inspección de Trabajo**."
+ },
+ "au-54-020": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Anexo II del RD 1026/2024",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los permisos y beneficios no son del protocolo.",
+   "No. El procedimiento sancionador es otra cosa.",
+   "Es esta. El protocolo incluye, como mínimo, un **procedimiento de actuación** (**Anexo II**).",
+   "No. \"Estatutos rectores\" no existe."
+  ],
+  "ojo": "Truco: protocolo = **qué hacemos cuando pasa** (procedimiento de actuación)."
+ },
+ "c11-i1-018": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Ley 4/2023",
+  "correcta": 1,
+  "justificaciones": [
+   "Es correcta. Los poderes públicos promueven campañas de sensibilización y respeto a la diversidad.",
+   "Es esta, la incorrecta. No se fomenta que se diferencie a las víctimas por ser LGTBI. Lo que se busca es **no discriminar**."
+  ],
+  "ojo": "Truco: la ley quiere **igualdad**, no separar."
+ },
+ "c11-i1-019": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 43 Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta, la incorrecta. Para pedirlo por sí misma desde los 16 **no hacen falta informes médicos**.",
+   "Es correcta. Tras la rectificación, se expide un nuevo DNI con el **mismo número**."
+  ],
+  "ojo": "Truco: ni diagnóstico, ni informe médico: basta la declaración."
+ },
+ "c11-i2-012": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 3 Ley 4/2023",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Intersexualidad** (**art. 3**).",
+   "No. Orientación sexual es atracción.",
+   "No. Identidad sexual es vivencia interna.",
+   "No. Expresión de género es cómo me muestro."
+  ],
+  "ojo": "Truco: **cuerpo = intersexual**."
+ },
+ "c11-i2-013": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 3 Ley 4/2023",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Intersexualidad es de características biológicas.",
+   "No. Orientación sexual es atracción.",
+   "Es esta. **Identidad sexual**: vivencia interna y propia del sexo (**art. 3**).",
+   "No. Expresión de género es cómo me muestro."
+  ],
+  "ojo": "Truco: **identidad = quién soy por dentro**."
+ },
+ "c11-i2-014": {
+  "bloque": "igualdad-ley4-2023",
+  "precepto": "Art. 3 Ley 4/2023",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Intersexualidad es biológica.",
+   "No. Orientación sexual es atracción.",
+   "No. Identidad sexual es vivencia interna.",
+   "Es esta. **Expresión de género**: la manifestación que cada persona hace de su identidad sexual."
+  ],
+  "ojo": "Truco: **expresión = lo que se ve por fuera**."
+ }
+}

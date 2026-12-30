@@ -1,0 +1,220 @@
+@c11-i2-015 a
+a: Es esta. **LGTBIfobia**: rechazo, prejuicio o discriminación hacia las personas LGTBI por serlo o por ser percibidas como tales (**art. 3**).
+b: No. Homofobia es solo hacia homosexuales.
+c: No. Acoso discriminatorio es una conducta concreta de hostigamiento.
+d: No. Transfobia es solo hacia personas trans.
+! Truco: la palabra con **LGTBI** entera es la general. Las específicas (homofobia, bifobia, transfobia) solo cubren a un grupo.
+
+@c11-i3-019 a
+a: Es esta. Verdadero: la elabora el **Ministerio de Igualdad** y la aprueba el **Consejo de Ministros** (**art. 7**).
+b: No. Es verdadero.
+! Truco: Igualdad elabora, Consejo de Ministros aprueba.
+
+@c11-i3-020 b
+a: No. Es falso.
+b: Es esta. Falso: no son **todas** las empresas, solo las de **más de 50 personas trabajadoras** (**art. 15**).
+! Truco: "todas las empresas" es casi siempre la trampa.
+
+@c11-i3-021 b
+a: No. Es falso.
+b: Es esta. Falso: la resolución no se recurre en alzada ante el Ministro de Igualdad, se recurre por la vía de recursos del propio **Registro Civil**.
+! Truco: es un trámite registral, no ministerial.
+
+@c11-i3-022 a
+a: Es esta. Verdadero: las víctimas de violencia LGTBI pueden pedir a su empleador la **reordenación del tiempo de trabajo** y otras medidas, y el empleador atiende según sus posibilidades organizativas.
+b: No. Es verdadero.
+! Truco: igual que en la LO 1/2004, pero aquí **depende de las posibilidades organizativas**.
+
+@c11-i3-023 a
+a: Es esta. Verdadero: el protocolo se aplica a **todas las personas que trabajan en la empresa**, sea cual sea su vínculo jurídico (**RD 1026/2024**).
+b: No. Es verdadero.
+! Truco: protocolo = **todo el mundo** que trabaja allí.
+
+@c11-i4-009 b
+a: No. La estrategia trans es un plan.
+b: Es esta. El **Consejo de Participación de las Personas LGTBI** es el órgano de participación ciudadana (**art. 5**).
+c: No. La estrategia de igualdad de trato es de la Ley 15/2022.
+d: No. La Autoridad Independiente es de la Ley 15/2022.
+! Truco: **órgano de participación** = Consejo. **Plan** = Estrategia.
+
+@c11-i4-010 a
+a: Es esta. La **Estrategia estatal para la igualdad de trato y no discriminación de las personas LGTBI** (**art. 7**).
+b: No. La de inclusión social de las personas **trans** es otra (art. 56).
+c: No. La estrategia general de igualdad de trato es de la Ley 15/2022.
+d: No. El Consejo de Participación no es el instrumento territorial.
+! Truco: LGTBI → estrategia LGTBI. Trans → estrategia trans. Ley 15/2022 → estrategia general.
+
+@c11-i5-015 c
+a: No. Anual no.
+b: No. Trienal no.
+c: Es esta. **Semestral**: cada seis meses.
+d: No. Trimestral no.
+! Truco: Consejo LGTBI = **memoria cada 6 meses** a las Cortes.
+
+@c11-i5-016 c
+a: No. Anual no.
+b: No. Trienal no.
+c: Es esta. **Cuatrienal**.
+d: No. Cada dos años no.
+! Truco: estrategias = cada **cuatro años**.
+
+@c11-i5-017 d
+a: No. 13 no.
+b: No. 18 no.
+c: No. 12 no.
+d: Es esta. **16 años** (**art. 43**).
+! Truco: 16 por sí mismo. Entre 14 y 16, con sus representantes.
+
+@c11-i5-018 c
+a: No. Sí está establecido.
+b: No. No es un mes.
+c: Es esta. **3 meses** desde la primera comparecencia (**art. 44.8**).
+d: No. No son seis meses.
+! Truco: 3 meses + 1 mes.
+
+@c11-i5-019 d
+a: No. No son seis meses.
+b: No. Tres meses es para la segunda cita.
+c: No. Idem.
+d: Es esta. **Un mes** desde la segunda comparecencia (**art. 44.9**).
+! Truco: un mes para resolver.
+
+@c11-i5-020 b
+a: No. 12 meses no.
+b: Es esta. **6 meses**.
+c: No. 2 meses no.
+d: No. 3 meses no.
+! Truco: sancionador = 6 meses.
+
+@of-29-001 c
+a: No. La LO 3/2007 es de mujeres y hombres.
+b: No. La Ley 15/2022 es la general.
+c: Es esta. La **Ley 4/2023** regula la rectificación registral del sexo.
+d: No. El Código Civil no la regula así.
+! Truco: rectificar el sexo en el registro = Ley 4/2023.
+
+@of-29-002 b
+a: No. Cada dos meses no.
+b: Es esta. **Cada seis meses**.
+c: No. Anual no.
+d: No. Cada tres meses no.
+! Truco: **seis meses**.
+
+@of-29-003 a
+a: Es esta. Los poderes públicos **fomentan el reconocimiento institucional** y la participación en los actos conmemorativos de la lucha por la igualdad (**art. 5**).
+b: No. No se limita la diversidad: se promueve.
+c: No. No es identidad religiosa.
+d: No. No es identidad racial.
+! Truco: las opciones **limitar**, **religiosa** y **racial** no cuadran con la ley.
+
+@of-29-004 a
+a: Es esta. **Acoso discriminatorio**: conducta por razón de alguna causa de discriminación con el objetivo o consecuencia de atentar contra la dignidad y crear entorno hostil (**art. 3**).
+b: No. Eso es la LGTBIfobia.
+c: No. Eso es la discriminación directa.
+d: No. Eso son las acciones positivas.
+! Truco: **entorno hostil** = acoso.
+
+@of-29-005 d
+a: No. Cuarenta no.
+b: No. Treinta no.
+c: No. Cien no.
+d: Es esta. **Más de cincuenta personas trabajadoras** (**art. 15**).
+! Truco: 50.
+
+@of-29-006 d
+a: No. Dice "potenciar estereotipos", y es al contrario: se combaten.
+b: No. Se promueve la **diversidad**, no la homogeneidad.
+c: No. Sí se garantiza el acceso a permisos y beneficios sin discriminación.
+d: Es esta. Los convenios recogen **cláusulas de igualdad de trato y no discriminación** que creen un contexto favorable a la diversidad.
+! Truco: si una opción dice algo **contrario al sentido** de la ley (potenciar estereotipos, no diversos), es falsa. Ley a favor de la diversidad.
+
+@of-29-007 b
+a: No. No hace falta diagnóstico de disforia.
+b: Es esta. **Libre autodeterminación de la identidad de género**, sin informes médicos ni tratamientos (**art. 44**).
+c: No. No hace falta tratamiento hormonal.
+d: No. No hay autorización judicial previa.
+! Truco: **sin médicos, sin jueces**: basta la voluntad de la persona.
+
+@pr-42-012 a
+a: Es esta. **Fomentarán el reconocimiento institucional** y la participación en los actos conmemorativos (**art. 5.2**).
+b: No. No se limita la diversidad.
+c: No. Identidad cultural y religiosa no.
+d: No. Identidad racial y cultural no.
+! Truco: igual que la anterior.
+
+@vo-24-025 a
+a: Es esta. **Acoso discriminatorio** (**art. 3**).
+b: No. Eso es LGTBIfobia.
+c: No. Eso es la discriminación directa.
+d: No. Eso son las acciones positivas.
+! Truco: entorno hostil = acoso.
+
+@vo-24-027 c
+a: No. Expresión de género es cómo me muestro.
+b: No. Persona trans es la persona cuya identidad no coincide.
+c: Es esta. **Identidad sexual** (**art. 3**).
+d: No. Intersexualidad es biológica.
+! Truco: identidad = por dentro.
+
+@vo-24-030 b
+a: No. Dos meses no.
+b: Es esta. **Seis meses**.
+c: No. Anual no.
+d: No. Tres meses no.
+! Truco: seis meses.
+
+@vo-24-031 d
+a: No. No son 12 años: son 16.
+b: No. No son seis meses: es un mes.
+c: No. Lo tramita el Registro Civil, no el Ministro.
+d: Es esta. **Efectos constitutivos desde la inscripción** (**art. 44**).
+! Truco: Registro Civil, 16 años, 1 mes, constitutivo desde la inscripción.
+
+@vo-24-032 c
+a: No. El Consejo es de participación.
+b: No. Ese "Consejo Estratégico" no existe.
+c: Es esta. **Estrategia Estatal para la inclusión social de las personas trans** (**art. 56**).
+d: No. Esa es la estrategia general LGTBI.
+! Truco: trans → inclusión social.
+
+@vo-25-028 c
+a: No. La ley habla de **sexo**, no de "género", en la rectificación.
+b: No. Sí incluye a las **familias**.
+c: Es esta. El **art. 1** recoge que la ley establece los **principios de actuación de los poderes públicos**.
+d: No. Se parece, pero no es lo que dice exactamente.
+! Truco: esta pregunta es confusa: la clave está en "familias" (sí se incluyen) y "sexo" (no "género").
+
+@vo-25-029 c
+a: No. Eso es **expresión de género**, no identidad.
+b: No. Eso es **identidad sexual**.
+c: Es esta. **Transfobia**: rechazo hacia las personas **trans** por serlo (**art. 3**).
+d: No. Bifobia es hacia las personas **bisexuales**, no hacia todas las LGTBI.
+! Truco: cada "fobia" apunta a **su grupo**.
+
+@vo-25-030 d
+a: No. Es de derechos y **libertades**, no "deberes".
+b: No. La elabora el Ministerio de **Igualdad**, no de Derechos Sociales.
+c: No. No es doce meses y es de más de 50.
+d: Es esta. La Estrategia estatal para la inclusión social de las personas trans es **cuatrienal** (**art. 56**).
+! Truco: cuatro años.
+
+@vo-25-031 b
+a: No. Dos meses no.
+b: Es esta. **Un mes** desde la segunda comparecencia.
+c: No. Tres meses no.
+d: No. Seis meses no.
+! Truco: un mes.
+
+@vo-25-032 a
+a: Es esta. Se expide un nuevo DNI y pasaporte **ajustados a la inscripción rectificada**, **conservando el número** del DNI (**art. 49**).
+b: No. El número **sí se conserva**.
+c: No. Es "a la inscripción rectificada", no a la anterior.
+d: No. Ni anterior ni sin número.
+! Truco: **rectificada**, y **mismo número**.
+
+@vo-25-033 a
+a: Es esta. **Seis meses** (**art. 78**).
+b: No. Tres no.
+c: No. Dos no.
+d: No. Uno no.
+! Truco: 6 meses.

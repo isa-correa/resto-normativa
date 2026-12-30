@@ -1,0 +1,275 @@
+@au-53-001 d
+a: No. 1 de enero de 2023 es anterior a la ley.
+b: No. 28 de febrero es la fecha de la ley, no de su entrada en vigor.
+c: No. 1 de marzo es la fecha de su publicación en el BOE.
+d: Es esta. Entró en vigor el **2 de marzo de 2023**, el día siguiente a su publicación.
+! Truco: **ley del 28 de febrero**, publicada el **1 de marzo**, en vigor el **2 de marzo**. Tres fechas seguidas.
+
+@au-53-002 b
+a: No. Se queda corta: no es solo trans.
+b: Es esta. Protege a las personas **lesbianas, gais, trans, bisexuales, intersexuales** y sus **familias** (**art. 1**).
+c: No. No es solo trans.
+d: No. Falta incluir a las familias.
+! Truco: LGTBI **y sus familias**. Las familias van siempre.
+
+@au-53-003 a
+a: Es esta. Uno de los objetivos es fomentar la **participación de las personas LGTBI** en todos los ámbitos de la vida social (**art. 1**).
+b: No. La educación gratuita no es objetivo de esta ley.
+c: No. Eliminar la discriminación entre mujeres y hombres es de la LO 3/2007.
+d: No. Regular la adopción no es su objetivo.
+! Truco: cada ley, su materia. Mujeres-hombres es la LO 3/2007; LGTBI es la Ley 4/2023.
+
+@au-53-004 a
+a: Es esta. Regula la **rectificación registral relativa al sexo** (**art. 1**).
+b: No. No es el estado civil.
+c: No. No regula el "cambio de sexo en menores de 12 años".
+d: No. No regula el cambio de todos los documentos nacionales.
+! Truco: el procedimiento estrella es la **rectificación de la mención de sexo** en el Registro Civil.
+
+@au-53-005 d
+a: No. No es solo para españoles.
+b: No. No solo a miembros del colectivo.
+c: No. Sí incluye a extranjeros.
+d: Es esta. **Toda persona física o jurídica**, pública o privada, que **resida, se encuentre o actúe en España** (**art. 2**).
+! Truco: misma fórmula que en la Ley 15/2022: física **o** jurídica, pública **o** privada.
+
+@au-53-006 a
+a: Es esta. Trato menos favorable que otra persona en situación comparable por su orientación sexual = **discriminación directa** (**art. 6**).
+b: No. La indirecta es la norma "aparentemente neutra".
+c: No. La por asociación es por la relación con otra persona.
+d: No. El acoso es una conducta hostil.
+! Truco: **comparable + menos favorable** = directa.
+
+@au-53-007 a
+a: Es esta. **Orientación sexual**: atracción física, sexual o afectiva hacia una persona (**art. 3**).
+b: No. Eso es la **expresión de género**.
+c: No. Eso es una **persona trans**.
+d: No. Eso es la **identidad sexual**.
+! Truco: **orientación** = a quién me atrae. **Identidad** = quién soy. **Expresión** = cómo me muestro.
+
+@au-53-008 a
+a: Es esta. **LGTBIfobia**: toda actitud, conducta o discurso de rechazo, repudio, discriminación o intolerancia hacia las personas LGTBI (**art. 3**).
+b: No. El acoso sexual es otra cosa.
+c: No. Bifobia es solo hacia bisexuales.
+d: No. Transfobia es solo hacia personas trans.
+! Truco: la palabra **general** es LGTBIfobia. Las otras son específicas.
+
+@au-53-009 c
+a: No. Eso es la identidad sexual.
+b: No. Eso es la bisexualidad.
+c: Es esta. **Intersexualidad**: personas nacidas con características biológicas, anatómicas o fisiológicas que no se corresponden con las nociones típicas de hombre o mujer (**art. 3**).
+d: No. Eso es la heterosexualidad.
+! Truco: **intersexual** = nace con características biológicas distintas. Es algo del **cuerpo**, no de la atracción.
+
+@au-53-010 d
+a: No. Bisexual es la atracción hacia personas de varios sexos.
+b: No. Homosexual es la atracción hacia el mismo sexo.
+c: No. Intersexual es de características biológicas.
+d: Es esta. **Persona trans**: su identidad sexual no se corresponde con el sexo asignado al nacer.
+! Truco: **trans = identidad** distinta a la asignada. **Intersexual = cuerpo**.
+
+@au-53-011 b
+a: No. La estrategia para personas trans no es un órgano de participación.
+b: Es esta. El **Consejo de Participación de las Personas LGTBI** (**art. 5**): institucionaliza el diálogo entre administraciones y organizaciones.
+c: No. "Consejo Estatal LGTBI" no es el nombre.
+d: No. Eso es otra estrategia.
+! Truco: **Participación = órgano con asociaciones**. **Estrategia = plan**.
+
+@au-53-012 c
+a: No. Esa es la estrategia de la Ley 15/2022, general.
+b: No. El Consejo de Participación no es el instrumento de colaboración territorial.
+c: Es esta. La **Estrategia estatal para la igualdad de trato y no discriminación de las personas LGTBI** (**art. 7**).
+d: No. La Comisión Interministerial es de la LO 3/2007.
+! Truco: la Ley 4/2023 tiene **dos estrategias**: la **general LGTBI** (art. 7) y la de **inclusión de personas trans** (art. 56).
+
+@au-53-013 d
+a: No. El Consejo de Ministros la aprueba, pero no la elabora.
+b: No. Presidencia no.
+c: No. Cultura y Deporte no.
+d: Es esta. Lo elabora el **Ministerio de Igualdad** (**art. 7**).
+! Truco: Igualdad **elabora**, el Consejo de Ministros **aprueba**.
+
+@au-53-014 a
+a: Es esta. Las empresas de **más de cincuenta personas trabajadoras** (**art. 15**).
+b: No. No solo las públicas.
+c: No. 250 no.
+d: No. No todas.
+! Truco: **50 trabajadores** otra vez. Mismo umbral que el plan de igualdad entre mujeres y hombres.
+
+@au-53-015 b
+a: No. No están permitidas.
+b: Es esta. Las terapias de conversión están **prohibidas** (**art. 17**).
+c: No. Ni con consentimiento.
+d: No. Ni para modificar la expresión de género.
+! Truco: **prohibidas siempre**. "Con consentimiento" es la trampa.
+
+@au-54-001 a
+a: Es esta. Se prohíben las prácticas de modificación genital en **menores de 12 años**, salvo que las indicaciones médicas exijan lo contrario por la salud (**art. 19**).
+b: No. No son dieciséis.
+c: No. Sí hay edad.
+d: No. No son dieciocho.
+! Truco: **12 años** en intersexualidad. En la rectificación de sexo: **16** (por sí mismo).
+
+@au-54-002 c
+a: No. La Autoridad Independiente no tramita esto.
+b: No. La Secretaría de Estado no.
+c: Es esta. Lo tramita la persona encargada de la **Oficina del Registro Civil** donde se presentó la solicitud (**art. 44**).
+d: No. El ministro no.
+! Truco: es un trámite **registral**: lo lleva el Registro Civil.
+
+@au-54-003 a
+a: Es esta. En la primera comparecencia, la persona manifiesta su **disconformidad con el sexo registrado** y elige un **nuevo nombre** (**art. 44**).
+b: No. No hace falta informe médico ni psicológico.
+c: No. No hace falta autorización del servicio de salud.
+d: No. No hay que acreditar un proceso de modificación corporal.
+! Truco: la ley **no pide diagnóstico médico**: basta la **declaración** de la persona.
+
+@au-54-004 d
+a: No. No hay que esperar seis meses.
+b: No. Tampoco dos meses.
+c: No. No es al dictarse la resolución.
+d: Es esta. La rectificación tiene efectos constitutivos **desde su inscripción** en el Registro Civil (**art. 44**).
+! Truco: **constitutivo** = el cambio existe desde que se **inscribe**.
+
+@au-54-005 a
+a: Es esta. **Toda persona de nacionalidad española, mayor de dieciséis años**, puede pedirlo por sí misma (**art. 43**).
+b: No. 13 años no.
+c: No. No basta residir en España.
+d: No. No son dieciocho.
+! Truco: **16 años**: por sí mismo. De 14 a 16 con sus representantes legales.
+
+@au-54-006 a
+a: Es esta. El Registro cita a la persona **en un plazo máximo de tres meses** desde la primera comparecencia (**art. 44**).
+b: No. No son diez días.
+c: No. No son seis meses.
+d: No. No es un mes.
+! Truco: **3 meses** para la segunda cita, **1 mes** para resolver.
+
+@au-54-007 d
+a: No. No son tres meses (esos son para la segunda comparecencia).
+b: No. No es un año.
+c: No. No son seis meses.
+d: Es esta. Se resuelve en **un mes** desde la segunda comparecencia (**art. 44**).
+! Truco: **3 meses + 1 mes**. Primera cita, tres meses hasta la segunda, un mes hasta resolver.
+
+@au-54-008 a
+a: Es esta. Se expide un nuevo DNI ajustado a la inscripción rectificada **conservando el mismo número** (**art. 46**).
+b: No. No cambia la numeración.
+c: No. El carnet de conducir no es lo que dice la ley en este punto.
+d: No. No se modifican de oficio todos los documentos: es **a petición**.
+! Truco: el DNI cambia de datos pero **no de número**.
+
+@au-54-009 c
+a: No. Trimestral no.
+b: No. Anual no.
+c: Es esta. **Cuatrienal** (**art. 56**).
+d: No. Bianual no.
+! Truco: cuatro años. Igual que la Estrategia de la Ley 15/2022.
+
+@au-54-010 c
+a: No. Sanidad no.
+b: No. Igualdad la elabora pero no la aprueba.
+c: Es esta. La aprueba el **Consejo de Ministros** (**art. 56**).
+d: No. El Presidente solo no.
+! Truco: **estrategias** = las aprueba el Consejo de Ministros.
+
+@au-54-011 d
+a: No. Sanidad no.
+b: No. El Consejo de Ministros la aprueba, no la elabora.
+c: No. El "Consejo Estatal LGTBI" no existe.
+d: Es esta. El **Ministerio de Igualdad** la elabora, hace el seguimiento y la evalúa (**art. 56**).
+! Truco: **Igualdad elabora, hace seguimiento y evalúa. Consejo de Ministros aprueba**.
+
+@au-54-012 a
+a: Es esta. Las cláusulas contractuales que vulneren este derecho son **nulas y se tienen por no puestas** (**art. 12**).
+b: No. No son "anulables".
+c: No. No hay que ir al Defensor del Pueblo antes.
+d: No. Ese "Consejo de Igualdad en personas LGTBI" no existe.
+! Truco: **nulas y por no puestas**. Se las ignora, como si no existieran.
+
+@au-54-013 c
+a: No. Los órganos judiciales no fomentan instrumentos.
+b: No. No corresponde al demandante probar.
+c: Es esta. Si hay **indicios fundados**, corresponde a la **persona demandada** justificar sus medidas y su proporcionalidad (**art. 63**).
+d: No. No lo valora la Administración.
+! Truco: carga de la prueba invertida, igual que en las otras leyes de igualdad.
+
+@au-54-014 c
+a: No. Un mes no.
+b: No. Un año no.
+c: Es esta. **Seis meses** para los procedimientos sancionadores (**art. 79**).
+d: No. Tres meses no.
+! Truco: sancionador de esta ley = **6 meses**.
+
+@au-54-015 d
+a: No. 250 no.
+b: No. No solo las públicas.
+c: No. No todas.
+d: Es esta. Las empresas de **más de 50 trabajadores** (**art. 2 del RD 1026/2024**).
+! Truco: **más de 50**, siempre el mismo número.
+
+@au-54-016 a
+a: Es esta. Deben iniciar la negociación **3 meses** desde la entrada en vigor del Real Decreto (**disposición transitoria**).
+b: No. No es un año.
+c: No. No son seis meses.
+d: No. No es un mes.
+! Truco: **3 meses** para empezar a negociar.
+
+@au-54-017 d
+a: No. No solo indefinidos.
+b: No. No se excluye a temporales.
+c: No. No solo al colectivo LGTBI.
+d: Es esta. A **todas las personas que trabajen en la empresa**, sea cual sea su vínculo jurídico (**art. 7**).
+! Truco: protocolo de acoso = **todo el mundo** de la empresa.
+
+@au-54-018 c
+a: No. No obliga a cláusulas de contratación LGTBI.
+b: No. No son solo medidas contra el acoso.
+c: Es esta. Deben contemplar, al menos, las **medidas planificadas del Anexo I** (**art. 5**).
+d: No. Eso es el contenido del protocolo, no de los convenios.
+! Truco: **mínimo = Anexo I**.
+
+@au-54-019 c
+a: No. No es por la primera infracción.
+b: No. No lo determina el colectivo.
+c: Es esta. Se revisan cuando se vea su **falta de adecuación** a los requisitos legales por la actuación de la **Inspección de Trabajo** (**art. 9**).
+d: No. No es cada tres años.
+! Truco: lo revisa quien detecta el fallo: **Inspección de Trabajo**.
+
+@au-54-020 c
+a: No. Los permisos y beneficios no son del protocolo.
+b: No. El procedimiento sancionador es otra cosa.
+c: Es esta. El protocolo incluye, como mínimo, un **procedimiento de actuación** (**Anexo II**).
+d: No. "Estatutos rectores" no existe.
+! Truco: protocolo = **qué hacemos cuando pasa** (procedimiento de actuación).
+
+@c11-i1-018 b
+a: Es correcta. Los poderes públicos promueven campañas de sensibilización y respeto a la diversidad.
+b: Es esta, la incorrecta. No se fomenta que se diferencie a las víctimas por ser LGTBI. Lo que se busca es **no discriminar**.
+! Truco: la ley quiere **igualdad**, no separar.
+
+@c11-i1-019 a
+a: Es esta, la incorrecta. Para pedirlo por sí misma desde los 16 **no hacen falta informes médicos**.
+b: Es correcta. Tras la rectificación, se expide un nuevo DNI con el **mismo número**.
+! Truco: ni diagnóstico, ni informe médico: basta la declaración.
+
+@c11-i2-012 a
+a: Es esta. **Intersexualidad** (**art. 3**).
+b: No. Orientación sexual es atracción.
+c: No. Identidad sexual es vivencia interna.
+d: No. Expresión de género es cómo me muestro.
+! Truco: **cuerpo = intersexual**.
+
+@c11-i2-013 c
+a: No. Intersexualidad es de características biológicas.
+b: No. Orientación sexual es atracción.
+c: Es esta. **Identidad sexual**: vivencia interna y propia del sexo (**art. 3**).
+d: No. Expresión de género es cómo me muestro.
+! Truco: **identidad = quién soy por dentro**.
+
+@c11-i2-014 d
+a: No. Intersexualidad es biológica.
+b: No. Orientación sexual es atracción.
+c: No. Identidad sexual es vivencia interna.
+d: Es esta. **Expresión de género**: la manifestación que cada persona hace de su identidad sexual.
+! Truco: **expresión = lo que se ve por fuera**.
