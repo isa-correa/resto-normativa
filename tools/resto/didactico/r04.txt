@@ -1,0 +1,70 @@
+au-52-006 | El art. 5 copia la idea de la LO 1/2004: asesoramiento jurídico **antes** de denunciar, no después, y gratuito. La opción de "asesoramiento general por causas de exclusión" es la que encaja con "derecho a la información y asesoramiento". Mnemotecnia: "antes de denunciar, te asesoran".
+au-52-007 | **Interseccional = se mezclan y crean algo nuevo** (ser mujer, migrante y con discapacidad no es la suma de tres, es una situación propia). **Múltiple = varias causas** por separado. Pista: interseccional = cruce que genera algo distinto.
+au-52-008 | **Segregación escolar = separar al alumnado** por causas de discriminación, de modo que se concentren en centros o aulas distintos. La palabra clave es "separar". Si la opción habla de "integrar", es la contraria.
+au-52-009 | Negarte un ajuste razonable es decirte "no" por tu discapacidad, y eso es **discriminación directa**. Es la regla fácil: denegar = directa. Si te cuelan "indirecta" para este caso, es la trampa.
+au-52-010 | Razonable = **posible**. Si es una carga desproporcionada, no hace falta hacerlo. Los ajustes son modificaciones necesarias y adecuadas, que no impongan una carga excesiva. "Razonable" delata el límite.
+au-52-011 | Tres números que no hay que mezclar: **más de 250** (información salarial, vía reglamentaria), **50** (planes de igualdad) y el **2 %** (cuota de discapacidad). Y el empleador no puede preguntar sobre salud ni genética en la selección.
+au-52-012 | **250** = información salarial. **50** = planes de igualdad. Mnemotecnia: "la nómina se mira en las grandes, el plan en las medianas". Se exige por vía **reglamentaria**.
+au-52-013 | Igual que en la LO 3/2007 y la LO 1/2004: publicidad discriminatoria = **ilícita**. Tres leyes, un mismo adjetivo. Si ves "engañosa" o "desleal", es otra cosa.
+au-52-014 | "Nulos de **pleno derecho**" es la expresión fuerte: nunca produjeron efecto. Es más que "anulables". Un negocio discriminatorio es como si nunca hubiera existido.
+au-52-015 | **Indicios** de quien reclama + **justificación** de quien demandado. Es la inversión de la carga de la prueba: quien reclama aporta indicios, quien se defiende demuestra que no hay discriminación. No vale en lo penal.
+au-52-016 | Cada ley, su plan: LO 3/2007 → **Plan Estratégico** (y Plan de la AGE); Ley 15/2022 → **Estrategia Estatal para la Igualdad de Trato**; Ley 4/2023 → estrategias LGTBI y trans. "Colaboración territorial" = estrategia.
+au-52-017 | **Cuatro años** (como una legislatura). La Macroencuesta de violencia es cada **tres**: no mezclar. Mnemotecnia: "estrategia, cuatro; macroencuesta, tres".
+au-52-018 | "**Autoridad independiente**" = el organismo propio de la Ley 15/2022: protege y promueve la igualdad de trato. Si ves Observatorio o Delegación, es otra ley.
+au-52-019 | **Error** = "te discriminan **por lo que creen que eres**". Apreciación incorrecta de tus características: te creen de un grupo que no eres y te tratan mal por eso.
+au-52-020 | Salud, genética y serología (VIH): **todo prohibido** en la selección y en el empleo. La respuesta de "no" es siempre la que gana. Es una de las pocas cosas absolutas de la ley.
+c11-i1-016 | La **Inspección de Trabajo** vigila el empleo. Si dice "Ministerio de empleo" como quien vela, es la falsa: quien vela particularmente es la Inspección de Trabajo y Seguridad Social.
+c11-i1-017 | **Reparar** = dinero + volver a como estaba, cuando se puede. Quien causa la discriminación repara el daño, y la reparación puede incluir indemnización y restablecer la situación anterior.
+c11-i2-008 | **Error** = apreciación incorrecta. Mnemotecnia: "creer que eres algo que no eres".
+c11-i2-009 | **Acoso** = entorno **hostil**: conducta por razón de una causa de discriminación con el objetivo de atentar contra la dignidad y crear un entorno intimidatorio, hostil o humillante.
+c11-i2-010 | **Aparentemente neutros** = indirecta. Tres veces en el tema: Ley 3/2007, RDL 1/2013 y Ley 15/2022 usan el mismo truco.
+c11-i2-011 | Acción positiva = "**mientras subsistan las situaciones**": son diferencias de trato para compensar, y duran mientras dura el problema. No tienen plazo fijo.
+c11-i3-017 | **Antes** de denunciar, no después. El asesoramiento jurídico gratuito es previo a la demanda. Falso porque dice lo contrario.
+c11-i3-018 | El que manda en el sitio responde si no hizo nada para evitarlo: empleadores responden de la discriminación cuando no han tomado medidas para impedirla. Verdadero.
+c11-i4-007 | **Colaboración territorial** = estrategia, que elaboran Estado, CCAA y entidades locales juntos. Si el enunciado habla de "colaborar con territorios", es estrategia, no autoridad.
+c11-i4-008 | **Autoridad = protege**. **Estrategia = planifica**. Si el verbo es "proteger y promover", es la Autoridad Independiente.
+c11-i5-014 | **Cuatro años**. Cuatrienal. Mnemotecnia: "estrategia = cuatro, macroencuesta = tres".
+vo-24-020 | **Error** = "creían que eras otra cosa". Una apreciación incorrecta sobre ti.
+vo-24-021 | **Interseccional = mezcla que crea algo nuevo**. Múltiple = suma simple de causas.
+vo-24-022 | **Empleo = Inspección de Trabajo**. Quien vela por el derecho a la igualdad en el empleo es la Inspección de Trabajo y Seguridad Social.
+vo-24-023 | **Cada ley su plan**: la Ley 15/2022 tiene la Estrategia Estatal para la Igualdad de Trato como instrumento de colaboración territorial.
+vo-24-024 | **Autoridad independiente = Ley 15/2022**. Es el organismo estatal de protección frente a la discriminación.
+vo-25-022 | **Múltiple = por varias causas** (por separado). **Interseccional = se cruzan y crean algo propio**. Si el enunciado dice "concurren o interactúan", es interseccional.
+vo-25-023 | Cuando veas "simultánea o consecutiva por dos o más causas" = **múltiple**, no directa. La opción incorrecta pone esa definición bajo el nombre de otra.
+vo-25-024 | Una sola palabra cambia la frase: **toda**, **cualquier**. "Es discriminatoria **toda** inducción, orden o instrucción de discriminar". Si la opción matiza con "solo", es falsa.
+vo-25-025 | Ni nacionalidad ni años de residencia. Es la ley **más abierta**: protege a toda persona. Si pone requisito de residencia o nacionalidad, es falsa.
+vo-25-026 | Detalles que cambian: es por vía **reglamentaria** (no ley) y se exige a **más de 250** trabajadores. El empleador no puede preguntar por la salud del aspirante.
+vo-25-027 | **Cuatro años**. Estrategia = cuatrienal. Mnemotecnia: "estrategia, cuatro".
+au-53-001 | **Ley del 28 de febrero**, publicada el **1 de marzo**, en vigor el **2 de marzo**. Tres fechas seguidas. Mnemotecnia: "28, 1, 2: tres días seguidos". Lo mismo pasa con la Ley 3/2024 (30, 31, 1).
+au-53-002 | LGTBI **y sus familias**. Las familias van siempre. Si la opción dice "sin incluir sus familias", es falsa.
+au-53-003 | Cada ley, su materia: mujeres-hombres es la **LO 3/2007**; LGTBI es la **Ley 4/2023**. Si el objetivo es "participación de las personas LGTBI en todos los ámbitos", es de la 4/2023.
+au-53-004 | El procedimiento estrella es la **rectificación de la mención de sexo** en el Registro Civil. No es el cambio de nombre ni la adopción. Si ves "rectificación registral", es esta ley.
+au-53-005 | Misma fórmula que en la Ley 15/2022: física **o** jurídica, pública **o** privada, que resida, se encuentre o actúe en territorio español. Ámbito amplio: todos.
+au-53-006 | **Comparable + menos favorable** = directa. Si el trato peor es por orientación sexual y hay comparación con otra persona en situación similar, es discriminación directa.
+au-53-007 | **Orientación** = a quién me atrae. **Identidad** = quién soy. **Expresión** = cómo me muestro. Tres conceptos que se confunden. Orientación: atracción física, sexual o afectiva.
+au-53-008 | La palabra **general** es LGTBIfobia. Las otras (homofobia, transfobia, bifobia) son específicas de un grupo. Si el enunciado habla de "personas LGTBI" en general, es LGTBIfobia.
+au-53-009 | **Intersexual** = nace con características biológicas distintas. Es algo del **cuerpo**, no de la atracción ni de la identidad. Mnemotecnia: "inter = entre los dos sexos biológicos".
+au-53-010 | **Trans = identidad** distinta a la asignada al nacer. **Intersexual = cuerpo**. Mnemotecnia: "trans por dentro, inter por fuera".
+au-53-011 | **Participación = órgano con asociaciones**. **Estrategia = plan**. El Consejo de Participación de las Personas LGTBI es donde participa la sociedad civil.
+au-53-012 | La Ley 4/2023 tiene **dos estrategias**: la **general** (igualdad de trato LGTBI) y la de **inclusión social de las personas trans**. Fíjate en el apellido para no confundirlas.
+au-53-013 | **Igualdad elabora**, el **Consejo de Ministros aprueba**. Cadena de dos pasos igual a la de las estrategias de otras leyes. Si dice que la elabora el Consejo, falla.
+au-53-014 | **50 trabajadores** otra vez. Mismo umbral que el plan de igualdad entre mujeres y hombres. Empresas de más de cincuenta: protocolo para atender el acoso o violencia contra personas LGTBI.
+au-53-015 | **Prohibidas siempre**. "Con consentimiento" es la trampa: las terapias de conversión están prohibidas incluso si la persona dice que sí.
+au-54-001 | **12 años** en intersexualidad. En la rectificación de sexo el número es 16. Las modificaciones genitales a menores de 12 años están prohibidas, salvo que las indicaciones médicas exijan lo contrario.
+au-54-002 | Es un trámite **registral**: lo lleva el Registro Civil, la persona encargada de la Oficina donde se inscribió el nacimiento. No un juez, no sanidad.
+au-54-003 | La ley **no pide diagnóstico médico**: basta la **declaración** de disconformidad con el sexo registrado y elegir un nuevo sexo (y nombre). Sin informes ni tratamientos.
+au-54-004 | **Constitutivo** = el cambio existe desde que se **inscribe**. No es retroactivo: antes de la inscripción, sigue valiendo el sexo registrado. Mnemotecnia: "constituye, desde que se inscribe".
+au-54-005 | **16 años**: por sí mismo. De 14 a 16 con sus representantes legales, y de 12 a 14 con autorización judicial. Y hace falta nacionalidad española.
+au-54-006 | **3 meses** para la segunda cita, **1 mes** para resolver. Mnemotecnia: "tres para volver, uno para decidir". Dos plazos, dos momentos distintos.
+au-54-007 | **3 meses + 1 mes**. Primera cita, tres meses hasta la segunda, un mes para resolver desde la segunda. No cuentes desde la primera.
+au-54-008 | El DNI cambia de datos pero **no de número**. Se expide un nuevo DNI y pasaporte ajustados a la inscripción rectificada, conservando el número.
+au-54-009 | **Cuatro años**. Igual que la Estrategia de la Ley 15/2022. Mnemotecnia: "todas las estrategias, cuatrienales".
+au-54-010 | **Estrategias = las aprueba el Consejo de Ministros**. Elabora Igualdad, aprueba el Consejo. Siempre la misma cadena.
+au-54-011 | **Igualdad elabora, hace seguimiento y evalúa. Consejo de Ministros aprueba**. Cuatro verbos y dos órganos: Igualdad hace tres, el Consejo uno.
+au-54-012 | **Nulas y por no puestas**. Se las ignora, como si no existieran. Más suave que "nulos de pleno derecho", pero con el mismo efecto práctico.
+au-54-013 | **Carga de la prueba invertida**, igual que en las otras leyes: quien reclama aporta indicios y la persona demandada justifica que no hubo discriminación.
+au-54-014 | Sancionador de esta ley = **6 meses**. Mnemotecnia: "seis meses para sancionar".
+au-54-015 | **Más de 50**, siempre el mismo número. El RD 1026/2024 desarrolla el conjunto planificado de medidas para empresas de más de 50 trabajadores.
+au-54-016 | **3 meses** para empezar a negociar. Las empresas con convenio colectivo deben iniciar el procedimiento en 3 meses desde la entrada en vigor del Real Decreto.
+au-54-017 | Protocolo de acoso = **todo el mundo** de la empresa, independientemente de su vínculo jurídico. No solo personas contratadas.
+au-54-018 | **Mínimo = Anexo I**. Los convenios incluirán, al menos, las medidas planificadas del Anexo. Mnemotecnia: "al menos lo del anexo".

@@ -1,0 +1,66 @@
+au-54-019 | Lo revisa quien detecta el fallo: la **Inspección de Trabajo** o la propia empresa cuando se pone de manifiesto que las medidas no se adecúan a los requisitos. Si no hay fallo, no hay revisión: se revisa cuando falla, no cada cierto tiempo.
+au-54-020 | Protocolo = **qué hacemos cuando pasa**: un procedimiento de actuación, con pasos, responsables y plazos. No es una declaración de principios ni un plan. Si la opción suena a "estrategia" o "plan", es otra cosa.
+c11-i1-018 | La ley quiere **igualdad**, no separar. Los poderes públicos no fomentan que se diferencie a las personas LGTBI respecto al resto: al revés, buscan que se las trate igual. Si ves "diferenciar", es la incorrecta.
+c11-i1-019 | Ni diagnóstico ni informe médico: basta la **declaración**. Si una opción añade "informe médico" o "dos años de tratamiento", es la incorrecta. La rectificación es por autodeterminación.
+c11-i2-012 | **Cuerpo = intersexual**. Características biológicas, anatómicas o fisiológicas que no encajan en las categorías típicas de hombre o mujer. Nada que ver con la atracción ni con la identidad.
+c11-i2-013 | **Identidad = quién soy por dentro**: vivencia interna e individual del sexo, que puede o no corresponder con el asignado al nacer. Es sentirse, no mostrarse.
+c11-i2-014 | **Expresión = lo que se ve por fuera**: la manifestación que cada persona hace de su identidad (ropa, nombre, voz, gestos). Identidad por dentro, expresión por fuera.
+c11-i2-015 | La palabra con **LGTBI** entera es la general. Las específicas (homofobia, bifobia, transfobia) solo cubren a un grupo. Si el enunciado habla de personas LGTBI en general, es LGTBIfobia.
+c11-i3-019 | **Igualdad elabora, Consejo de Ministros aprueba**. La cadena de dos pasos de todas las estrategias. Verdadero.
+c11-i3-020 | "**Todas las empresas**" es casi siempre la trampa: el conjunto planificado de medidas es solo para las de **más de 50** personas trabajadoras. Falso. Las pequeñas pueden hacerlo, pero no están obligadas.
+c11-i3-021 | La rectificación registral no se recurre en alzada ante el Ministro: es un trámite **registral**, no ministerial. Se recurre por la vía propia del Registro Civil.
+c11-i3-022 | Igual que en la LO 1/2004, pero aquí **depende de las posibilidades organizativas** del empleador. La víctima puede pedir reordenar el tiempo de trabajo y la empresa atiende según pueda. Verdadero.
+c11-i3-023 | **Protocolo = todo el mundo** que trabaja allí, sea cual sea su vínculo jurídico. No solo contratados fijos. Verdadero.
+c11-i4-009 | **Órgano de participación** = Consejo. **Plan** = Estrategia. Si el enunciado dice "participación ciudadana" y "órgano", es el Consejo de Participación de las Personas LGTBI.
+c11-i4-010 | **LGTBI → estrategia LGTBI. Trans → estrategia de inclusión social de personas trans. Ley 15/2022 → estrategia general.** Tres estrategias, tres apellidos.
+c11-i5-015 | Consejo LGTBI = **memoria cada 6 meses** a las Cortes. Mnemotecnia: "semestral = seis". Si la opción dice anual o trienal, es de otro órgano.
+c11-i5-016 | Estrategias = cada **cuatro años** (cuatrienal). Mnemotecnia: "estrategia = cuatro".
+c11-i5-017 | **16 por sí mismo.** De 14 a 16 con sus representantes legales, de 12 a 14 con autorización judicial. Si la opción dice 18, es trampa: no hace falta mayoría de edad.
+c11-i5-018 | **3 meses + 1 mes**. Tres meses para la segunda cita, un mes para resolver. Los plazos corren desde momentos distintos.
+c11-i5-019 | **Un mes para resolver**, contado desde la segunda comparecencia. No desde la primera.
+c11-i5-020 | Sancionador = **6 meses**. Mnemotecnia: "seis para sancionar".
+of-29-001 | **Rectificar el sexo en el registro = Ley 4/2023**. Si la pregunta habla del Registro Civil y la mención de sexo, no es la LO 3/2007 ni la 15/2022.
+of-29-002 | **Seis meses**. La memoria del Consejo de Participación a las Cortes es semestral. Mnemotecnia: "seis".
+of-29-003 | Las opciones **limitar**, **religiosa** y **racial** no cuadran con la ley, que es de diversidad. Lo que sí hacen los poderes públicos es **fomentar** el reconocimiento institucional y la participación en actos conmemorativos.
+of-29-004 | **Entorno hostil** = acoso. Conducta por razón de una causa de discriminación que atenta contra la dignidad y crea ese entorno. La LGTBIfobia es el rechazo; el acoso es la conducta concreta.
+of-29-005 | **50**. Empresas de más de cincuenta personas trabajadoras deben tener el conjunto planificado de medidas. Mismo número que el plan de igualdad entre mujeres y hombres.
+of-29-006 | Si una opción dice algo **contrario al sentido** de la ley (potenciar estereotipos, no diversos), es falsa. La ley está a favor de la diversidad, y las cláusulas de igualdad de trato son la buena.
+of-29-007 | **Sin médicos, sin jueces**: basta la voluntad de la persona. El modelo es la **libre autodeterminación** de la identidad de género, sin informes ni tratamientos previos.
+pr-42-012 | Igual que la anterior: los poderes públicos **fomentan** el reconocimiento y la participación en actos conmemorativos. Si ves "limitar", es falsa.
+vo-24-025 | **Entorno hostil = acoso discriminatorio**. Conducta con objetivo o consecuencia de atentar contra la dignidad. No es discriminación directa ni LGTBIfobia.
+vo-24-027 | **Identidad = por dentro**. Es la vivencia interna del sexo, que puede o no corresponder con el asignado al nacer.
+vo-24-030 | **Seis meses**. Memoria del Consejo a las Cortes. Mnemotecnia: "seis y seis": seis meses, seis para sancionar.
+vo-24-031 | **Registro Civil, 16 años, 1 mes, constitutivo desde la inscripción.** Cuatro datos que se juntan en el art. 43-44. Constitutivo = existe desde que se inscribe.
+vo-24-032 | **Trans → inclusión social**. La Estrategia estatal para la inclusión social de las personas trans es la propia de este colectivo.
+vo-25-028 | Esta pregunta es confusa: la clave es que la ley **sí incluye a las familias** y habla de **sexo** (no "género") en la rectificación. El art. 1 establece principios de actuación de los poderes públicos.
+vo-25-029 | Cada "fobia" apunta a **su grupo**. **Transfobia** = rechazo a las personas **trans**. Homofobia = homosexuales, bifobia = bisexuales. LGTBIfobia = todas en general.
+vo-25-030 | **Cuatro años**. Estrategia trans = cuatrienal. Igual que la Estrategia LGTBI y la de la Ley 15/2022.
+vo-25-031 | **Un mes** desde la segunda comparecencia. Tres meses para la segunda cita, un mes para resolver.
+vo-25-032 | **Rectificada**, y **mismo número**. Dos palabras que hay que ver: DNI y pasaporte ajustados a la inscripción rectificada y conservando el número.
+vo-25-033 | **6 meses** para notificar la resolución del sancionador. Mnemotecnia: "sancionar = seis".
+au-55-001 | **Ley del 30 de octubre**, publicada el **31**, en vigor el **1 de noviembre**. Tres fechas seguidas, igual que la Ley 4/2023 (28, 1, 2).
+au-55-002 | "**Calidad de vida**" es la palabra clave: está hasta en el título de la ley. Si ves "tratamiento exclusivo" o "hospitales", es falso. Es una ley de apoyo, no sanitaria.
+au-55-003 | Objeto = **marco jurídico** de compromiso de la sociedad y las administraciones públicas. Si dice "eliminar discriminación" o "acceso sanitario", son finalidades de otras leyes.
+au-55-004 | **ELA y similares**: neurológicas, irreversibles y de alta complejidad en su cuidado. No es solo ELA, ni cáncer, ni cualquier discapacidad.
+au-55-005 | Los criterios son los **malos**: irreversible, rápida progresión, cuidados complejos. "Respuesta significativa al tratamiento" es lo contrario. Si ves algo positivo, no es criterio.
+au-55-006 | **3 meses** para revisar discapacidad. Mnemotecnia: "tres meses en todo": discapacidad, dependencia, PIA.
+au-55-007 | Como la enfermedad avanza rápido, se puede pedir la revisión **cuando haga falta**: en cualquier momento a instancia de la persona. No hay meses fijos ni una vez al año.
+au-55-008 | **Empiezas en el Grado I** desde el diagnóstico y subes según avance la enfermedad. No empieza en el III. Mnemotecnia: "diagnóstico, uno".
+au-55-009 | **Tres meses**, igual que la revisión de discapacidad. Si la opción dice seis o doce, es la trampa de la norma general.
+au-55-010 | **3 meses desde que lo pides**. Revisión del PIA y del grado: tres meses desde la solicitud, no desde la entrada en vigor.
+au-55-011 | **12 meses y registro**. El Gobierno creará y regulará el Registro Estatal de Enfermedades Neurodegenerativas en un año. Una prestación no contributiva o una estrategia son otras cosas.
+au-55-012 | La palabra es **registro**: una base de datos de enfermedades neurodegenerativas. No es hospital, ni seguro privado, ni consejo.
+au-55-013 | **Un año** para el Registro. **Dos años** para el análisis del cumplimiento. Mnemotecnia: "uno para crear, dos para evaluar".
+au-55-014 | **Tres**: ministerios + comunidades + asociaciones de personas afectadas. El análisis lo hacen quienes aplican la ley y quienes la sufren.
+au-55-015 | **2 años** desde la publicación en el BOE. Análisis del cumplimiento a los dos años.
+c11-i1-014 | **III+**, nunca "Grado IV". Para quien tiene reconocido el Grado III+ de dependencia extrema: prestación económica vinculada al servicio.
+c11-i1-020 | **Irreversible**. Si ves "reversible", es la trampa. La ley es para enfermedades neurológicas irreversibles y de alta complejidad.
+c11-i3-024 | El art. 3 **evita el trámite de valorar de nuevo** la discapacidad: si ya tienes dependencia (o ciertas pensiones), se entiende que tienes el 33 %. Verdadero.
+c11-i3-025 | Números tipo 85 % no salen aquí. Lo que cuenta es la **enfermedad** (ELA y similares), no un grado de discapacidad. Falso.
+c11-i5-021 | **3 meses**. Procedimiento de urgencia para la revisión del grado de discapacidad: tres meses.
+c11-i5-022 | **3 meses**, igual que la discapacidad. Calificación y revisión del grado de dependencia y del PIA: tres meses.
+vo-24-036 | **ELA y otras** neurológicas graves: irreversibles y de alta complejidad. No es solo ELA, ni cardiovasculares.
+vo-24-037 | **3 meses**. Revisión de discapacidad = 3 meses desde la solicitud.
+vo-25-034 | Si una opción habla de gente **excluida** del ámbito, no puede ser la que se beneficia. Es la incorrecta: la ley beneficia a las personas incluidas en su ámbito.
+vo-25-035 | **3 meses desde la solicitud**. No de oficio ni seis meses. Revisión: tres meses desde que se presenta.
+vo-25-036 | **2 años** para analizar el cumplimiento, desde la publicación en el BOE. Mnemotecnia: "dos años, análisis".
