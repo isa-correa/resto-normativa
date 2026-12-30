@@ -9,7 +9,7 @@
    "No. No cuenta la edad como criterio de prioridad.",
    "No. Hay servicios **y** prestaciones económicas."
   ],
-  "ojo": "la cola se ordena por **quién lo necesita más** (grado). Si hay empate, entra antes quien tiene **menos dinero**."
+  "ojo": "La cola se ordena por **quién lo necesita más** (grado). Si hay empate, entra antes quien tenga **menos capacidad económica**. Primero grado, después bolsillo."
  },
  "au-50-014": {
   "bloque": "igualdad-ley39-2006",
@@ -21,7 +21,7 @@
    "No, sí aparece. **Consejo Estatal de ONG de Acción Social**.",
    "Es esta. El **Consejo Territorial** no es consultivo de participación social: es el instrumento de **cooperación entre administraciones** (art. 8)."
   ],
-  "ojo": "en el art. 41 son **cuatro** consultivos de participación social (Comité Consultivo, Personas Mayores, Discapacidad, ONG). El Consejo Territorial (art. 8) es otro tipo: administraciones coordinándose."
+  "ojo": "En el art. 41 son **cuatro** consultivos de participación social (Comité Consultivo, Consejo Estatal de ONG, de Mayores y Consejo Estatal de Personas con Discapacidad...). El **Consejo Territorial** no es consultivo de participación social: es de **cooperación** entre administraciones."
  },
  "au-50-015": {
   "bloque": "igualdad-ley39-2006",
@@ -33,7 +33,7 @@
    "No. La severa es de apoyo **extenso**.",
    "No. \"Intermitente\" no es un grado."
   ],
-  "ojo": "intermitente o limitado = **moderada**. Extenso = **severa**. Generalizado = **gran dependencia**. Es una escalera: limitado, extenso, generalizado."
+  "ojo": "**Intermitente o limitado** = moderada. **Extenso** = severa. **Generalizado** = gran dependencia. Es una escala de apoyo: limitado, extenso, generalizado. Mnemotecnia: \"L-E-G\"."
  },
  "au-50-016": {
   "bloque": "igualdad-ley39-2006",
@@ -45,7 +45,7 @@
    "No. No habla de ocio y deporte.",
    "No. No habla de salud."
   ],
-  "ojo": "asistencia personal = **vida independiente**: estudiar, trabajar, moverse. Tú decides, el asistente te ayuda."
+  "ojo": "**Asistencia personal = vida independiente**: estudiar, trabajar, moverse. Tú decides, el asistente te ayuda. No es el cuidado de la familia ni un servicio residencial."
  },
  "au-50-017": {
   "bloque": "igualdad-ley39-2006",
@@ -57,7 +57,7 @@
    "Es correcta. ABVD: tareas elementales de la persona.",
    "Es esta, la incorrecta. La **autonomía** es la capacidad de **la propia persona**, no la del cuidador principal."
   ],
-  "ojo": "autonomía = **tu** capacidad de decidir cómo vivir. Nunca la del cuidador."
+  "ojo": "Autonomía = **tu** capacidad de decidir cómo vivir. Nunca la del cuidador. Pregúntate: ¿de quién es la capacidad? De la persona dependiente."
  },
  "au-50-018": {
   "bloque": "igualdad-ley39-2006",
@@ -69,7 +69,7 @@
    "No. \"Necesidades de ayuda para la gestión de vida\" no existe.",
    "No. Dependencia es otro concepto, más amplio."
   ],
-  "ojo": "\"necesidades de apoyo\" = discapacidad **intelectual o mental**."
+  "ojo": "\"**Necesidades de apoyo**\" = discapacidad **intelectual o mental**. Son los apoyos para hacer efectivo un grado de autonomía. Mnemotecnia: \"intelectual o mental, apoyo\"."
  },
  "au-50-019": {
   "bloque": "igualdad-ley39-2006",
@@ -81,7 +81,7 @@
    "No. Esa es la definición del Grado III.",
    "Es esta. Al **Grado III+** se le asigna un **nivel mínimo de protección específico**, garantizado por la **AGE** (**DA 17ª**)."
   ],
-  "ojo": "**III+** = Grado III + **ELA avanzada**. Protección extra garantizada por el **Estado**."
+  "ojo": "**III+** = Grado III con **ELA avanzada**. Protección extra garantizada por el **Estado** (nivel mínimo específico). Mnemotecnia: \"tres más, el Estado paga más\"."
  },
  "au-50-020": {
   "bloque": "igualdad-ley39-2006",
@@ -93,7 +93,7 @@
    "No. Centros de acogida y albergues son de otro tipo de servicios sociales.",
    "No. \"Centros sociales para mayores\" no es el servicio de la ley."
   ],
-  "ojo": "catálogo de dependencia = **cuidados** (casa, centro de día/noche, residencia). Acogida y albergues son de exclusión social."
+  "ojo": "El catálogo de dependencia = **cuidados** (casa, centro de día o noche, residencia). Acogida y albergues son de exclusión social, no de dependencia. Pregúntate: ¿cuida a una persona dependiente o ayuda a una persona sin hogar?"
  },
  "c11-i1-011": {
   "bloque": "igualdad-ley39-2006",
@@ -103,7 +103,7 @@
    "No. No participan **solo** la AGE y las CCAA: también las **entidades locales**.",
    "Es esta. La AGE garantiza un **contenido mínimo común de derechos** para todo el territorio (**art. 9**)."
   ],
-  "ojo": "el Sistema es de **tres niveles** de administración. Mínimo común: Estado."
+  "ojo": "El Sistema es de **tres niveles** de administración. Mínimo común: **Estado**. Si ves \"la AGE garantiza un contenido mínimo común\", es verdadera: el Estado pone el suelo."
  },
  "c11-i1-012": {
   "bloque": "igualdad-ley39-2006",
@@ -113,7 +113,7 @@
    "Es esta. La AGE paga el **nivel mínimo** y fija los recursos cada año en los **Presupuestos Generales del Estado** (**art. 9.2**).",
    "No. El Gobierno lo determina **oído el Consejo Territorial**, no el Ministerio de Igualdad."
   ],
-  "ojo": "el mínimo lo marca el Gobierno **oyendo al Consejo Territorial**, es decir, a las comunidades."
+  "ojo": "El mínimo lo marca el **Gobierno**, **oyendo al Consejo Territorial**, es decir, a las comunidades. Marca = Estado, escucha = comunidades."
  },
  "c11-i1-013": {
   "bloque": "igualdad-ley39-2006",
@@ -123,7 +123,7 @@
    "Es esta, la incorrecta según el aula. Las prestaciones económicas son incompatibles entre sí y con los servicios, con excepciones muy concretas, y el centro de día no es la que se cita en la ley.",
    "Es correcta. Los servicios son incompatibles entre sí, salvo la **teleasistencia**, que es compatible con prevención, ayuda a domicilio y centro de día y de noche."
   ],
-  "ojo": "la **teleasistencia** es la \"comodín\": se lleva bien con otros servicios."
+  "ojo": "La **teleasistencia** es la \"comodín\": se lleva bien con otros servicios y prestaciones. Las prestaciones económicas son incompatibles con los servicios del catálogo, salvo prevención, promoción de la autonomía y teleasistencia."
  },
  "c11-i2-001": {
   "bloque": "igualdad-ley39-2006",
@@ -135,7 +135,7 @@
    "Es esta. **Dependencia**: estado permanente en que se precisa atención de otras personas para las actividades de la vida diaria (**art. 2**).",
    "No. Asistencia personal es un servicio."
   ],
-  "ojo": "dependencia = **permanente + necesitar a alguien**."
+  "ojo": "Dependencia = **permanente + necesitar a alguien**. Dos requisitos, y los dos tienen que estar. Si falta la permanencia (algo temporal), no es dependencia."
  },
  "c11-i2-003": {
   "bloque": "igualdad-ley39-2006",
@@ -147,7 +147,7 @@
    "No. Los no profesionales son de la familia.",
    "No. Las necesidades de apoyo son otro concepto."
   ],
-  "ojo": "**profesional** = empresa o autónomo que lo hace como trabajo."
+  "ojo": "**Profesional** = empresa o autónomo que lo hace como trabajo. Si lo presta un familiar, son cuidados no profesionales."
  },
  "c11-i2-004": {
   "bloque": "igualdad-ley39-2006",
@@ -159,7 +159,7 @@
    "Es esta. **Grado II, dependencia severa**: 2 o 3 veces al día y apoyo extenso (**art. 26**).",
    "No. Grado III es gran dependencia."
   ],
-  "ojo": "**2 o 3 veces = II severa**."
+  "ojo": "**2 o 3 veces = II severa**. Si la opción dice \"una vez\", es moderada; si \"varias y continuo\", gran dependencia. Mnemotecnia: \"dos-tres, severa\"."
  },
  "c11-i3-011": {
   "bloque": "igualdad-ley39-2006",
@@ -169,7 +169,7 @@
    "Es esta. Verdadero: el **Consejo Territorial** se crea como instrumento de **cooperación** entre administraciones (**art. 8**).",
    "No. Es verdadero."
   ],
-  "ojo": "Consejo Territorial = **coopera y coordina** AGE, CCAA y locales. No es un órgano social."
+  "ojo": "El Consejo Territorial **coopera y coordina** a la AGE, CCAA y entidades locales. No es un órgano social ni consultivo. Territorial = territorios = administraciones."
  },
  "c11-i3-012": {
   "bloque": "igualdad-ley39-2006",
@@ -179,7 +179,7 @@
    "No. Es falso.",
    "Es esta. Falso: mezcla dos artículos. La prestación **vinculada al servicio** (art. 17) se da cuando no hay servicio, y las **condiciones de vivienda** son de la prestación de **cuidados en el entorno familiar** (art. 18)."
   ],
-  "ojo": "**vivienda y convivencia = cuidados familiares** (art. 18). **No hay servicio = vinculada** (art. 17)."
+  "ojo": "**Vivienda y convivencia = cuidados familiares** (art. 18). **No hay servicio = vinculada** (art. 17). La vinculada no es excepcional: la excepcional es la de cuidados familiares. Falso porque confunde las dos."
  },
  "c11-i3-013": {
   "bloque": "igualdad-ley39-2006",
@@ -189,7 +189,7 @@
    "Es esta. Verdadero: la cuantía la acuerda el **Consejo Territorial** y la aprueba el Gobierno por **Real Decreto** (**art. 8.2**).",
    "No. Es verdadero."
   ],
-  "ojo": "lo acuerdan las administraciones (Consejo Territorial) y lo aprueba el **Gobierno**."
+  "ojo": "Lo acuerdan las administraciones (**Consejo Territorial**) y lo aprueba el **Gobierno**. Acuerdan los territorios, aprueba el Estado. Verdadero."
  },
  "c11-i3-014": {
   "bloque": "igualdad-ley39-2006",
@@ -199,7 +199,7 @@
    "No. Es falso.",
    "Es esta. Falso: la capacidad económica **sí** se tiene en cuenta para la **cuantía de las prestaciones económicas** (**art. 33.2**)."
   ],
-  "ojo": "la capacidad económica cuenta para **dos cosas**: cuánto pagas del servicio y cuánto cobras en prestaciones económicas."
+  "ojo": "La capacidad económica cuenta para **dos cosas**: cuánto pagas del servicio y cuánto cobras en prestaciones económicas. Falso porque dice que solo cuenta para una. Si pone \"solo\" o \"únicamente\", desconfía."
  },
  "c11-i5-008": {
   "bloque": "igualdad-ley39-2006",
@@ -211,7 +211,7 @@
    "Es esta. **Dependencia moderada (Grado I)**: **al menos una vez al día**.",
    "No. \"Más de tres veces\" no sale en la ley."
   ],
-  "ojo": "**I = 1**, **II = 2 o 3**, **III = varias**."
+  "ojo": "**I = 1 vez**, **II = 2 o 3**, **III = varias**. Moderada = al menos una vez al día. Es la cifra más baja de las tres."
  },
  "c11-i5-009": {
   "bloque": "igualdad-ley39-2006",
@@ -223,7 +223,7 @@
    "No. \"Al menos una vez\" es del Grado I.",
    "No. No sale en la ley."
   ],
-  "ojo": "**2 o 3 = severa**."
+  "ojo": "**2 o 3 veces = severa**. Si te dicen \"al menos una vez\", es moderada. Mnemotecnia: severa tiene dos números: 2 o 3."
  },
  "c11-i5-010": {
   "bloque": "igualdad-ley39-2006",
@@ -235,7 +235,7 @@
    "No. Al menos una vez es el Grado I.",
    "No. No sale en la ley."
   ],
-  "ojo": "\"varias veces\" + apoyo continuo = **III**."
+  "ojo": "\"**Varias veces**\" + apoyo continuo = **III**. Gran dependencia es cuando necesitas ayuda varias veces al día y de forma indispensable y continua."
  },
  "of-27-001": {
   "bloque": "igualdad-ley39-2006",
@@ -247,7 +247,7 @@
    "Es esta. **Moderada, severa y gran dependencia** (**art. 26**).",
    "No. \"Grave\" no existe: es \"severa\"."
   ],
-  "ojo": "**moderada, severa, gran dependencia**. Ni leve ni grave."
+  "ojo": "**Moderada, severa, gran dependencia**. Ni leve ni grave. Mnemotecnia: \"MSG\". Si ves \"leve\", \"grave\" o \"total\", es trampa."
  },
  "of-27-002": {
   "bloque": "igualdad-ley39-2006",
@@ -259,7 +259,7 @@
    "No. Gran dependencia es Grado III.",
    "No. \"Autónoma\" no es un grado."
   ],
-  "ojo": "el II es \"el del medio\": severa."
+  "ojo": "El II es \"el del medio\": **severa**. Mnemotecnia: \"primero moderado, segundo severo, tercero gran\"."
  },
  "of-27-003": {
   "bloque": "igualdad-ley39-2006",
@@ -271,7 +271,7 @@
    "No. Eso es la **asistencia personal**.",
    "Es esta. **Autonomía**: la capacidad de controlar, afrontar y tomar por propia iniciativa decisiones personales sobre cómo vivir (**art. 2.1**)."
   ],
-  "ojo": "autonomía = **decidir tú**."
+  "ojo": "Autonomía = **decidir tú**: capacidad de controlar, afrontar y tomar por propia iniciativa decisiones sobre cómo vivir. Es tuya, no del cuidador."
  },
  "of-27-004": {
   "bloque": "igualdad-ley39-2006",
@@ -283,7 +283,7 @@
    "No. Generalizado es del Grado III.",
    "No. Indispensable y continuo es del Grado III."
   ],
-  "ojo": "limitado (I), **extenso (II)**, generalizado (III)."
+  "ojo": "**Limitado (I), extenso (II), generalizado (III)**. Mnemotecnia: \"L-E-G\": limitado, extenso, generalizado. El Grado II es el de apoyo **extenso**."
  },
  "of-27-005": {
   "bloque": "igualdad-ley39-2006",
@@ -295,7 +295,7 @@
    "No. Sí se tiene en cuenta para el copago.",
    "No. Sí se tiene en cuenta para la cuantía."
   ],
-  "ojo": "las dos cosas. Cuando veas \"exclusivamente\" o \"no se tendrá en cuenta\", sospecha."
+  "ojo": "La capacidad económica cuenta para **las dos cosas**: cuantía de la prestación y copago. Si ves \"exclusivamente\" o \"no se tendrá en cuenta\", sospecha."
  },
  "of-27-006": {
   "bloque": "igualdad-ley39-2006",
@@ -307,7 +307,7 @@
    "Es esta. **ABVD**: tareas elementales que permiten desenvolverse con mínimo de autonomía: cuidado personal, tareas domésticas, movilidad... (**art. 2.3**).",
    "No. La ley sí lo especifica."
   ],
-  "ojo": "la ley **define** sus conceptos en el art. 2. Si una opción dice \"no hay definición\", es falsa."
+  "ojo": "La ley **define** sus conceptos en el art. 2. Si una opción dice \"no hay definición\", es falsa. Las ABVD son las tareas elementales que permiten desenvolverse con un mínimo de autonomía e independencia."
  },
  "of-27-007": {
   "bloque": "igualdad-ley39-2006",
@@ -319,7 +319,7 @@
    "No. No lo determina cada CCAA: es una norma estatal.",
    "No. No hay \"jornada\" que cumplir."
   ],
-  "ojo": "cuidadores no profesionales = **excepcional** + **vivienda adecuada** + **PIA**."
+  "ojo": "Cuidadores no profesionales = **excepcional** + **vivienda adecuada** + **PIA**. Tres condiciones. Si falta el carácter excepcional, es falsa."
  },
  "of-27-008": {
   "bloque": "igualdad-ley39-2006",
@@ -331,6 +331,6 @@
    "No. Mezcla.",
    "No. \"Permanente\" no es un grado."
   ],
-  "ojo": "**moderada, severa, gran dependencia**."
+  "ojo": "**Moderada, severa, gran dependencia**. Mnemotecnia: MSG. El nombre de los grados no cambia de una pregunta a otra."
  }
 }

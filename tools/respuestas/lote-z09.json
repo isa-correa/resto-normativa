@@ -237,7 +237,7 @@
    "No. Esa sigla no es la de la ley.",
    "No. Tampoco."
   ],
-  "ojo": "ABVD es la sigla que conoce el examen. Si algo suena a broma, es trampa."
+  "ojo": "**ABVD** (actividades básicas de la vida diaria) es la sigla que conoce el examen: comer, vestirse, asearse, moverse por casa. Son las tareas elementales que permiten un mínimo de autonomía. Si la opción suena a invento, es trampa."
  },
  "au-50-001": {
   "bloque": "igualdad-ley39-2006",
@@ -249,7 +249,7 @@
    "Es esta. **Grado II**: ayuda **dos o tres veces al día**, sin apoyo permanente de cuidador (**art. 26**).",
    "No. Esa es del **Grado I** (una vez al día)."
   ],
-  "ojo": "**I = 1 vez**, **II = 2 o 3 veces**, **III = varias veces y apoyo continuo**."
+  "ojo": "**I = 1 vez al día, II = 2 o 3 veces, III = varias veces y apoyo continuo**. Mnemotecnia: \"uno, dos-tres, muchas\". El Grado II es el del medio: ayuda **dos o tres veces**, no de forma continua."
  },
  "au-50-002": {
   "bloque": "igualdad-ley39-2006",
@@ -261,7 +261,7 @@
    "No, sí está. Precisar atención de otras personas para las actividades de la vida diaria.",
    "Es esta. La **falta de recursos económicos** no define la dependencia: se puede ser dependiente siendo rico."
   ],
-  "ojo": "dependencia = **autonomía + permanencia + necesitar a otro**. El dinero no entra."
+  "ojo": "Dependencia = **autonomía + permanencia + necesitar a otro**. El **dinero** no entra: la falta de recursos económicos no define la dependencia. Piensa: ¿esto es un problema del cuerpo o de la cuenta bancaria? Si es de la cuenta, no es dependencia."
  },
  "au-50-003": {
   "bloque": "igualdad-ley39-2006",
@@ -273,7 +273,7 @@
    "Es esta. El **nivel mínimo** lo establece la **Administración General del Estado** (**art. 7**).",
    "No. No lo establecen las CCAA."
   ],
-  "ojo": "tres niveles: **mínimo (AGE)**, **convenio (AGE + CCAA)** y **adicional (cada CCAA)**. Lo mínimo lo pone el Estado, lo extra, la comunidad."
+  "ojo": "Tres niveles de protección: **mínimo (AGE)**, **convenio (AGE + CCAA)** y **adicional (cada CCAA)**. Mnemotecnia: \"el Estado pone el suelo, juntos pactan el medio, cada comunidad pone el techo\"."
  },
  "au-50-004": {
   "bloque": "igualdad-ley39-2006",
@@ -285,7 +285,7 @@
    "Es esta. **Grado I = dependencia moderada**: ayuda **al menos una vez al día** o apoyo intermitente o limitado (**art. 26**).",
    "No. No existe el \"Grado 0\"."
   ],
-  "ojo": "\"una vez al día\" = **Grado I**. Grado 0 no existe."
+  "ojo": "\"Una vez al día\" = **Grado I**. El **Grado 0** no existe en la ley. Si una opción habla de grado 0 o de \"ninguna dependencia\", descártala."
  },
  "au-50-005": {
   "bloque": "igualdad-ley39-2006",
@@ -297,7 +297,7 @@
    "Es esta. Participan según el **tipo y coste del servicio** y su **capacidad económica personal** (**art. 33**).",
    "No. Sí participan."
   ],
-  "ojo": "**personal**, no \"familiar\". El copago se calcula con los ingresos del dependiente."
+  "ojo": "El copago se calcula con la capacidad económica **personal** del dependiente, no con la de la familia. Mnemotecnia: \"paga el dependiente, no el hogar\". Si ves \"capacidad económica familiar\", es trampa."
  },
  "au-50-006": {
   "bloque": "igualdad-ley39-2006",
@@ -309,7 +309,7 @@
    "No. \"Cuidados principales\" no existe: existe la **persona cuidadora principal**.",
    "No. \"Cuidados domiciliarios\" tampoco."
   ],
-  "ojo": "no profesionales = **familia o entorno**. Profesionales = entidad o autónomo."
+  "ojo": "**No profesionales** = familia o entorno. **Profesionales** = entidad o autónomo que lo hace como trabajo. Los cuidados en el hogar por la familia son los no profesionales (art. 2)."
  },
  "au-50-007": {
   "bloque": "igualdad-ley39-2006",
@@ -321,7 +321,7 @@
    "Es esta. **Cuidados profesionales**: los presta una institución pública o entidad, con o sin ánimo de lucro, o un autónomo (**art. 2**).",
    "No. Eso es la **asistencia personal**."
   ],
-  "ojo": "**profesional** = es su trabajo. **No profesional** = familia."
+  "ojo": "**Profesional** = lo presta una institución o entidad, con o sin ánimo de lucro, o un autónomo: es su trabajo. **No profesional** = familia. La clave es quién lo hace: profesional lo hace como empleo."
  },
  "au-50-008": {
   "bloque": "igualdad-ley39-2006",
@@ -333,7 +333,7 @@
    "Es esta. Los **españoles** en situación de dependencia que **residan en España cinco años** (dos inmediatamente anteriores a la solicitud) (**art. 5**).",
    "No. No basta con ser extranjero."
   ],
-  "ojo": "**5 años de residencia, 2 justo antes**. Con excepciones (asilo y otros)."
+  "ojo": "**5 años de residencia, 2 justo antes de la solicitud**. Hay excepciones (asilo, emigrantes retornados, menores de 5 años). Mnemotecnia: \"cinco en total, dos pegados\"."
  },
  "au-50-009": {
   "bloque": "igualdad-ley39-2006",
@@ -345,7 +345,7 @@
    "No. Grado I es moderada.",
    "No. Es moderada y es del Grado I."
   ],
-  "ojo": "\"indispensable y continuo\" = **gran dependencia**."
+  "ojo": "\"**Indispensable y continuo**\" = gran dependencia (Grado III). Mnemotecnia: lo continuo es lo máximo. Si dice \"varias veces al día\" sin continuo, es el II."
  },
  "au-50-010": {
   "bloque": "igualdad-ley39-2006",
@@ -357,7 +357,7 @@
    "No. También hay servicios.",
    "Es esta. Servicios y prestaciones económicas, y los **servicios tienen carácter prioritario** (**art. 14**)."
   ],
-  "ojo": "**servicio primero**, dinero después."
+  "ojo": "**Servicio primero, dinero después**. Las prestaciones económicas son el plan B. Regla general de la ley: la prioridad es el servicio profesional, y el dinero solo cuando no se puede acceder a él."
  },
  "au-50-011": {
   "bloque": "igualdad-ley39-2006",
@@ -369,7 +369,7 @@
    "No, sí lo es. El **Consejo Nacional de la Discapacidad**.",
    "Es esta. El \"Consejo Nacional de la Dependencia\" **no existe**."
   ],
-  "ojo": "si el nombre suena a lógico pero no lo has visto, es invento. El real: **Comité Consultivo** (art. 40)."
+  "ojo": "El que suena lógico pero no has visto es invento. El real es el **Comité Consultivo** (art. 40), que representa a la sociedad. El \"Consejo Nacional de la Dependencia\" no existe: el Consejo Nacional es de **discapacidad**."
  },
  "au-50-012": {
   "bloque": "igualdad-ley39-2006",
@@ -381,6 +381,6 @@
    "No, sí está. **Teleasistencia**.",
    "No, sí está. **Atención residencial**."
   ],
-  "ojo": "cuidado con la fecha del examen. Con la ley antigua, vivienda tutelada no estaba. Con la ley actual (2026), hay un servicio de **cuidados y apoyos en viviendas**."
+  "ojo": "Cuidado con la fecha del examen. Con la ley antigua, \"vivienda tutelada\" no estaba. Con la ley actual (2026), el catálogo incluye servicio de cuidados y apoyos en viviendas. El aula marca la antigua, y es la que cuenta en la pregunta."
  }
 }

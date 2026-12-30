@@ -1,0 +1,130 @@
+au-49-020 | **ABVD** (actividades básicas de la vida diaria) es la sigla que conoce el examen: comer, vestirse, asearse, moverse por casa. Son las tareas elementales que permiten un mínimo de autonomía. Si la opción suena a invento, es trampa.
+au-50-001 | **I = 1 vez al día, II = 2 o 3 veces, III = varias veces y apoyo continuo**. Mnemotecnia: "uno, dos-tres, muchas". El Grado II es el del medio: ayuda **dos o tres veces**, no de forma continua.
+au-50-002 | Dependencia = **autonomía + permanencia + necesitar a otro**. El **dinero** no entra: la falta de recursos económicos no define la dependencia. Piensa: ¿esto es un problema del cuerpo o de la cuenta bancaria? Si es de la cuenta, no es dependencia.
+au-50-003 | Tres niveles de protección: **mínimo (AGE)**, **convenio (AGE + CCAA)** y **adicional (cada CCAA)**. Mnemotecnia: "el Estado pone el suelo, juntos pactan el medio, cada comunidad pone el techo".
+au-50-004 | "Una vez al día" = **Grado I**. El **Grado 0** no existe en la ley. Si una opción habla de grado 0 o de "ninguna dependencia", descártala.
+au-50-005 | El copago se calcula con la capacidad económica **personal** del dependiente, no con la de la familia. Mnemotecnia: "paga el dependiente, no el hogar". Si ves "capacidad económica familiar", es trampa.
+au-50-006 | **No profesionales** = familia o entorno. **Profesionales** = entidad o autónomo que lo hace como trabajo. Los cuidados en el hogar por la familia son los no profesionales (art. 2).
+au-50-007 | **Profesional** = lo presta una institución o entidad, con o sin ánimo de lucro, o un autónomo: es su trabajo. **No profesional** = familia. La clave es quién lo hace: profesional lo hace como empleo.
+au-50-008 | **5 años de residencia, 2 justo antes de la solicitud**. Hay excepciones (asilo, emigrantes retornados, menores de 5 años). Mnemotecnia: "cinco en total, dos pegados".
+au-50-009 | "**Indispensable y continuo**" = gran dependencia (Grado III). Mnemotecnia: lo continuo es lo máximo. Si dice "varias veces al día" sin continuo, es el II.
+au-50-010 | **Servicio primero, dinero después**. Las prestaciones económicas son el plan B. Regla general de la ley: la prioridad es el servicio profesional, y el dinero solo cuando no se puede acceder a él.
+au-50-011 | El que suena lógico pero no has visto es invento. El real es el **Comité Consultivo** (art. 40), que representa a la sociedad. El "Consejo Nacional de la Dependencia" no existe: el Consejo Nacional es de **discapacidad**.
+au-50-012 | Cuidado con la fecha del examen. Con la ley antigua, "vivienda tutelada" no estaba. Con la ley actual (2026), el catálogo incluye servicio de cuidados y apoyos en viviendas. El aula marca la antigua, y es la que cuenta en la pregunta.
+au-50-013 | La cola se ordena por **quién lo necesita más** (grado). Si hay empate, entra antes quien tenga **menos capacidad económica**. Primero grado, después bolsillo.
+au-50-014 | En el art. 41 son **cuatro** consultivos de participación social (Comité Consultivo, Consejo Estatal de ONG, de Mayores y Consejo Estatal de Personas con Discapacidad...). El **Consejo Territorial** no es consultivo de participación social: es de **cooperación** entre administraciones.
+au-50-015 | **Intermitente o limitado** = moderada. **Extenso** = severa. **Generalizado** = gran dependencia. Es una escala de apoyo: limitado, extenso, generalizado. Mnemotecnia: "L-E-G".
+au-50-016 | **Asistencia personal = vida independiente**: estudiar, trabajar, moverse. Tú decides, el asistente te ayuda. No es el cuidado de la familia ni un servicio residencial.
+au-50-017 | Autonomía = **tu** capacidad de decidir cómo vivir. Nunca la del cuidador. Pregúntate: ¿de quién es la capacidad? De la persona dependiente.
+au-50-018 | "**Necesidades de apoyo**" = discapacidad **intelectual o mental**. Son los apoyos para hacer efectivo un grado de autonomía. Mnemotecnia: "intelectual o mental, apoyo".
+au-50-019 | **III+** = Grado III con **ELA avanzada**. Protección extra garantizada por el **Estado** (nivel mínimo específico). Mnemotecnia: "tres más, el Estado paga más".
+au-50-020 | El catálogo de dependencia = **cuidados** (casa, centro de día o noche, residencia). Acogida y albergues son de exclusión social, no de dependencia. Pregúntate: ¿cuida a una persona dependiente o ayuda a una persona sin hogar?
+c11-i1-011 | El Sistema es de **tres niveles** de administración. Mínimo común: **Estado**. Si ves "la AGE garantiza un contenido mínimo común", es verdadera: el Estado pone el suelo.
+c11-i1-012 | El mínimo lo marca el **Gobierno**, **oyendo al Consejo Territorial**, es decir, a las comunidades. Marca = Estado, escucha = comunidades.
+c11-i1-013 | La **teleasistencia** es la "comodín": se lleva bien con otros servicios y prestaciones. Las prestaciones económicas son incompatibles con los servicios del catálogo, salvo prevención, promoción de la autonomía y teleasistencia.
+c11-i2-001 | Dependencia = **permanente + necesitar a alguien**. Dos requisitos, y los dos tienen que estar. Si falta la permanencia (algo temporal), no es dependencia.
+c11-i2-003 | **Profesional** = empresa o autónomo que lo hace como trabajo. Si lo presta un familiar, son cuidados no profesionales.
+c11-i2-004 | **2 o 3 veces = II severa**. Si la opción dice "una vez", es moderada; si "varias y continuo", gran dependencia. Mnemotecnia: "dos-tres, severa".
+c11-i3-011 | El Consejo Territorial **coopera y coordina** a la AGE, CCAA y entidades locales. No es un órgano social ni consultivo. Territorial = territorios = administraciones.
+c11-i3-012 | **Vivienda y convivencia = cuidados familiares** (art. 18). **No hay servicio = vinculada** (art. 17). La vinculada no es excepcional: la excepcional es la de cuidados familiares. Falso porque confunde las dos.
+c11-i3-013 | Lo acuerdan las administraciones (**Consejo Territorial**) y lo aprueba el **Gobierno**. Acuerdan los territorios, aprueba el Estado. Verdadero.
+c11-i3-014 | La capacidad económica cuenta para **dos cosas**: cuánto pagas del servicio y cuánto cobras en prestaciones económicas. Falso porque dice que solo cuenta para una. Si pone "solo" o "únicamente", desconfía.
+c11-i5-008 | **I = 1 vez**, **II = 2 o 3**, **III = varias**. Moderada = al menos una vez al día. Es la cifra más baja de las tres.
+c11-i5-009 | **2 o 3 veces = severa**. Si te dicen "al menos una vez", es moderada. Mnemotecnia: severa tiene dos números: 2 o 3.
+c11-i5-010 | "**Varias veces**" + apoyo continuo = **III**. Gran dependencia es cuando necesitas ayuda varias veces al día y de forma indispensable y continua.
+of-27-001 | **Moderada, severa, gran dependencia**. Ni leve ni grave. Mnemotecnia: "MSG". Si ves "leve", "grave" o "total", es trampa.
+of-27-002 | El II es "el del medio": **severa**. Mnemotecnia: "primero moderado, segundo severo, tercero gran".
+of-27-003 | Autonomía = **decidir tú**: capacidad de controlar, afrontar y tomar por propia iniciativa decisiones sobre cómo vivir. Es tuya, no del cuidador.
+of-27-004 | **Limitado (I), extenso (II), generalizado (III)**. Mnemotecnia: "L-E-G": limitado, extenso, generalizado. El Grado II es el de apoyo **extenso**.
+of-27-005 | La capacidad económica cuenta para **las dos cosas**: cuantía de la prestación y copago. Si ves "exclusivamente" o "no se tendrá en cuenta", sospecha.
+of-27-006 | La ley **define** sus conceptos en el art. 2. Si una opción dice "no hay definición", es falsa. Las ABVD son las tareas elementales que permiten desenvolverse con un mínimo de autonomía e independencia.
+of-27-007 | Cuidadores no profesionales = **excepcional** + **vivienda adecuada** + **PIA**. Tres condiciones. Si falta el carácter excepcional, es falsa.
+of-27-008 | **Moderada, severa, gran dependencia**. Mnemotecnia: MSG. El nombre de los grados no cambia de una pregunta a otra.
+c11-i4-004 | **Territorial = coopera** (AGE + CCAA + locales). **Consultivos = aconsejan** (participación social). Coopera es para administraciones; aconseja es para la sociedad.
+of-27-009 | Son grados de **dependencia**, no de incapacidad ni de discapacidad. Moderada, severa, gran dependencia. Si ves "incapacidad", es otra ley.
+of-27-010 | La ley crea **un Sistema** (con nombre largo: para la Autonomía y Atención a la Dependencia). Garantiza las condiciones básicas, y se articula con CCAA y entidades locales. No crea un "Consejo" ni una "Agencia".
+of-27-011 | Cada grado tiene su nombre fijo: **I moderada, II severa, III gran dependencia**. Si necesita ayuda 2 o 3 veces, es el II.
+of-27-012 | **Servicios = la regla**. **Dinero para cuidar en casa = la excepción**. La prestación económica para cuidadores no profesionales es la que se concede excepcionalmente.
+of-27-013 | Mínimo común = lo marca el **Estado**, pero **escuchando a las comunidades** (Consejo Territorial). El Gobierno decide, oído el Consejo Territorial.
+of-27-014 | **Asistente personal = vida independiente**. Ayuda a estudiar, trabajar, moverse. Es el servicio de asistencia personal.
+of-27-015 | Tres niveles: **mínimo (Estado)**, **convenio (Estado + comunidad)**, **adicional (comunidad)**. Mnemotecnia: "suelo, medio, techo".
+of-27-016 | Servicios del catálogo = **casa, centro, residencia, prevención**. **Acompañar al médico** no es un servicio del catálogo: es una ayuda concreta de la vida diaria.
+of-27-017 | **Una vez = I moderada**. Si dice "continuo", es III. Mnemotecnia: "una vez al día, uno".
+of-27-018 | "Centro médico" y "hospital" son sanidad, no dependencia. El catálogo es de servicios sociales: casa, centro de día o noche, residencia.
+of-27-019 | **Una vez al día = moderada**. Si dice 2 o 3, es severa; si varias y continuo, gran dependencia.
+of-27-020 | "**Permanente**" es la palabra clave: dependencia es un estado permanente en que se necesita ayuda de otra persona. Si pone "temporal", es falso.
+of-27-021 | La dependencia se reconoce **donde vives**: lo hace la **Administración autonómica de residencia**, y vale en toda España. Quien reconoce es la comunidad, no el Estado.
+of-27-022 | Primero **grado**, después **bolsillo**. La prioridad se fija por grado de dependencia y, si hay empate, por capacidad económica. El grado manda, el dinero desempata.
+of-27-023 | Mínimo = **lo determina y lo paga el Estado**. Es lo que el Estado garantiza a todos igual. Si la opción dice comunidades autónomas, es la trampa.
+of-27-024 | Ojo con el nombre. Lo acuerdan las administraciones (**Consejo Territorial**) y lo aprueba el **Gobierno**. El que acuerda es el Consejo Territorial.
+of-27-025 | Dato de memoria: cada grado sube. **I: 20 a 37, II: 38 a 64, III: 65 a 94** horas mensuales (dato del aula, no sale de la ley). Mnemotecnia: "veinte, treinta y ocho, sesenta y cinco".
+of-27-026 | Ordenado de menos a más: **I moderada, II severa, III gran dependencia**. No mezcles el orden.
+pr-41-060 | **Limitado (I), extenso (II), generalizado (III)**. Mnemotecnia: "L-E-G". Y apoyo intermitente o limitado = moderada.
+vo-24-007 | **Asistente personal = vida independiente**. Quien te ayuda, pero tú decides.
+vo-24-008 | **Nivel mínimo = el Estado**. Determina el Gobierno, oído el Consejo Territorial.
+vo-24-009 | **Sanidad ≠ dependencia**. Un centro médico de atención especializada es un servicio sanitario, no del catálogo de dependencia.
+vo-24-011 | **Una vez al día = I moderada**. Escala: una, dos-tres, varias.
+vo-25-009 | La ley crea un **sistema coordinado** entre el Estado y las comunidades. Garantiza las condiciones básicas de igualdad para todos los dependientes en toda España.
+vo-25-010 | **Tercer sector = ONG y asociaciones**: organizaciones privadas de iniciativa ciudadana sin ánimo de lucro. Primero público, segundo empresa, tercero solidario.
+vo-25-011 | **5 años en total, 2 inmediatos** a la solicitud. Los residentes en España desde cinco años, de los cuales dos son inmediatamente anteriores.
+vo-25-012 | No mezcles nombre y grado: **II = severa**. Si la opción dice II = moderada, o III = severa, está cambiada.
+vo-25-013 | Ojo al **orden**: primero **grado**, luego dinero. Las prestaciones de atención a la dependencia se destinan, a la promoción de la autonomía y atención a la dependencia, y priorizan el servicio.
+vo-25-014 | El corte es **menores de 65**, no mayores. En el catálogo hay "centro de día para menores de 65" y "para mayores". La pregunta busca el que no existe.
+vo-25-015 | Las tres **compatibles con el dinero**: **prevención, promoción de la autonomía y teleasistencia**. Todas las demás prestaciones económicas son incompatibles entre sí y con los servicios.
+au-51-001 | **Vida independiente = decido yo + participo**: la persona con discapacidad ejerce el poder de decisión sobre su propia existencia y participa en la comunidad. Ojo: desde la Ley 4/2026 el art. 2 la describe como un derecho.
+au-51-002 | **70 %** de plantilla con discapacidad en los centros especiales de empleo. Y las **empresas de 50 o más** deben tener un **2 %** (no mezcles los números). Mnemotecnia: "70 en el centro, 2 en la empresa".
+au-51-003 | El informe del Observatorio de discapacidad es **anual**, igual que el de la violencia de género. "Semestral" es la trampa. Mnemotecnia: "observar es anual".
+au-51-004 | **Directa = comparas** (te tratan peor que a otra persona igual). **Indirecta = neutro pero perjudica**. Si hay comparación, es directa.
+au-51-005 | **50 trabajadores y 2 %**. Un 2 de cada 100. Dos cifras que van siempre juntas: 50 y 2.
+au-51-006 | **33 %**, un tercio. Además se asimila: dependencia grado I = 33 %, grados II y III = 65 %. Mnemotecnia: "un tercio, y la dependencia suma".
+au-51-007 | **Observatorio = datos e informes**. **Consejo Nacional = políticas** (con las asociaciones). El Observatorio recopila, sistematiza y difunde información.
+au-51-008 | La Oficina cuelga del **Consejo Nacional**: es su "brazo" especializado y permanente. Si ves "Oficina de ... del Observatorio", es falso.
+au-51-009 | Para quien **no cotiza** (no puede acceder a pensión por su trabajo), la ley prevé ayudas de **movilidad y transporte**. Mnemotecnia: "no cotizo, me ayudan a moverme".
+au-51-010 | La discapacidad **no está solo en la persona**: es persona + barreras del entorno. Quita las barreras y se reduce. Es el modelo social, no el médico.
+au-51-011 | **Acción positiva** = general y específica para un colectivo. **Ajuste razonable** = adaptación puntual para una persona. Mnemotecnia: "positiva a lo grande, ajuste a lo pequeño".
+au-51-012 | **Normalización** = "**lo normal**": mismos sitios, mismos servicios que los demás. Es el principio por el que las personas con discapacidad llevan una vida en igualdad.
+au-51-013 | "**Conducta no deseada**" = acoso. Si la conducta es no deseada y atenta contra la dignidad, es acoso. No es discriminación directa ni indirecta.
+au-51-014 | Tu certificado de discapacidad vale en **toda España**, vivas donde vivas. Se establece reglamentariamente y tiene validez en todo el territorio.
+au-51-015 | Ejemplo: despiden a una madre porque su hijo tiene discapacidad. Ella no la tiene, pero la discriminan por **estar relacionada** con él. Eso es **discriminación por asociación**.
+au-51-016 | **Independiente = decido yo**. Vida independiente = la persona con discapacidad ejerce el poder de decisión sobre su vida.
+au-51-017 | **Aparentemente neutro** otra vez = indirecta. Igual que en la ley de igualdad entre mujeres y hombres. Un entorno, producto o servicio neutro con efecto desigual.
+au-51-018 | Art. 6 = **libertad en la toma de decisiones**: decidir tú, con apoyo si hace falta. Ejercicio de derechos de acuerdo con ese principio.
+au-51-019 | Inclusión social = **cohesión social**. "Que quepan todos": la sociedad permite que todas las personas participen. Hoy el art. 2 la define como proceso que asegura presencia, participación y acceso.
+au-51-020 | **Accesibilidad** = el resultado. **Diseño universal** = la forma de conseguirlo. **Ajuste razonable** = el parche para una persona concreta. Tres niveles: resultado, método, excepción.
+c11-i1-015 | **Certificado de discapacidad = válido en toda España**. Y la colocación y orientación es de los **servicios públicos de empleo**. Dos datos, un solo artículo.
+c11-i2-005 | **Relación con otra persona** = asociación. Cuando te discriminan por estar vinculado a alguien con discapacidad, es discriminación por asociación.
+c11-i2-006 | "**Comprensibles y utilizables**" = accesibilidad. Es la condición que deben cumplir entornos, bienes y servicios para poder ser usados por todos.
+c11-i2-007 | **Diálogo civil = las asociaciones participan** en las políticas. Es el principio por el que las organizaciones representativas de personas con discapacidad intervienen en las decisiones.
+c11-i3-015 | La reserva también existe en el empleo **público**, no solo en las empresas. Verdadero: en las ofertas de empleo público se reserva un cupo para personas con discapacidad.
+c11-i3-016 | La ley es de **no discriminación**: nunca prohíbe participar a quien tiene discapacidad. Falso. Si ves "no podrán", sospecha.
+c11-i4-005 | **Consejo Nacional = interministerial + consultivo + asociaciones**. Tres palabras que lo definen. Es el órgano colegiado donde colabora el movimiento asociativo con la AGE.
+c11-i4-006 | **Recopilar, sistematizar, difundir información** = Observatorio. Es un instrumento técnico de la AGE para orientar las políticas públicas.
+c11-i5-011 | **33 %**, un tercio. Cuando veas 40, 50 o 75, es trampa. El 65 % es la discapacidad severa, no el umbral general.
+c11-i5-012 | **70 %** de la plantilla en los centros especiales de empleo. Mnemotecnia: "setenta por ciento centro".
+c11-i5-013 | **50 y 2 %**. Empresas de 50 o más trabajadores reservan al menos el 2 % para personas con discapacidad.
+of-28-001 | El umbral es **50**, como en la ley de igualdad (plan de igualdad). Dos leyes, mismo número. Empresas públicas y privadas de 50 o más trabajadores.
+of-28-002 | **Consejo Nacional** reúne a asociaciones y ministerios. **Oficina** = su equipo permanente que hace el trabajo diario y promueve la igualdad de oportunidades.
+of-28-003 | **Órgano colegiado interministerial, consultivo, con asociaciones** = Consejo Nacional de la Discapacidad. Las tres palabras clave lo identifican.
+of-28-004 | **2 %**. Empresas de 50 o más trabajadores: al menos el 2 % de la plantilla con discapacidad.
+of-28-005 | **70 %** de plantilla con discapacidad en los centros especiales de empleo. Mnemotecnia: "setenta".
+of-28-006 | **Normalización = "lo normal" para todos**: los mismos lugares, ámbitos, bienes y servicios disponibles para cualquier persona.
+of-28-007 | Cuatro principios del art. 2: **normalización** (lo mismo que todos), **inclusión** (cohesión), **transversalidad** (todas las políticas), **diálogo civil** (las asociaciones participan).
+of-28-008 | **Inclusión = "que quepan todos"**: la sociedad debe permitir que todas las personas participen. Normalización es que sea lo normal, inclusión es que encajes.
+of-28-009 | **33 %**. El mismo número en las dos preguntas. Un tercio de discapacidad como umbral general.
+pr-41-059 | **Independiente = decido yo**. Vida independiente = poder de decisión sobre la propia existencia.
+vo-24-013 | "Mismos lugares, ámbitos, bienes y servicios" = **normalización**. Si pone "diferentes", falla.
+vo-24-015 | Art. 6 = **libertad de decidir**. El ejercicio de los derechos se hará con libertad en la toma de decisiones.
+vo-24-016 | **50 y 2 %**. Empresas de 50 o más trabajadores deben reservar el 2 %, con excepciones y medidas alternativas.
+vo-24-017 | **Interministerial + consultivo + asociaciones** = Consejo Nacional de la Discapacidad. No el Observatorio ni la Oficina.
+vo-24-018 | **70 %** de plantilla. Mnemotecnia: "setenta, centro especial".
+vo-25-016 | **Accesibilidad** = condición. **Diseño universal** = cómo hacerlo. **Ajustes razonables** = para una persona concreta. Si la pregunta habla de "condición", es accesibilidad.
+vo-25-017 | Lee con calma: una sola palabra, "no", cambia la definición. En las preguntas de "incorrecta" busca palabras negativas pegadas a la definición correcta.
+vo-25-018 | **Normalización = mismos sitios y servicios**. Si la definición habla de "espacios exclusivos", es falsa.
+vo-25-019 | **Transporte**, no alojamiento. El subsidio es de movilidad y compensación por gastos de **transporte**. Una palabra cambiada.
+vo-25-020 | **50 o más** (nunca "o menos") y 2 %. La cuota es para empresas de 50 o más trabajadores.
+vo-25-021 | No mezcles las dos leyes: el **Comité Consultivo** es de dependencia; el **Consejo Nacional** y el **Observatorio** son de discapacidad. Cada órgano, su ley.
+au-52-001 | Esta ley es la **más amplia** de las de igualdad: protege a todos, también a quienes están en situación irregular. Sin importar nacionalidad, edad o situación administrativa.
+au-52-002 | Diferencias de trato válidas = **finalidad legítima + criterios razonables y objetivos**. Las dos piezas, juntas. Si falta una, la diferencia es discriminatoria.
+au-52-003 | **Público y privado**, **persona física y jurídica**. La ley se aplica a todos. Las opciones que limitan a un sector son falsas.
+au-52-004 | **Informador + transversal**: dos palabras que se repiten en todas las leyes de igualdad. El derecho a la igualdad de trato informa todo el ordenamiento.
+au-52-005 | Lista corta de "faltas": **directa, indirecta, asociación, error, múltiple, interseccional**. Todas son discriminación. Mnemotecnia: "D-I-A-E-M-I".
