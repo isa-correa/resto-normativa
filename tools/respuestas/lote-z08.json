@@ -1,0 +1,434 @@
+{
+ "of-24-011": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64.1 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La Mesa General negocia con la Administración, pero el Plan lo aprueba el **Gobierno**.",
+   "Es esta. El **Gobierno** aprueba el Plan al inicio de cada legislatura (**art. 64.1**).",
+   "No. El Congreso legisla y controla, no aprueba este plan.",
+   "No. Esa \"Comisión Técnica\" no lo aprueba."
+  ],
+  "ojo": "Truco: un plan de la AGE lo aprueba **quien gobierna la AGE**: el Gobierno. Y se negocia antes con los sindicatos."
+ },
+ "of-24-012": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El I Plan es anterior.",
+   "No. El II Plan también es anterior.",
+   "Es esta. El Acuerdo del Consejo de Ministros del 9 de diciembre de 2020 aprueba el **III Plan** para la igualdad de género en la AGE.",
+   "No. No hay IV Plan en esa fecha."
+  ],
+  "ojo": "Truco: dato de memoria, no sale de la ley. El III Plan es de **2020**. Si lo ves con esa fecha, piensa \"tres\"."
+ },
+ "of-24-013": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 49 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Dice \"acción positiva\", pero el art. 49 habla de **medidas de fomento**.",
+   "No. Las de 50 o más ya están **obligadas**, no hace falta fomentar.",
+   "Es esta. El Gobierno establece **medidas de fomento** dirigidas a las **pymes** (**art. 49**).",
+   "No. No son medidas de acción positiva ni se dirigen a cualquier empresa."
+  ],
+  "ojo": "Truco: planes **voluntarios** = pymes = **fomento**. Planes **obligatorios** = 50 o más trabajadores."
+ },
+ "of-24-014": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 6.1 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El acoso sexual es un comportamiento sexual.",
+   "No. El acoso por razón de sexo es un comportamiento hostil, no un trato menos favorable comparado.",
+   "Es esta. Trato menos favorable que otra persona en situación comparable, **por sexo** = **discriminación directa** (**art. 6.1**).",
+   "No. La indirecta es la norma \"aparentemente neutra\"."
+  ],
+  "ojo": "Truco: **comparable + menos favorable + por sexo** = directa."
+ },
+ "of-24-015": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Ministerio de Igualdad propone, pero no aprueba.",
+   "Es esta. El **Gobierno** (art. 64).",
+   "No. No es el Congreso.",
+   "No. Hacienda y Función Pública tampoco."
+  ],
+  "ojo": "Truco: el Plan lo aprueba el Gobierno **entero**, no un ministerio."
+ },
+ "of-24-016": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 52 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los órganos constitucionales (Tribunal Constitucional, CGPJ...) no los designa el Gobierno solo, y no es el supuesto del art. 52.",
+   "Es esta. El Gobierno atiende a la presencia equilibrada en los **órganos directivos de la AGE y organismos vinculados** cuya designación le corresponda (**art. 52**).",
+   "No. Los consejos de administración de sociedades cotizadas son privados.",
+   "No. Se dice \"órganos directivos\", no \"órganos superiores\"."
+  ],
+  "ojo": "Truco: \"órganos directivos\" es la palabra exacta. Superior ≠ directivo."
+ },
+ "of-24-017": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 7.2 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El acoso sexual es de **naturaleza sexual**.",
+   "Es esta. **Acoso por razón de sexo**: conducta **en función del sexo** que atenta contra la dignidad y crea un entorno hostil (**art. 7.2**).",
+   "No. La directa es un trato desfavorable comparado.",
+   "No. La indirecta es la norma aparentemente neutra."
+  ],
+  "ojo": "Truco: en función del **sexo** (ser mujer u hombre) = acoso **por razón de sexo**. De **naturaleza sexual** = acoso **sexual**."
+ },
+ "of-24-018": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64.3 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es el Ministerio de Igualdad ni al final de legislatura.",
+   "No. Cada dos años no es.",
+   "Es esta. Lo evalúa el **Consejo de Ministros, anualmente** (**art. 64.3**).",
+   "No. No es el Instituto de la Mujer."
+  ],
+  "ojo": "Truco: aprueba **Gobierno**, evalúa **Consejo de Ministros**, cada **año**."
+ },
+ "of-24-019": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 19 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es \"solo\": además, se aprueba en el Consejo de Ministros, no en las Cortes.",
+   "Es esta. El informe de impacto de género acompaña a los **proyectos de disposiciones de carácter general** y a los **planes de especial relevancia económica, social, cultural y artística** que apruebe el **Consejo de Ministros** (**art. 19**).",
+   "No. Añade \"de carácter nacional\" y condiciona a que incluyan medidas de igualdad, que no es lo que dice.",
+   "No. Es obligatorio siempre, no solo si el plan trae medidas de igualdad."
+  ],
+  "ojo": "Truco: el informe se hace **siempre**, tenga o no medidas de igualdad. Es justo para ver qué efecto tendría en hombres y mujeres."
+ },
+ "of-24-020": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 7.2 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Acoso por razón de sexo: comportamiento **en función del sexo** que atenta contra la dignidad y crea entorno hostil (**art. 7.2**).",
+   "No. Eso mezcla \"naturaleza sexual\" con trato menos favorable.",
+   "No. Eso es el acoso **sexual** (art. 7.1).",
+   "No. Eso es la discriminación **directa**."
+  ],
+  "ojo": "Truco: busca la palabra **\"en función del sexo\"** para el acoso por razón de sexo."
+ },
+ "of-24-021": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 55 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La opción confunde las vacaciones con las incapacidades. No es lo que dice el art. 55.",
+   "No. El Plan no se aprueba **anualmente**, sino al inicio de cada legislatura.",
+   "Es esta. Las convocatorias de pruebas selectivas van con **informe de impacto de género**, salvo urgencia (**art. 55**).",
+   "No. La preferencia es de **un año**, no dos."
+  ],
+  "ojo": "Truco: tres detalles con trampa: **convocatoria = informe de impacto**, Plan **cada legislatura** (no anual), preferencia **un año**."
+ },
+ "of-24-022": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 6.2 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Disposición, criterio o práctica **aparentemente neutros** que ponen a un sexo en desventaja = **discriminación indirecta** (**art. 6.2**).",
+   "No. Acoso por razón de sexo es una conducta hostil.",
+   "No. Acoso sexual es de naturaleza sexual.",
+   "No. La directa es el trato peor por sexo."
+  ],
+  "ojo": "Truco: **aparentemente neutro** = indirecta, siempre."
+ },
+ "of-24-023": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 6.1 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Esa definición es de la discriminación **directa**, no de la indirecta.",
+   "Es esta. Se encuentra una persona tratada **por su sexo** de forma menos favorable que otra comparable = **directa** (**art. 6.1**).",
+   "No. El acoso sexual es otra cosa.",
+   "No. Tampoco es acoso por razón de sexo."
+  ],
+  "ojo": "Truco: cuando repiten la misma definición con distinto nombre, fíjate en el **nombre**: la definición es de la **directa**."
+ },
+ "of-24-024": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 45 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. 25 personas es poco: no es el umbral.",
+   "Es esta. **50 trabajadores**: a partir de ahí, plan de igualdad obligatorio (**art. 45**).",
+   "No. 200 era un umbral anterior (antes de la reforma de 2019).",
+   "No. 100 fue un umbral transitorio."
+  ],
+  "ojo": "Truco: la reforma bajó el umbral por fases (250, 150, 100) hasta **50**. Hoy son **50**."
+ },
+ "of-24-025": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. \"Cuando sea necesario\" no es plazo.",
+   "No. No es cada dos años.",
+   "Es esta. **Al inicio de cada legislatura** (**art. 64**).",
+   "No. No es anual."
+  ],
+  "ojo": "Truco: cada **legislatura**, no cada año."
+ },
+ "of-25-001": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Arts. 2 y 7 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Se aplica a personas físicas **y jurídicas**.",
+   "Es esta. La ley **distingue** entre acoso sexual y acoso por razón de sexo (**art. 7**).",
+   "No. Transversalidad no es esa definición (esa es la discriminación directa).",
+   "No. No impone paridad en los mandos de las Fuerzas Armadas."
+  ],
+  "ojo": "Truco: **dos acosos** en la ley: sexual (contenido sexual) y por razón de sexo (por ser hombre o mujer)."
+ },
+ "of-25-002": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Arts. 19, 52 y 55 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No, es verdadera. Las convocatorias llevan informe de impacto de género (**art. 55**).",
+   "No, es verdadera. Los proyectos de disposiciones generales llevan informe de impacto (**art. 19**).",
+   "Es esta, la falsa. No hay una regla de **paridad** en el nombramiento de profesores en cursos de formación.",
+   "No, es verdadera. El Gobierno atiende a la presencia equilibrada en los órganos directivos (**art. 52**)."
+  ],
+  "ojo": "Truco: la ley habla de **presencia equilibrada** (60/40), no de \"paridad\" estricta del 50 %, y no en todo sitio."
+ },
+ "of-25-003": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es anual.",
+   "No. Tampoco, ni es a propuesta de ese ministerio.",
+   "Es esta. El **Gobierno** lo aprueba **al inicio de cada legislatura** (**art. 64**).",
+   "No. No lo aprueba el Presidente él solo: es el Gobierno."
+  ],
+  "ojo": "Truco: Gobierno (órgano colegiado) y legislatura. Dos palabras clave."
+ },
+ "of-25-004": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 44 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **art. 44** reconoce a los padres un **permiso y una prestación por paternidad**.",
+   "No. \"Subsidio especial\" no es la figura.",
+   "No. La excedencia por interés particular es otra cosa.",
+   "No. La reducción de jornada \"de al menos la mitad\" no es lo que dice."
+  ],
+  "ojo": "Truco: **conciliación**: permiso y prestación por paternidad (art. 44)."
+ },
+ "of-25-005": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 15 de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es sectorial.",
+   "Es esta. **Transversal** (**art. 15**).",
+   "No. \"Vertical\" no es.",
+   "No. \"Elemental\" tampoco."
+  ],
+  "ojo": "Truco: transversal = recorre todo."
+ },
+ "of-25-006": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 6.2 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Indirecta: disposición, criterio o práctica **aparentemente neutros** que ponen a un sexo en desventaja particular (**art. 6.2**).",
+   "No. Esa es la directa.",
+   "No. Esa es el acoso sexual.",
+   "No. Esa es el acoso por razón de sexo."
+  ],
+  "ojo": "Truco: cuatro definiciones, cuatro nombres. Memoriza una palabra clave de cada una: **neutro** (indirecta), **comparable** (directa), **sexual** (acoso sexual), **en función del sexo** (acoso por razón de sexo)."
+ },
+ "of-25-007": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Arts. 2 y 3 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es solo para las de 50 o más: todas respetan la igualdad.",
+   "No. Tampoco las de 50 o menos.",
+   "Es esta. **Todas las empresas** tienen que respetar la igualdad de trato. Lo que cambia con los 50 trabajadores es la obligación del **plan de igualdad**.",
+   "No. No es solo en el empleo público."
+  ],
+  "ojo": "Truco: **igualdad de trato = todas**. **Plan de igualdad obligatorio = 50 o más**. Son dos cosas."
+ },
+ "of-25-008": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 60 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Un año** de preferencia en los cursos (**art. 60**).",
+   "No. No son dos años.",
+   "No. No son dieciocho meses.",
+   "No. 16 semanas es el permiso de nacimiento, no la preferencia en cursos."
+  ],
+  "ojo": "Truco: **1 año** de preferencia. 16 semanas es otra cosa (el permiso)."
+ },
+ "of-25-009": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se elabora anualmente.",
+   "No. No lo aprueba ese ministerio: lo aprueba el Gobierno.",
+   "No. No lo evalúa esa Agencia ni semestralmente.",
+   "Es esta. El Plan se **negocia con la representación legal de los empleados públicos** (**art. 64**)."
+  ],
+  "ojo": "Truco: Plan de la AGE: **se negocia** con los sindicatos, **lo aprueba** el Gobierno, **lo evalúa** el Consejo de Ministros cada año."
+ },
+ "of-25-010": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 45 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No son todas.",
+   "No. 100 no.",
+   "No. 250 no.",
+   "Es esta. **50 o más trabajadores** (**art. 45**)."
+  ],
+  "ojo": "Truco: **50**."
+ },
+ "of-25-011": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 3 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Igualdad de trato = **ausencia de toda discriminación directa o indirecta** por sexo, y especialmente por maternidad, obligaciones familiares y estado civil (**art. 3**).",
+   "No. Solo la directa se queda corta: también la indirecta.",
+   "No. \"Tratar como iguales\" no es la definición.",
+   "No. Al revés: la ley tiene en cuenta las diferencias de partida (por eso hay acciones positivas)."
+  ],
+  "ojo": "Truco: la fórmula: **sin discriminación directa ni indirecta** y las **tres causas**."
+ },
+ "of-25-012": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 60 de la LO 3/2007",
+  "correcta": 2,
+  "justificaciones": [
+   "No. 6 meses no.",
+   "No. 9 meses no.",
+   "Es esta. **Un año** (**art. 60**).",
+   "No. Dos años no."
+  ],
+  "ojo": "Truco: **1 año**."
+ },
+ "of-25-013": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 45 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **50 o más** (**art. 45**).",
+   "No. 150 no.",
+   "No. 100 no.",
+   "No. 250 no."
+  ],
+  "ojo": "Truco: en el 2007 eran 250. Hoy son **50**."
+ },
+ "of-25-014": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Arts. 51 a 61 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No, sí es medida. Informe de impacto de género en las convocatorias (art. 55).",
+   "No, sí es medida. Preferencia de un año tras el permiso (art. 60).",
+   "No, sí es medida. Cursos de formación en igualdad (art. 61).",
+   "Es esta. **No** hay un porcentaje del 50 % de mujeres directivas. La ley habla de **presencia equilibrada** (60/40)."
+  ],
+  "ojo": "Truco: cuando veas \"al menos el 50 por ciento\" como obligación, sospecha: la ley dice **60/40**."
+ },
+ "of-25-015": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Arts. 6, 7 y 15 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No, sí están definidos. Discriminación directa e indirecta (art. 6).",
+   "No, sí están definidos. Acoso sexual y por razón de sexo (art. 7).",
+   "No, sí está definido. Transversalidad (art. 15).",
+   "Es esta. \"**Heterotutela institucional**\" no existe en la ley. Es un invento."
+  ],
+  "ojo": "Truco: si una palabra rara suena a máquina, probablemente la han inventado. La ley usa palabras **normales**."
+ },
+ "of-25-016": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 14 de la LO 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No, sí es criterio. Protección de la maternidad (art. 14).",
+   "No, sí es criterio. Lenguaje no sexista en la Administración.",
+   "No, sí es criterio. Corresponsabilidad en las labores domésticas.",
+   "Es esta, la falsa. No hay \"participación mayoritaria de mujeres en las candidaturas\": el art. 14 habla de **participación equilibrada**."
+  ],
+  "ojo": "Truco: la palabra mágica es **equilibrada**, nunca \"mayoritaria\"."
+ },
+ "of-25-017": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 8 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Embarazo o maternidad = **discriminación directa por razón de sexo** (**art. 8**).",
+   "No. No es indirecta.",
+   "No. No es acoso sexual.",
+   "No. No es acoso laboral."
+  ],
+  "ojo": "Truco: embarazo o maternidad = **directa**."
+ },
+ "of-25-018": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Disposición adicional primera de la LO 3/2007",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Dos tercios es el 66 %, demasiado.",
+   "Es esta. Cada sexo **no supera el 60 % ni baja del 40 %** (DA 1ª).",
+   "No. El 50 % exacto no.",
+   "No. La ley sí lo contempla."
+  ],
+  "ojo": "Truco: **60 / 40**."
+ },
+ "of-25-019": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Arts. 13 y 52 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El Gobierno atiende a la **presencia equilibrada** en los órganos directivos de la AGE (**art. 52**).",
+   "No. La preferencia es de **un año**, no seis meses.",
+   "No. Sí hay excepciones: se admiten diferencias de trato que tengan una finalidad legítima y estén justificadas.",
+   "No. En los procesos **penales** no se invierte la carga de la prueba."
+  ],
+  "ojo": "Truco: \"en ningún caso\" y \"seis meses\" son trampas. La inversión de prueba **no** vale en lo penal."
+ },
+ "of-25-020": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 12 de la LO 3/2007",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. En los litigios de **acoso**, solo la **persona acosada** está legitimada (**art. 12.2**).",
+   "No. No es cualquiera.",
+   "No. Tampoco cualquier persona física o jurídica.",
+   "No. Tampoco las personas jurídicas."
+  ],
+  "ojo": "Truco: art. 12.1 = **cualquier persona** para la igualdad en general. Art. 12.2 = **solo la acosada** en acoso."
+ },
+ "pr-42-018": {
+  "bloque": "igualdad-lo3-2007",
+  "precepto": "Art. 64 de la Ley Orgánica 3/2007",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es \"cuando sea necesario\".",
+   "No. No es al inicio de cada año.",
+   "No. No es cada dos años.",
+   "Es esta. **Al inicio de cada legislatura** (**art. 64**)."
+  ],
+  "ojo": "Truco: legislatura."
+ }
+}
