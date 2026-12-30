@@ -1,0 +1,290 @@
+{
+ "c11-i5-011": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 4.2 RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. 75 % no.",
+   "No. 40 % no.",
+   "Es esta. **33 %** o más (**art. 4.2**).",
+   "No. 40 % no."
+  ],
+  "ojo": "Truco: **33 %**, un tercio. Cuando veas 40, 50 o 75, es trampa."
+ },
+ "c11-i5-012": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 43.2 RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Al menos el 70 %** de la plantilla (**art. 43**).",
+   "No. 80 % no.",
+   "No. 50 % no.",
+   "No. No hace falta el 100 %."
+  ],
+  "ojo": "Truco: **70 %**."
+ },
+ "c11-i5-013": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 42.1 RDL 1/2013",
+  "correcta": 3,
+  "justificaciones": [
+   "No. 7 % no.",
+   "No. 5 % no.",
+   "No. Sí existe obligación.",
+   "Es esta. **2 %** (**art. 42.1**). La obligación empieza a partir de 50 trabajadores."
+  ],
+  "ojo": "Truco: **50 y 2 %**."
+ },
+ "of-28-001": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 42 del RDL 1/2013",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No son 40.",
+   "Es esta. **50 o más trabajadores** (**art. 42**).",
+   "No. Hay un umbral.",
+   "No. No son 25."
+  ],
+  "ojo": "Truco: el umbral es **50**, como en la ley de igualdad (plan de igualdad). Dos leyes, mismo número."
+ },
+ "of-28-002": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 74 del RDL 1/2013",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El Consejo Nacional es el órgano colegiado. La que promueve la igualdad de oportunidades, no discriminación y accesibilidad es la **Oficina**, que es su órgano permanente.",
+   "No. La Dirección General de Servicios Sociales no es la de la ley.",
+   "No. La \"Agencia Estatal de Atención a la Discapacidad\" no existe.",
+   "Es esta. La **Oficina de Atención a la Discapacidad** (**art. 56**)."
+  ],
+  "ojo": "Truco: **Consejo Nacional = reúne a asociaciones y ministerios**. **Oficina = su equipo permanente** que hace el trabajo."
+ },
+ "of-28-003": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 5 del RDL 1/2013",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El Observatorio recopila datos.",
+   "No. El Sistema de dependencia es de la Ley 39/2006.",
+   "No. Esa \"Comisión\" no existe.",
+   "Es esta. El **Consejo Nacional de la Discapacidad** (**art. 55**)."
+  ],
+  "ojo": "Truco: **órgano colegiado interministerial, consultivo, con asociaciones** = Consejo Nacional."
+ },
+ "of-28-004": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 42 del RDL 1/2013",
+  "correcta": 1,
+  "justificaciones": [
+   "No. 3 % no.",
+   "Es esta. **2 %** (**art. 42**).",
+   "No. 5 % no.",
+   "No. 7 % no."
+  ],
+  "ojo": "Truco: **2 %**."
+ },
+ "of-28-005": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 43 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **70 %** (**art. 43**).",
+   "No. 60 % no.",
+   "No. 80 % no.",
+   "No. 55 % no."
+  ],
+  "ojo": "Truco: **70 %**."
+ },
+ "of-28-006": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Normalización**: mismos lugares y servicios que cualquier otra persona (**art. 2**).",
+   "No. Accesibilidad universal es la condición de los entornos.",
+   "No. Inclusión social es cohesión.",
+   "No. Transversalidad es meterlo en todas las políticas."
+  ],
+  "ojo": "Truco: **normalización = \"lo normal\" para todos**."
+ },
+ "of-28-007": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Normalización** = vida en igualdad accediendo a los mismos lugares, ámbitos, bienes y servicios.",
+   "No. Eso es la **transversalidad**.",
+   "No. Eso es la **inclusión social**.",
+   "No. Eso es la **vida independiente**."
+  ],
+  "ojo": "Truco: cuatro principios del art. 2: normalización (lo mismo que todos), inclusión (cohesión), transversalidad (todas las políticas) y vida independiente (decido yo)."
+ },
+ "of-28-008": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Transversalidad es que las políticas incluyan la discapacidad.",
+   "No. Accesibilidad universal es técnica.",
+   "Es esta. **Inclusión social**: oportunidades y recursos para participar plenamente en cualquier ámbito (**art. 2**).",
+   "No. Diseño universal es la estrategia de diseño."
+  ],
+  "ojo": "Truco: **inclusión = \"que quepan todos\"**."
+ },
+ "of-28-009": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 4.2 del RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. 30 % no.",
+   "No. 35 % no.",
+   "Es esta. **33 %** (**art. 4.2**).",
+   "No. 38 % no."
+  ],
+  "ojo": "Truco: **33**."
+ },
+ "pr-41-059": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del Real Decreto Legislativo 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Accesibilidad universal es la condición de los entornos.",
+   "No. Normalización es acceder a los mismos sitios.",
+   "Es esta. **Vida independiente**.",
+   "No. Inclusión social es cohesión."
+  ],
+  "ojo": "Truco: **independiente = decido yo**."
+ },
+ "vo-24-013": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Normalización**.",
+   "No. Accesibilidad universal.",
+   "No. Inclusión social.",
+   "No. Transversalidad."
+  ],
+  "ojo": "Truco: \"mismos lugares, ámbitos, bienes y servicios\" = normalización."
+ },
+ "vo-24-015": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 6.1 del RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Diseño universal es una estrategia.",
+   "No. Normalización es otro principio.",
+   "Es esta. **Libertad en la toma de decisiones** (**art. 6.1**).",
+   "No. Igualdad de oportunidades no es el principio del art. 6."
+  ],
+  "ojo": "Truco: art. 6 = **libertad de decidir**."
+ },
+ "vo-24-016": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 42 del RDL 1/2013",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No son 40 trabajadores.",
+   "Es esta. **50 o más** y **2 %** (**art. 42**).",
+   "No. Hay umbral.",
+   "No. Es 2 %, no 3 %, y hay umbral."
+  ],
+  "ojo": "Truco: **50 y 2 %**."
+ },
+ "vo-24-017": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 5 del RDL 1/2013",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El Observatorio recopila datos.",
+   "No. El Sistema de dependencia es otra cosa.",
+   "No. Esa \"Comisión\" no existe.",
+   "Es esta. **Consejo Nacional de la Discapacidad**."
+  ],
+  "ojo": "Truco: interministerial + consultivo + asociaciones."
+ },
+ "vo-24-018": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 43 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **70 %**.",
+   "No. 60 %.",
+   "No. 80 %.",
+   "No. 55 %."
+  ],
+  "ojo": "Truco: **70 %**."
+ },
+ "vo-25-016": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso describe la **transversalidad** o la estrategia de acción.",
+   "No. Eso es el **diseño universal**.",
+   "Es esta. **Accesibilidad universal**: condición de entornos, procesos, bienes, productos y servicios (**art. 2.k**).",
+   "No. Eso son los **ajustes razonables**."
+  ],
+  "ojo": "Truco: **accesibilidad** = condición. **Diseño** = cómo hacerlo. **Ajustes** = para una persona concreta."
+ },
+ "vo-25-017": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta, la incorrecta. Vida independiente es que la persona **sí** ejerce el poder de decisión. La opción dice \"no ejerce\".",
+   "Es correcta. Diálogo civil.",
+   "Es correcta. Discriminación directa.",
+   "Es correcta. Discriminación por asociación."
+  ],
+  "ojo": "Truco: lee con calma: una sola palabra, \"no\", cambia la definición. En las preguntas de \"incorrecta\" busca palabras negativas."
+ },
+ "vo-25-018": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Normalización** (**art. 2**).",
+   "No. Eso es el **acoso**.",
+   "No. Eso es **igualdad de oportunidades**.",
+   "No. Eso es la definición de **discapacidad**."
+  ],
+  "ojo": "Truco: normalización = mismos sitios y servicios."
+ },
+ "vo-25-019": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 8 del RDL 1/2013",
+  "correcta": 1,
+  "justificaciones": [
+   "Es correcta (sí forma parte). Asistencia sanitaria y prestación farmacéutica.",
+   "Es esta, la incorrecta. El subsidio es de **movilidad y compensación por gastos de transporte**, no de \"alojamiento\".",
+   "Es correcta. Recuperación profesional.",
+   "Es correcta. Rehabilitación y habilitación profesionales."
+  ],
+  "ojo": "Truco: **transporte**, no alojamiento. Una palabra cambiada."
+ },
+ "vo-25-020": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 42 del RDL 1/2013",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No es 7 %.",
+   "No. No son 250.",
+   "No. No es \"50 o menos\".",
+   "Es esta. **50 o más trabajadores y 2 %** (**art. 42**)."
+  ],
+  "ojo": "Truco: **50 o más** (nunca \"o menos\")."
+ },
+ "vo-25-021": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 73 del RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso es el **Consejo Nacional**.",
+   "No. La \"Autoridad Independiente para la Discapacidad\" no es la Oficina.",
+   "Es esta. El **Observatorio Estatal** es un instrumento técnico de la AGE (**art. 73**).",
+   "No. El Comité Consultivo es de la **Ley 39/2006** (dependencia), no de esta ley."
+  ],
+  "ojo": "Truco: no mezcles las dos leyes: el **Comité Consultivo** es de dependencia; el **Consejo Nacional** y el **Observatorio** son de discapacidad."
+ }
+}

@@ -1,0 +1,332 @@
+{
+ "au-51-001": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Vida independiente**: la persona con discapacidad **decide sobre su propia existencia** y participa en la vida de su comunidad (**art. 2**).",
+   "No. Eso es la **normalización**: acceder a los mismos sitios y servicios que cualquiera.",
+   "No. Eso es la **inclusión social**: valores compartidos y cohesión.",
+   "No. Se parece, pero la definición habla de decidir **y participar en la comunidad**, no solo de decidir sin intromisiones."
+  ],
+  "ojo": "Truco: **vida independiente = decido yo + participo**. Ojo: desde la Ley 4/2026 el art. 2 la describe como un derecho de autodeterminación (cómo, dónde y con quién vivir), pero la idea es la misma: decidir tú."
+ },
+ "au-51-002": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 43 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La plantilla de los centros especiales de empleo la forma el mayor número posible de personas con discapacidad y, **en todo caso, el 70 %** (**art. 43**).",
+   "No. 60 % se queda corto.",
+   "No. 50 % se queda corto.",
+   "No. 80 % es demasiado."
+  ],
+  "ojo": "Truco: **70 %** de plantilla con discapacidad. Y las **empresas de 50 o más** deben tener un **2 %** (no mezcles). Ahora el art. 43 las llama \"empresas para la inclusión laboral\", pero el 70 % sigue igual."
+ },
+ "au-51-003": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Arts. 2 y 73 del RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "Es correcta. Discriminación directa: trato menos favorable que otra persona en situación análoga por motivo de discapacidad.",
+   "Es correcta. El Observatorio Estatal es un instrumento técnico de la AGE.",
+   "Es esta, la falsa. El informe del Observatorio no es **semestral**, es **anual** (**art. 73**).",
+   "Es correcta. El **diálogo civil** es una de las definiciones del art. 2."
+  ],
+  "ojo": "Truco: informe del Observatorio de discapacidad = **anual**, igual que el de la violencia de género."
+ },
+ "au-51-004": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Discriminación directa**: trato menos favorable que otra persona en situación análoga por motivo de discapacidad (**art. 2**).",
+   "No. Eso es **acoso**.",
+   "No. Eso es **discriminación indirecta**.",
+   "No. Eso es **discriminación por asociación**."
+  ],
+  "ojo": "Truco: **directa = comparas** (peor que otra persona igual). **Indirecta = neutro pero perjudica**. **Asociación = por tu relación** con alguien con discapacidad. **Acoso = conducta no deseada**."
+ },
+ "au-51-005": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 42 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las empresas de **50 o más trabajadores** deben tener **al menos un 2 %** de personas con discapacidad (**art. 42**).",
+   "No. 3 % no.",
+   "No. 4 % no.",
+   "No. Sí lo contempla."
+  ],
+  "ojo": "Truco: **50 trabajadores y 2 %**. Es un 2 de cada 100."
+ },
+ "au-51-006": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 4.2 del RDL 1/2013",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Sí establece porcentaje.",
+   "No. 50 % no.",
+   "No. 35 % no.",
+   "Es esta. **33 %** o más (**art. 4.2**)."
+  ],
+  "ojo": "Truco: **33 %**, un tercio. Además se asimila: dependencia grado I = 33 %, grados II y III = 65 %."
+ },
+ "au-51-007": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 73 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **Observatorio Estatal de la Discapacidad** recopila, sistematiza y difunde la información (**art. 73**).",
+   "No. La \"Comisión Mixta\" no existe.",
+   "No. El Consejo Nacional define políticas, no recopila datos.",
+   "No. El \"Comité Asesor\" no existe."
+  ],
+  "ojo": "Truco: **Observatorio = datos e informes**. **Consejo Nacional = políticas** (con las asociaciones)."
+ },
+ "au-51-008": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 56 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La Oficina (hoy \"de Atención a la Discapacidad\") es un **órgano del Consejo Nacional de la Discapacidad** (**art. 56**).",
+   "No. No es del Observatorio.",
+   "No. No es de la Secretaría de Estado.",
+   "No. No es un órgano del Ministerio con rango de Dirección General."
+  ],
+  "ojo": "Truco: la Oficina cuelga del **Consejo Nacional**: es su \"brazo\" especializado y permanente."
+ },
+ "au-51-009": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 52 del RDL 1/2013",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No es una ayuda a la manutención.",
+   "Es esta. Quienes no trabajan y no están en la Seguridad Social tienen un **subsidio de movilidad y compensación por gastos de transporte**.",
+   "No. La exención de cotización a cuidadores no es esto.",
+   "No. El IPREM no es el sistema de cobertura aquí."
+  ],
+  "ojo": "Truco: para quien **no cotiza**, la ley prevé ayudas de **movilidad y transporte**."
+ },
+ "au-51-010": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2.a del RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso no es la definición: la ley dejó de hablar de \"incapacidad para el trabajo\".",
+   "No. Eso casi es \"vida independiente\" al revés.",
+   "Es esta. **Discapacidad**: situación que resulta de la **interacción** entre personas con deficiencias previsiblemente permanentes y **barreras** que limitan su participación (**art. 2.a**).",
+   "No. Sí la define."
+  ],
+  "ojo": "Truco: la discapacidad **no está solo en la persona**: es persona + barreras del entorno. Quita las barreras y se reduce."
+ },
+ "au-51-011": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2.g del RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. \"Correctivas\" no es el término.",
+   "No. \"Compensatorias\" no es el término.",
+   "Es esta. **Medidas de acción positiva** (**art. 2.g**): evitan o compensan desventajas y aceleran la igualdad de hecho.",
+   "No. Los **ajustes razonables** son adaptaciones concretas en un caso."
+  ],
+  "ojo": "Truco: **acción positiva** = general y específica para un colectivo. **Ajuste razonable** = adaptación puntual para una persona."
+ },
+ "au-51-012": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El diseño universal es hacer las cosas utilizables por todos desde el principio.",
+   "No. Vida independiente es decidir tú.",
+   "Es esta. **Normalización**: llevar una vida en igualdad accediendo a los mismos lugares y servicios que cualquiera (**art. 2**).",
+   "No. Inclusión social es compartir valores y cohesión."
+  ],
+  "ojo": "Truco: normalización = \"**lo normal**\": mismos sitios, mismos servicios."
+ },
+ "au-51-013": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2.g del RDL 1/2013",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Indirecta es la norma neutra que perjudica.",
+   "No. Directa es trato peor.",
+   "No. Por asociación es por relación con otra persona.",
+   "Es esta. **Acoso**: conducta no deseada relacionada con la discapacidad que atenta contra la dignidad o crea entorno hostil (**art. 2**)."
+  ],
+  "ojo": "Truco: **conducta no deseada** = acoso."
+ },
+ "au-51-014": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 4.3 del RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Le falta lo importante: que el certificado vale en todo el territorio nacional.",
+   "No. No vale solo en la comunidad autónoma.",
+   "Es esta. Se hace **reglamentariamente** y tiene validez en **todo el territorio nacional** (**art. 4.3**).",
+   "No. No es solo local ni por ley."
+  ],
+  "ojo": "Truco: tu certificado de discapacidad vale en **toda España**, vivas donde vivas."
+ },
+ "au-51-015": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Eso es la igualdad de oportunidades.",
+   "Es esta. **Discriminación por asociación**: trato discriminatorio a una persona o grupo por su **relación con otra** persona con discapacidad (**art. 2**).",
+   "No. Eso es la indirecta.",
+   "No. Eso es la directa."
+  ],
+  "ojo": "Truco: ejemplo: despiden a una madre porque su hijo tiene discapacidad. Ella no la tiene, pero la discriminan por **asociarse** con él."
+ },
+ "au-51-016": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Inclusión social es compartir valores y cohesión.",
+   "No. Accesibilidad universal es que los entornos sean utilizables.",
+   "No. Normalización es acceder a los mismos sitios.",
+   "Es esta. **Vida independiente** (**art. 2**)."
+  ],
+  "ojo": "Truco: independiente = **decido yo**."
+ },
+ "au-51-017": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Eso es el acoso.",
+   "No. Eso es la discriminación por asociación.",
+   "No. Eso es la definición de discapacidad.",
+   "Es esta. **Discriminación indirecta**: disposición, criterio, práctica, entorno, producto o servicio **aparentemente neutro** que puede perjudicar (**art. 2**)."
+  ],
+  "ojo": "Truco: **aparentemente neutro** otra vez = indirecta. Igual que en la ley de igualdad entre mujeres y hombres."
+ },
+ "au-51-018": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 6 del RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los derechos de las personas con discapacidad se ejercen con **libertad en la toma de decisiones** (**art. 6**).",
+   "No. \"No discriminación\" es otro principio.",
+   "No. \"Independencia\" no es el principio de ese artículo.",
+   "No. \"Igualdad\" tampoco."
+  ],
+  "ojo": "Truco: art. 6 = **libertad en la toma de decisiones**. Es decir, decidir tú, con apoyo si hace falta."
+ },
+ "au-51-019": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Normalización es acceder a los mismos sitios y servicios.",
+   "Es esta. **Inclusión social**: la sociedad promueve valores compartidos orientados al bien común y la cohesión social (**art. 2**).",
+   "No. Accesibilidad universal es técnica: entornos utilizables.",
+   "No. Transversalidad es meter la discapacidad en todas las políticas."
+  ],
+  "ojo": "Truco: inclusión = **cohesión social**. Hoy el art. 2 la define como \"proceso que asegura presencia, participación y progreso de todas las personas\"."
+ },
+ "au-51-020": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 del RDL 1/2013",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Medidas de acción positiva compensan desventajas.",
+   "No. Ajustes razonables son adaptaciones puntuales.",
+   "No. Diseño universal es la **estrategia** para lograrlo.",
+   "Es esta. **Accesibilidad universal**: la condición de que entornos, productos y servicios sean comprensibles y utilizables por todos (**art. 2.k**)."
+  ],
+  "ojo": "Truco: **accesibilidad** = el resultado. **Diseño universal** = la forma de conseguirlo. **Ajuste razonable** = el parche cuando aún no hay accesibilidad."
+ },
+ "c11-i1-015": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Arts. 4.3 y 37 RDL 1/2013",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El grado de discapacidad vale en **todo el territorio**, no solo en la comunidad.",
+   "Es esta. Corresponde a los **servicios públicos de empleo** la orientación y colocación en igualdad de condiciones (**art. 37**)."
+  ],
+  "ojo": "Truco: **certificado de discapacidad = valido en toda España**. Colocación = servicios públicos de empleo."
+ },
+ "c11-i2-005": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2.e RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Directa es trato peor a la persona.",
+   "No. Indirecta es lo neutro que perjudica.",
+   "Es esta. **Discriminación por asociación**: por su relación con otra persona con discapacidad (**art. 2.e**).",
+   "No. Acoso es conducta no deseada."
+  ],
+  "ojo": "Truco: **relación con otra persona** = asociación."
+ },
+ "c11-i2-006": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2.k RDL 1/2013",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Vida independiente es decidir tú.",
+   "No. Normalización es acceder a lo mismo que los demás.",
+   "No. Inclusión social es cohesión.",
+   "Es esta. **Accesibilidad universal** (**art. 2.k**)."
+  ],
+  "ojo": "Truco: **comprensibles y utilizables** = accesibilidad."
+ },
+ "c11-i2-007": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 2 RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Diseño universal es la estrategia de hacer todo accesible.",
+   "No. Ajustes razonables son adaptaciones puntuales.",
+   "Es esta. **Diálogo civil**: las organizaciones de personas con discapacidad y sus familias **participan** en las políticas oficiales (**art. 2**).",
+   "No. Transversalidad es meter la discapacidad en todas las políticas."
+  ],
+  "ojo": "Truco: **diálogo civil = las asociaciones participan** en las políticas."
+ },
+ "c11-i3-015": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 42.2 RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Verdadero: en las ofertas de empleo público **se reserva un cupo** para personas con discapacidad (**art. 42.2**).",
+   "No. Es verdadero."
+  ],
+  "ojo": "Truco: la reserva también existe en el empleo **público**, no solo en las empresas."
+ },
+ "c11-i3-016": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": " RDL 1/2013",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es falso.",
+   "Es esta. Falso: las personas con discapacidad **sí** pueden participar en los espectáculos y actividades recreativas, también los taurinos. No se las excluye."
+  ],
+  "ojo": "Truco: la ley es de **no discriminación**: nunca prohíbe participar a quien tiene discapacidad."
+ },
+ "c11-i4-005": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 55 RDL 1/2013",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El Observatorio recopila datos.",
+   "No. El Consejo de Personas Mayores es de otro colectivo.",
+   "Es esta. El **Consejo Nacional de la Discapacidad** es el órgano colegiado interministerial consultivo (**art. 55**).",
+   "No. El Consejo de ONG es de acción social, en general."
+  ],
+  "ojo": "Truco: **Consejo Nacional = interministerial + consultivo + asociaciones**."
+ },
+ "c11-i4-006": {
+  "bloque": "igualdad-rdl1-2013",
+  "precepto": "Art. 54 RDL 1/2013",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **Observatorio Estatal de la Discapacidad** es el instrumento técnico de la AGE que recopila y difunde la información (**art. 73**).",
+   "No. El Consejo Estatal de Personas Mayores es otro.",
+   "No. El Consejo Nacional es consultivo.",
+   "No. El Consejo Territorial es de cooperación (dependencia)."
+  ],
+  "ojo": "Truco: **recopilar, sistematizar, difundir información** = Observatorio."
+ }
+}

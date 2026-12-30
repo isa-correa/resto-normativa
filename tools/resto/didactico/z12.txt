@@ -1,0 +1,189 @@
+@au-51-001 a
+a: Es esta. **Vida independiente**: la persona con discapacidad **decide sobre su propia existencia** y participa en la vida de su comunidad (**art. 2**).
+b: No. Eso es la **normalización**: acceder a los mismos sitios y servicios que cualquiera.
+c: No. Eso es la **inclusión social**: valores compartidos y cohesión.
+d: No. Se parece, pero la definición habla de decidir **y participar en la comunidad**, no solo de decidir sin intromisiones.
+! Truco: **vida independiente = decido yo + participo**. Ojo: desde la Ley 4/2026 el art. 2 la describe como un derecho de autodeterminación (cómo, dónde y con quién vivir), pero la idea es la misma: decidir tú.
+
+@au-51-002 a
+a: Es esta. La plantilla de los centros especiales de empleo la forma el mayor número posible de personas con discapacidad y, **en todo caso, el 70 %** (**art. 43**).
+b: No. 60 % se queda corto.
+c: No. 50 % se queda corto.
+d: No. 80 % es demasiado.
+! Truco: **70 %** de plantilla con discapacidad. Y las **empresas de 50 o más** deben tener un **2 %** (no mezcles). Ahora el art. 43 las llama "empresas para la inclusión laboral", pero el 70 % sigue igual.
+
+@au-51-003 c
+a: Es correcta. Discriminación directa: trato menos favorable que otra persona en situación análoga por motivo de discapacidad.
+b: Es correcta. El Observatorio Estatal es un instrumento técnico de la AGE.
+c: Es esta, la falsa. El informe del Observatorio no es **semestral**, es **anual** (**art. 73**).
+d: Es correcta. El **diálogo civil** es una de las definiciones del art. 2.
+! Truco: informe del Observatorio de discapacidad = **anual**, igual que el de la violencia de género.
+
+@au-51-004 a
+a: Es esta. **Discriminación directa**: trato menos favorable que otra persona en situación análoga por motivo de discapacidad (**art. 2**).
+b: No. Eso es **acoso**.
+c: No. Eso es **discriminación indirecta**.
+d: No. Eso es **discriminación por asociación**.
+! Truco: **directa = comparas** (peor que otra persona igual). **Indirecta = neutro pero perjudica**. **Asociación = por tu relación** con alguien con discapacidad. **Acoso = conducta no deseada**.
+
+@au-51-005 a
+a: Es esta. Las empresas de **50 o más trabajadores** deben tener **al menos un 2 %** de personas con discapacidad (**art. 42**).
+b: No. 3 % no.
+c: No. 4 % no.
+d: No. Sí lo contempla.
+! Truco: **50 trabajadores y 2 %**. Es un 2 de cada 100.
+
+@au-51-006 d
+a: No. Sí establece porcentaje.
+b: No. 50 % no.
+c: No. 35 % no.
+d: Es esta. **33 %** o más (**art. 4.2**).
+! Truco: **33 %**, un tercio. Además se asimila: dependencia grado I = 33 %, grados II y III = 65 %.
+
+@au-51-007 a
+a: Es esta. El **Observatorio Estatal de la Discapacidad** recopila, sistematiza y difunde la información (**art. 73**).
+b: No. La "Comisión Mixta" no existe.
+c: No. El Consejo Nacional define políticas, no recopila datos.
+d: No. El "Comité Asesor" no existe.
+! Truco: **Observatorio = datos e informes**. **Consejo Nacional = políticas** (con las asociaciones).
+
+@au-51-008 a
+a: Es esta. La Oficina (hoy "de Atención a la Discapacidad") es un **órgano del Consejo Nacional de la Discapacidad** (**art. 56**).
+b: No. No es del Observatorio.
+c: No. No es de la Secretaría de Estado.
+d: No. No es un órgano del Ministerio con rango de Dirección General.
+! Truco: la Oficina cuelga del **Consejo Nacional**: es su "brazo" especializado y permanente.
+
+@au-51-009 b
+a: No. No es una ayuda a la manutención.
+b: Es esta. Quienes no trabajan y no están en la Seguridad Social tienen un **subsidio de movilidad y compensación por gastos de transporte**.
+c: No. La exención de cotización a cuidadores no es esto.
+d: No. El IPREM no es el sistema de cobertura aquí.
+! Truco: para quien **no cotiza**, la ley prevé ayudas de **movilidad y transporte**.
+
+@au-51-010 c
+a: No. Eso no es la definición: la ley dejó de hablar de "incapacidad para el trabajo".
+b: No. Eso casi es "vida independiente" al revés.
+c: Es esta. **Discapacidad**: situación que resulta de la **interacción** entre personas con deficiencias previsiblemente permanentes y **barreras** que limitan su participación (**art. 2.a**).
+d: No. Sí la define.
+! Truco: la discapacidad **no está solo en la persona**: es persona + barreras del entorno. Quita las barreras y se reduce.
+
+@au-51-011 c
+a: No. "Correctivas" no es el término.
+b: No. "Compensatorias" no es el término.
+c: Es esta. **Medidas de acción positiva** (**art. 2.g**): evitan o compensan desventajas y aceleran la igualdad de hecho.
+d: No. Los **ajustes razonables** son adaptaciones concretas en un caso.
+! Truco: **acción positiva** = general y específica para un colectivo. **Ajuste razonable** = adaptación puntual para una persona.
+
+@au-51-012 c
+a: No. El diseño universal es hacer las cosas utilizables por todos desde el principio.
+b: No. Vida independiente es decidir tú.
+c: Es esta. **Normalización**: llevar una vida en igualdad accediendo a los mismos lugares y servicios que cualquiera (**art. 2**).
+d: No. Inclusión social es compartir valores y cohesión.
+! Truco: normalización = "**lo normal**": mismos sitios, mismos servicios.
+
+@au-51-013 d
+a: No. Indirecta es la norma neutra que perjudica.
+b: No. Directa es trato peor.
+c: No. Por asociación es por relación con otra persona.
+d: Es esta. **Acoso**: conducta no deseada relacionada con la discapacidad que atenta contra la dignidad o crea entorno hostil (**art. 2**).
+! Truco: **conducta no deseada** = acoso.
+
+@au-51-014 c
+a: No. Le falta lo importante: que el certificado vale en todo el territorio nacional.
+b: No. No vale solo en la comunidad autónoma.
+c: Es esta. Se hace **reglamentariamente** y tiene validez en **todo el territorio nacional** (**art. 4.3**).
+d: No. No es solo local ni por ley.
+! Truco: tu certificado de discapacidad vale en **toda España**, vivas donde vivas.
+
+@au-51-015 b
+a: No. Eso es la igualdad de oportunidades.
+b: Es esta. **Discriminación por asociación**: trato discriminatorio a una persona o grupo por su **relación con otra** persona con discapacidad (**art. 2**).
+c: No. Eso es la indirecta.
+d: No. Eso es la directa.
+! Truco: ejemplo: despiden a una madre porque su hijo tiene discapacidad. Ella no la tiene, pero la discriminan por **asociarse** con él.
+
+@au-51-016 d
+a: No. Inclusión social es compartir valores y cohesión.
+b: No. Accesibilidad universal es que los entornos sean utilizables.
+c: No. Normalización es acceder a los mismos sitios.
+d: Es esta. **Vida independiente** (**art. 2**).
+! Truco: independiente = **decido yo**.
+
+@au-51-017 d
+a: No. Eso es el acoso.
+b: No. Eso es la discriminación por asociación.
+c: No. Eso es la definición de discapacidad.
+d: Es esta. **Discriminación indirecta**: disposición, criterio, práctica, entorno, producto o servicio **aparentemente neutro** que puede perjudicar (**art. 2**).
+! Truco: **aparentemente neutro** otra vez = indirecta. Igual que en la ley de igualdad entre mujeres y hombres.
+
+@au-51-018 a
+a: Es esta. Los derechos de las personas con discapacidad se ejercen con **libertad en la toma de decisiones** (**art. 6**).
+b: No. "No discriminación" es otro principio.
+c: No. "Independencia" no es el principio de ese artículo.
+d: No. "Igualdad" tampoco.
+! Truco: art. 6 = **libertad en la toma de decisiones**. Es decir, decidir tú, con apoyo si hace falta.
+
+@au-51-019 b
+a: No. Normalización es acceder a los mismos sitios y servicios.
+b: Es esta. **Inclusión social**: la sociedad promueve valores compartidos orientados al bien común y la cohesión social (**art. 2**).
+c: No. Accesibilidad universal es técnica: entornos utilizables.
+d: No. Transversalidad es meter la discapacidad en todas las políticas.
+! Truco: inclusión = **cohesión social**. Hoy el art. 2 la define como "proceso que asegura presencia, participación y progreso de todas las personas".
+
+@au-51-020 d
+a: No. Medidas de acción positiva compensan desventajas.
+b: No. Ajustes razonables son adaptaciones puntuales.
+c: No. Diseño universal es la **estrategia** para lograrlo.
+d: Es esta. **Accesibilidad universal**: la condición de que entornos, productos y servicios sean comprensibles y utilizables por todos (**art. 2.k**).
+! Truco: **accesibilidad** = el resultado. **Diseño universal** = la forma de conseguirlo. **Ajuste razonable** = el parche cuando aún no hay accesibilidad.
+
+@c11-i1-015 b
+a: No. El grado de discapacidad vale en **todo el territorio**, no solo en la comunidad.
+b: Es esta. Corresponde a los **servicios públicos de empleo** la orientación y colocación en igualdad de condiciones (**art. 37**).
+! Truco: **certificado de discapacidad = valido en toda España**. Colocación = servicios públicos de empleo.
+
+@c11-i2-005 c
+a: No. Directa es trato peor a la persona.
+b: No. Indirecta es lo neutro que perjudica.
+c: Es esta. **Discriminación por asociación**: por su relación con otra persona con discapacidad (**art. 2.e**).
+d: No. Acoso es conducta no deseada.
+! Truco: **relación con otra persona** = asociación.
+
+@c11-i2-006 d
+a: No. Vida independiente es decidir tú.
+b: No. Normalización es acceder a lo mismo que los demás.
+c: No. Inclusión social es cohesión.
+d: Es esta. **Accesibilidad universal** (**art. 2.k**).
+! Truco: **comprensibles y utilizables** = accesibilidad.
+
+@c11-i2-007 c
+a: No. Diseño universal es la estrategia de hacer todo accesible.
+b: No. Ajustes razonables son adaptaciones puntuales.
+c: Es esta. **Diálogo civil**: las organizaciones de personas con discapacidad y sus familias **participan** en las políticas oficiales (**art. 2**).
+d: No. Transversalidad es meter la discapacidad en todas las políticas.
+! Truco: **diálogo civil = las asociaciones participan** en las políticas.
+
+@c11-i3-015 a
+a: Es esta. Verdadero: en las ofertas de empleo público **se reserva un cupo** para personas con discapacidad (**art. 42.2**).
+b: No. Es verdadero.
+! Truco: la reserva también existe en el empleo **público**, no solo en las empresas.
+
+@c11-i3-016 b
+a: No. Es falso.
+b: Es esta. Falso: las personas con discapacidad **sí** pueden participar en los espectáculos y actividades recreativas, también los taurinos. No se las excluye.
+! Truco: la ley es de **no discriminación**: nunca prohíbe participar a quien tiene discapacidad.
+
+@c11-i4-005 c
+a: No. El Observatorio recopila datos.
+b: No. El Consejo de Personas Mayores es de otro colectivo.
+c: Es esta. El **Consejo Nacional de la Discapacidad** es el órgano colegiado interministerial consultivo (**art. 55**).
+d: No. El Consejo de ONG es de acción social, en general.
+! Truco: **Consejo Nacional = interministerial + consultivo + asociaciones**.
+
+@c11-i4-006 a
+a: Es esta. El **Observatorio Estatal de la Discapacidad** es el instrumento técnico de la AGE que recopila y difunde la información (**art. 73**).
+b: No. El Consejo Estatal de Personas Mayores es otro.
+c: No. El Consejo Nacional es consultivo.
+d: No. El Consejo Territorial es de cooperación (dependencia).
+! Truco: **recopilar, sistematizar, difundir información** = Observatorio.
