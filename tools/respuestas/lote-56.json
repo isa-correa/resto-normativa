@@ -5,10 +5,11 @@
   "correcta": 1,
   "justificaciones": [
    "No. Las Administraciones sí tienen personalidad jurídica, y es una sola (**art. 3.4**).",
-   "Es esta. Cada Administración Pública actúa con **personalidad jurídica única** (**art. 3.4**).",
+   "Es esta. Cada Administración Pública actúa con **personalidad jurídica única** (**art. 3.4**). Por eso se demanda a la AGE en conjunto y no a un ministerio o una dirección general (dicho en clase).",
    "No. No es múltiple: cada Administración tiene una sola personalidad (**art. 3.4**).",
    "No. “Mancomunada” no es una figura de este artículo. La ley dice personalidad jurídica única (**art. 3.4**)."
-  ]
+  ],
+  "ojo": "Marcado como IMP y pregunta literal de examen. Dicho en clase: los ministerios, las direcciones generales y demás órganos no tienen personalidad jurídica propia; si demandas, es a la AGE en conjunto, no a un ministerio."
  },
  "au-28-002": {
   "bloque": "organos",
@@ -19,7 +20,8 @@
    "No. Son órganos las unidades con efectos frente a terceros o actuación **preceptiva**, no facultativa (**art. 5.1**).",
    "No. Cada Administración delimita sus propios órganos, no el Estado por todas (**art. 5.2**).",
    "No. No pueden crearse órganos que dupliquen a otros, salvo que se suprima o restrinja la competencia de aquellos (**art. 5.4**)."
-  ]
+  ],
+  "ojo": "Artículo marcado como IMP. Tres trampas en las demás: «facultativo» (es preceptivo), «el Estado delimita los órganos autonómicos y locales» (cada Administración delimita los suyos) y duplicar órganos (solo si se suprime o restringe la competencia del existente)."
  },
  "au-28-003": {
   "bloque": "organos",
@@ -30,7 +32,8 @@
    "No se marca. Sí es requisito: forma de integración y dependencia jerárquica (**art. 5.3.a**).",
    "No se marca. Sí es requisito: la dotación de créditos (**art. 5.3.c**).",
    "No se marca. Sí es requisito: la delimitación de funciones y competencias (**art. 5.3.b**)."
-  ]
+  ],
+  "ojo": "Artículo marcado como IMP. Los tres requisitos son integración y dependencia jerárquica, delimitación de funciones y competencias, y créditos. Un plan de objetivos del primer año no es ninguno: la planificación y dirección por objetivos es un principio general de la letra g) del art. 3.1."
  },
  "au-28-004": {
   "bloque": "organos",
@@ -41,7 +44,8 @@
    "Es esta. Los órganos dirigen a sus dependientes mediante instrucciones y órdenes de servicio (**art. 6.1**).",
    "No. Las circulares no están en el **art. 6.1**.",
    "No. No es solo con instrucciones: también con órdenes de servicio (**art. 6.1**)."
-  ]
+  ],
+  "ojo": "Clara pregunta de examen según el profesor. Dicho en clase: las instrucciones y órdenes de servicio no son fuente del Derecho ni un reglamento, son protocolos internos de actuación, y no siempre se publican: solo si una disposición específica lo establece o se estima conveniente por razón de sus destinatarios o de sus efectos."
  },
  "au-28-005": {
   "bloque": "organos",
@@ -52,7 +56,8 @@
    "No. No determina la nulidad del acto (**art. 6.2**).",
    "Es esta. No afecta por sí solo a la validez del acto, sin perjuicio de la responsabilidad disciplinaria (**art. 6.2**).",
    "No. Tampoco es causa de anulabilidad por sí solo (**art. 6.2**)."
-  ]
+  ],
+  "ojo": "Dicho en clase: como las instrucciones y órdenes de servicio no son fuente del Derecho ni un reglamento, sino meros protocolos internos, incumplirlas no hace inválido el acto por sí solo; el funcionario sí puede ser sancionado disciplinariamente. Ni nulidad ni anulabilidad por ese motivo."
  },
  "au-28-006": {
   "bloque": "organos",
@@ -63,7 +68,8 @@
    "No. Las entidades locales son Administraciones Públicas y la Ley se les aplica directamente (**art. 2.1.c**).",
    "No. No todas las del sector público institucional: la supletoriedad es para las universidades (**art. 2.2.c**).",
    "Es esta. Las universidades públicas se rigen por su normativa específica y supletoriamente por la Ley 40/2015 (**art. 2.2.c**)."
-  ]
+  ],
+  "ojo": "Solo las universidades públicas (art. 2.2.c) se rigen por su normativa específica y, en su defecto, por la Ley 40 de forma supletoria. No confundir con «todas las entidades del sector público institucional»."
  },
  "au-28-007": {
   "bloque": "organos",
@@ -74,7 +80,8 @@
    "No se marca. Sí es objeto: los principios de responsabilidad y de potestad sancionadora (**art. 1**).",
    "No se marca. Sí es objeto: las bases del régimen jurídico de las Administraciones (**art. 1**).",
    "No se marca. Sí es objeto: la organización y funcionamiento de la AGE (**art. 1**)."
-  ]
+  ],
+  "ojo": "Pregunta de «la que no es»: validez y eficacia de los actos es materia de la Ley 39/2015. La Ley 40 se queda con las bases del régimen jurídico, los principios de responsabilidad y potestad sancionadora, y la organización de la AGE y del sector público institucional."
  },
  "au-28-008": {
   "bloque": "organos",
@@ -85,7 +92,8 @@
    "No. Es al revés: son órganos las que tienen funciones **con** efectos frente a terceros (**art. 5.1**).",
    "No. No es “exclusivamente”: también las de actuación preceptiva (**art. 5.1**).",
    "No. Si la actuación es facultativa no basta. Tiene que ser preceptiva (**art. 5.1**)."
-  ]
+  ],
+  "ojo": "Artículo marcado como IMP. Basta una de las dos pistas, por eso la buena dice «entre otras». Cuidado con «exclusivamente» (la Ley da dos criterios, no uno) y con «facultativo» o «sin efectos jurídicos» (es al revés: preceptivo y con efectos frente a terceros)."
  },
  "au-28-009": {
   "bloque": "organos",
@@ -94,9 +102,10 @@
   "justificaciones": [
    "No. Pertenecer a la misma Administración no basta: hay que suprimir o restringir la competencia del otro (**art. 5.4**).",
    "No. Hay una salvedad: si se suprime o restringe debidamente la competencia de los existentes (**art. 5.4**).",
-   "Es esta. No se pueden duplicar órganos, salvo que a la vez se suprima o restrinja la competencia de los ya existentes (**art. 5.4**).",
+   "Es esta. No se pueden duplicar órganos, salvo que a la vez se suprima o restrinja la competencia de los ya existentes (**art. 5.4**). Ejemplo dicho en clase: con una dirección general de fútbol y baloncesto ya creada, otra solo de baloncesto exige quitar o restringir esa competencia a la primera.",
    "No. Motivar la conveniencia no sirve: lo que se exige es suprimir o restringir la competencia del otro (**art. 5.4**)."
-  ]
+  ],
+  "ojo": "Artículo marcado como IMP. Clave: duplicidad. Hay duplicidad cuando coinciden las tres cosas: misma Administración, igual función y mismo territorio y población. Dicho en clase: si ya hay una dirección general de fútbol y baloncesto, no se crea otra de baloncesto sin quitar esa competencia a la primera. Motivar la conveniencia no vale."
  },
  "au-28-010": {
   "bloque": "organos",
@@ -107,7 +116,8 @@
    "No. Sí pueden publicarse en el boletín oficial (**art. 6.1**).",
    "No. No es obligatorio publicarlas siempre (**art. 6.1**).",
    "No. No solo cuando lo diga una disposición: también si se estima conveniente por los destinatarios o los efectos (**art. 6.1**)."
-  ]
+  ],
+  "ojo": "Clara pregunta de examen según el profesor. Dicho en clase: las instrucciones y órdenes de servicio no son fuente del Derecho ni un reglamento, son protocolos internos de actuación, y no siempre se publican: solo si una disposición específica lo establece o se estima conveniente por razón de sus destinatarios o de sus efectos. Trampa: ni «en ningún caso» ni «deberán publicarse» ni «solo cuando una disposición específica lo establezca»; la Ley da dos vías (disposición específica o conveniencia por destinatarios o efectos)."
  },
  "au-28-011": {
   "bloque": "organos",
@@ -118,7 +128,8 @@
    "Es esta. Mediante órganos específicos autónomos o a través de los servicios que prestan asistencia jurídica (**art. 7**).",
    "No. Las encomiendas de gestión no son una vía de la Administración consultiva (**art. 7**).",
    "No. No es “necesariamente” por órganos específicos: también a través de servicios de asistencia jurídica (**art. 7**)."
-  ]
+  ],
+  "ojo": "Dicho en clase: autonomía orgánica es no depender de nadie y autonomía funcional es que nadie le diga qué debe hacer ni qué informar. Se exige actuación colegiada porque un solo informante sería vulnerable a presiones. Dicho en clase: los servicios jurídicos los usan las Administraciones que no pueden permitirse órganos específicos."
  },
  "au-28-012": {
   "bloque": "organos",
@@ -129,7 +140,8 @@
    "No. Esos servicios no pueden estar sujetos a dependencia jerárquica (**art. 7**).",
    "No. Sí es posible articularla así (**art. 7**).",
    "No. No pueden recibir instrucciones de quien hizo el acto consultado (**art. 7**)."
-  ]
+  ],
+  "ojo": "Dicho en clase: autonomía orgánica es no depender de nadie y autonomía funcional es que nadie le diga qué debe hacer ni qué informar. Se exige actuación colegiada porque un solo informante sería vulnerable a presiones."
  },
  "au-28-013": {
   "bloque": "organos",
@@ -140,7 +152,8 @@
    "No. Los estatutos son de los organismos públicos (**art. 93**), no de los órganos administrativos.",
    "Es esta. La delimitación de funciones y competencias es uno de los tres requisitos (**art. 5.3.b**).",
    "No. El órgano de control de la gestión no es uno de los requisitos del **art. 5.3**."
-  ]
+  ],
+  "ojo": "Artículo marcado como IMP. Los tres requisitos son integración y dependencia jerárquica, delimitación de funciones y competencias, y créditos. Plan de actuación, estatutos y órgano de control de la gestión son inventos de las trampas."
  },
  "au-28-014": {
   "bloque": "organos",
@@ -151,7 +164,8 @@
    "No. La AGE solo delimita los suyos, no los de las demás (**art. 5.2**).",
    "No. La Conferencia Sectorial no tiene esa función (**art. 5.2**).",
    "Es esta. Cada Administración Pública delimita, en su ámbito, sus propios órganos (**art. 5.2**)."
-  ]
+  ],
+  "ojo": "Artículo marcado como IMP. Cada Administración Pública delimita sus propios órganos en su ámbito competencial; el Estado no delimita los de las Comunidades Autónomas ni los de las Entidades Locales."
  },
  "au-28-015": {
   "bloque": "organos",
@@ -161,8 +175,9 @@
    "No. La concentración no es principio: lo es la **desconcentración** (**art. 3.1**).",
    "No. La centralización no es principio: lo es la **descentralización** (**art. 3.1**).",
    "No. La eficiencia es un principio de la lista de letras (**art. 3.1.j**), pero no de los cinco de la primera frase.",
-   "Es esta. La **eficacia** es el primero de los cinco: eficacia, jerarquía, descentralización, desconcentración y coordinación (**art. 3.1**)."
-  ]
+   "Es esta. La **eficacia** es el primero de los cinco: eficacia, jerarquía, descentralización, desconcentración y coordinación (**art. 3.1**). Recuerda: eficacia es lograr los objetivos; eficiencia es lograrlos con los mínimos recursos, y esta última va en la letra j)."
+  ],
+  "ojo": "Artículo marcado como IMP: el apartado 1 está casi copiado del art. 103.1 CE. Los cinco principios del primer párrafo son EJDDC: eficacia, jerarquía, descentralización, desconcentración y coordinación. La eficiencia no está en ese primer párrafo: aparece después, en la letra j). Dicho en clase: no hace falta memorizar la lista, pero sí entender cada idea para detectar un «gazapo»; lo que sí se puede preguntar es si un principio aparece o no. Aquí la trampa es la eficiencia, que suena igual que la eficacia pero no es uno de los cinco; centralización y concentración son lo contrario de descentralización y desconcentración."
  },
  "au-29-001": {
   "bloque": "organos",

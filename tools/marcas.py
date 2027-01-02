@@ -1,17 +1,18 @@
-"""Lo que el profesor marca en Fuentes_Derecho_y_Ley39_fuente.html como muy preguntado, estrella o poco preguntado.
+"""Lo que el profesor marca en sus apuntes (Fuentes_Derecho_y_Ley39_fuente.html y Ley_40_apuntes_fuente.html) como muy preguntado, estrella o poco preguntado.
 
-Los apuntes del profesor están completos: Fuentes del Derecho y la Ley 39/2015 entera (arts. 1 a 133 y disposiciones).
+Los apuntes de Fuentes del Derecho y de la Ley 39/2015 (arts. 1 a 133 y disposiciones) están completos.
+De la Ley 40/2015 van, de momento, los arts. 1 a 7 (clase 1).
 Cuando se actualice el HTML, se añaden aquí las marcas nuevas y se vuelve a ejecutar tools/construir.py.
 
-Cada marca se ata a artículos de una norma concreta (Ley 39/2015, Código Civil, Constitución o Ley 50/1997 del Gobierno).
+Cada marca se ata a artículos de una norma concreta (Ley 39/2015, Ley 40/2015, Código Civil, Constitución o Ley 50/1997 del Gobierno).
 Una pregunta recibe la marca si su precepto cita ese artículo de esa norma
 (o ese apartado: "5.3" atrapa "art. 5.3" y "art. 5.3.a)", pero no "art. 5.4").
 Si a una pregunta le tocan varias, gana la de más nivel: estrella, luego clave, luego poco.
 Entre dos del mismo nivel gana la que va antes en la lista: por eso las concretas van delante de las generales.
-Solo se aplica a preguntas de Fuentes del Derecho y de la Ley 39/2015.
+Solo se aplica a preguntas de Fuentes del Derecho, de la Ley 39/2015 y de la Ley 40/2015.
 
 Para añadir una marca: una línea más en MARCAS con (nivel, norma, artículos, lo que dice el profesor).
-Normas: L39, CC (Código Civil), CE (Constitución), L50 (Ley 50/1997 del Gobierno).
+Normas: L39, L40, CC (Código Civil), CE (Constitución), L50 (Ley 50/1997 del Gobierno).
 Los artículos van separados por comas; "75-83" es un rango de artículos enteros.
 """
 import re
@@ -81,10 +82,16 @@ MARCAS = [
     ("clave", "L39", "128.2", "Clara pregunta de examen: lo que un reglamento no puede hacer (tipificar infracciones, establecer sanciones, tributos ni prestaciones públicas)."),
     ("clave", "L39", "129", "Pregunta de examen: los seis principios de buena regulación. Ojo a que eficacia no es eficiencia."),
     ("clave", "L39", "133.4", "Clara pregunta de examen: cuándo se puede prescindir de la consulta, la audiencia y la información públicas y cuándo se omite solo la consulta."),
+    # ---------- Ley 40/2015, arts. 1 a 7 (clase 1: título preliminar, capítulos I y II, sección 1.ª) ----------
+    ("clave", "L40", "3.1", "Marcado como IMP: el apartado 1 está casi copiado del art. 103.1 CE. Los cinco principios del primer párrafo son EJDDC (eficacia, jerarquía, descentralización, desconcentración y coordinación); la eficiencia no está ahí, aparece después, en la letra j). Las letras h), i) y j) (eficacia, economía y eficiencia) van marcadas con «+ IMP»; las letras a) a g), según el profesor, «no las han preguntado nunca»."),
+    ("clave", "L40", "3.4", "Marcado como IMP y pregunta literal de examen: cada Administración Pública actúa con personalidad jurídica única. Los ministerios y las direcciones generales no tienen personalidad propia: si demandas, es a la AGE en conjunto."),
+    ("clave", "L40", "5", "Artículo marcado como IMP: qué es un órgano administrativo (art. 5.1), quién delimita los órganos (5.2), los tres requisitos para crearlos (5.3) y la prohibición de duplicarlos (5.4)."),
+    ("clave", "L40", "6.1", "Clara pregunta de examen según el profesor: las instrucciones y órdenes de servicio no siempre se publican, solo si una disposición específica lo establece o se estima conveniente por razón de sus destinatarios o de sus efectos."),
 ]
 
 BLOQUES_L39 = {"interesados", "actividad", "plazos", "actos", "nulidad", "iniciacion", "instruccion",
                "finalizacion", "revision", "recursos", "iniciativa"}
+BLOQUES_L40 = {"sector", "organos", "responsabilidad", "interadministrativas"}
 
 
 def _specs(texto):
@@ -104,6 +111,8 @@ def _specs(texto):
 def _norma(trozo):
     if re.search(r"Ley\s*39/2015|\bLPAC", trozo):
         return "L39"
+    if re.search(r"Ley\s*40/2015|\bLRJSP", trozo):
+        return "L40"
     if re.search(r"C[óo]digo Civil|\bCC\b", trozo):
         return "CC"
     if re.search(r"Ley\s*50/1997|Ley del Gobierno", trozo):
@@ -149,15 +158,20 @@ def _toca(cita, norma, spec):
 def marca(p):
     """Devuelve {'nivel': ..., 'nota': ...} o None."""
     bloque = p.get("bloque", "")
+    solo_l40 = bloque in BLOQUES_L40  # en los bloques de Ley 40 solo cuentan las marcas de la Ley 40
     if bloque == "fuentes":
         defecto = None
     elif bloque in BLOQUES_L39:
         defecto = "L39"
+    elif bloque in BLOQUES_L40:
+        defecto = "L40"
     else:
         return None
     cs = citas(p.get("precepto") or "", defecto)
     mejor = None
     for nivel, norma, arts, nota in MARCAS:
+        if solo_l40 and norma != "L40":
+            continue
         if any(_toca(c, norma, s) for c in cs for s in _specs(arts)):
             if not mejor or NIVELES[nivel] > NIVELES[mejor[0]]:
                 mejor = (nivel, nota)

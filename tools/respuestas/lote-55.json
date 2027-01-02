@@ -9,7 +9,7 @@
    "Es esta. Son los cinco del **art. 3.1**: eficacia, jerarquía, descentralización, desconcentración y coordinación.",
    "No. El primero es la **eficacia**, no la eficiencia. La eficiencia está en la lista de letras (**art. 3.1.j**), no entre estos cinco."
   ],
-  "ojo": "Las trampas cambian estas palabras: la eficiencia (letra j) y la colaboración (letra k) existen en el art. 3, pero en la lista de letras, no entre los cinco principios de la primera frase."
+  "ojo": "Artículo marcado como IMP: el apartado 1 está casi copiado del art. 103.1 CE. Los cinco principios del primer párrafo son EJDDC: eficacia, jerarquía, descentralización, desconcentración y coordinación. La eficiencia no está en ese primer párrafo: aparece después, en la letra j). Dicho en clase: no hace falta memorizar la lista, pero sí entender cada idea para detectar un «gazapo»; lo que sí se puede preguntar es si un principio aparece o no. Trampa de esta pregunta: eficiencia (letra j) y colaboración (letra k) existen en el art. 3, pero en la lista de letras, no entre los cinco del primer párrafo. Centralización y concentración son justo lo contrario de descentralización y desconcentración."
  },
  "vo-13-003": {
   "bloque": "organos",
@@ -20,7 +20,8 @@
    "No. La eficiencia en el uso de recursos es otro principio general (**art. 3.1.j**). Para limitar derechos o exigir requisitos, el **art. 4.1** pide otro.",
    "No. La eficacia es un principio general del **art. 3.1**. Aquí el **art. 4.1** habla de elegir la medida menos restrictiva.",
    "Es esta. Quien limita derechos o exige requisitos debe aplicar la **proporcionalidad** y elegir la medida menos restrictiva (**art. 4.1**)."
-  ]
+  ],
+  "ojo": "Es el principio de proporcionalidad, que en los apuntes del profesor aparece como principio de intervención mínima (art. 4). Dicho en clase, con un ejemplo: si el Estado quiere facilitar el acceso a la vivienda y regula el alquiler, puede limitar cuánto sube el precio, pero debe elegir la restricción mínima necesaria, motivar por qué es necesaria y justificar que sirve a ese fin, en lugar de fijar un precio obligatorio para todos los alquileres."
  },
  "vo-13-004": {
   "bloque": "organos",
@@ -32,7 +33,7 @@
    "No es la respuesta. Es cierta (**art. 5.3.c**), pero también lo son las otras dos, y gana la que las reúne.",
    "Es esta. Los tres requisitos mínimos del **art. 5.3** son: integración y dependencia, funciones y competencias, y créditos."
   ],
-  "ojo": "Tres requisitos: dónde cuelga el órgano (integración y jerarquía), qué hace (funciones y competencias) y con qué dinero (créditos)."
+  "ojo": "Artículo marcado como IMP. Tres requisitos para crear un órgano: dónde cuelga (integración y dependencia jerárquica), qué hace (funciones y competencias) y con qué dinero (créditos)."
  },
  "vo-13-005": {
   "bloque": "organos",
@@ -43,7 +44,8 @@
    "No. “Unidades administrativas consultivas” no es una categoría de la ley. Lo que define el **art. 5.1** es el órgano administrativo.",
    "Es esta. Son órganos administrativos las unidades con funciones que tienen efectos frente a terceros o cuya actuación es preceptiva (**art. 5.1**).",
    "No. Los órganos consultivos son los que asesoran a la Administración activa (**art. 7**). No se definen por tener efectos frente a terceros."
-  ]
+  ],
+  "ojo": "Artículo marcado como IMP. Dos pistas y basta con una: efectos jurídicos frente a terceros, o actuación preceptiva. Si se cumple alguna, es órgano administrativo."
  },
  "vo-13-006": {
   "bloque": "organos",
@@ -54,7 +56,8 @@
    "No. Deben actuar de forma **colegiada**. No es una opción libre (**art. 7**).",
    "No. Tampoco la dependencia orgánica está permitida: ninguna de las dos (**art. 7**).",
    "No. La dependencia funcional también está prohibida: no pueden recibir instrucciones de quien hizo el acto consultado (**art. 7**)."
-  ]
+  ],
+  "ojo": "Dicho en clase: autonomía orgánica es no depender de nadie y autonomía funcional es que nadie le diga qué debe hacer ni qué informar. Se exige actuación colegiada porque un solo informante sería vulnerable a presiones. Trampa: los servicios jurídicos que hacen de órgano consultivo no pueden tener dependencia jerárquica, ni orgánica ni funcional; no vale librarse de una sola de las dos."
  },
  "vo-13-008": {
   "bloque": "organos",
@@ -369,7 +372,8 @@
    "Es esta. El **art. 1** reúne las bases del régimen jurídico, los principios de responsabilidad y de potestad sancionadora, y la organización de la AGE y su sector público institucional.",
    "No. El procedimiento administrativo común lo regula la **Ley 39/2015**, no esta.",
    "No. El régimen disciplinario de los funcionarios está en el TREBEP, no en la Ley 40/2015."
-  ]
+  ],
+  "ojo": "La Ley 40 fija los principios de la responsabilidad patrimonial y de la potestad sancionadora; el procedimiento para sancionar o reclamar indemnización está en la Ley 39/2015. Y es la Ley 40 la que organiza la AGE y el sector público institucional. Las opciones con «únicamente» o «exclusivamente» son la trampa."
  },
  "vo-19-002": {
   "bloque": "organos",
@@ -380,7 +384,8 @@
    "No. El principio es el de **servicio efectivo a los ciudadanos** (**art. 3.1.a**), no “satisfacción a la ciudadanía”.",
    "No. Las bases del procedimiento administrativo común son objeto de la Ley 39/2015. La Ley 40/2015 tiene el objeto del **art. 1**.",
    "No. Se relacionan entre sí por **medios electrónicos**, no en papel (**art. 3.2**)."
-  ]
+  ],
+  "ojo": "Las entidades que integran la Administración Local son Administración Pública (art. 2.3). El bloque mezcla otros capítulos para despistar: las bases del procedimiento administrativo común son de la Ley 39, y las Administraciones se relacionan por medios electrónicos, no en papel (art. 3.2)."
  },
  "vo-19-003": {
   "bloque": "organos",
@@ -391,7 +396,8 @@
    "No. Son descentralización y desconcentración, no centralización ni concentración (**art. 3.1**).",
    "Es esta. Son los cinco del **art. 3.1**: eficacia, jerarquía, descentralización, desconcentración y coordinación.",
    "No. El primero es la **eficacia**, no la eficiencia (**art. 3.1**)."
-  ]
+  ],
+  "ojo": "Artículo marcado como IMP: el apartado 1 está casi copiado del art. 103.1 CE. Los cinco principios del primer párrafo son EJDDC: eficacia, jerarquía, descentralización, desconcentración y coordinación. La eficiencia no está en ese primer párrafo: aparece después, en la letra j). Dicho en clase: no hace falta memorizar la lista, pero sí entender cada idea para detectar un «gazapo»; lo que sí se puede preguntar es si un principio aparece o no. Las opciones cambian una palabra: eficiencia en lugar de eficacia, centralización en lugar de descentralización, concentración en lugar de desconcentración."
  },
  "vo-19-004": {
   "bloque": "organos",
@@ -402,7 +408,8 @@
    "Esta es la falsa, y por eso es la que hay que marcar. El requisito es la **delimitación** de funciones y competencias, no su delegación (**art. 5.3.b**).",
    "No se marca. Es verdadera: delimitar funciones y competencias es requisito (**art. 5.3.b**).",
    "No se marca. Es verdadera: dotar los créditos necesarios es requisito (**art. 5.3.c**)."
-  ]
+  ],
+  "ojo": "Artículo marcado como IMP. Pregunta de «la incorrecta»: el requisito es delimitar las funciones y competencias, no delegarlas. Las otras tres son los requisitos reales: integración y dependencia jerárquica, delimitación de funciones y créditos."
  },
  "vo-19-005": {
   "bloque": "organos",
@@ -413,7 +420,8 @@
    "No. No se habla del BOE, sino del **boletín oficial que corresponda** (**art. 6.1**).",
    "Es esta. Se publican en el boletín oficial que corresponda si la disposición lo establece o se estima conveniente por los destinatarios o los efectos (**art. 6.1**).",
    "No. La publicación no es obligatoria en todo caso ni condición de validez (**art. 6.1**)."
-  ]
+  ],
+  "ojo": "Clara pregunta de examen según el profesor. Dicho en clase: las instrucciones y órdenes de servicio no son fuente del Derecho ni un reglamento, son protocolos internos de actuación, y no siempre se publican: solo si una disposición específica lo establece o se estima conveniente por razón de sus destinatarios o de sus efectos. Aquí fallan las otras opciones: no se publican «en todo caso», ni es «en ningún caso», y el medio es el boletín oficial que corresponda, no siempre el BOE."
  },
  "vo-19-006": {
   "bloque": "organos",
@@ -424,7 +432,8 @@
    "Es esta. Órganos con autonomía orgánica y funcional, o servicios de asistencia jurídica de la Administración activa (**art. 7**).",
    "No. Los servicios son de asistencia **jurídica**, no administrativa (**art. 7**).",
    "No. Los órganos consultivos específicos **sí** tienen autonomía orgánica y funcional (**art. 7**)."
-  ]
+  ],
+  "ojo": "Dicho en clase: autonomía orgánica es no depender de nadie y autonomía funcional es que nadie le diga qué debe hacer ni qué informar. Se exige actuación colegiada porque un solo informante sería vulnerable a presiones. Trampa: la Ley dice orgánica y funcional, no «ordinaria» ni «no dotados»."
  },
  "vo-19-007": {
   "bloque": "organos",
