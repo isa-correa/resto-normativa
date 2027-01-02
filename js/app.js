@@ -72,7 +72,18 @@
   var aviso = document.getElementById("aviso");
 
   function esc(t) { return String(t == null ? "" : t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
-  function rico(t) { return esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\n/g, "<br>"); } /* Un salto de línea en la justificación separa los pasos. */
+  /* Un salto de línea en la justificación separa los pasos. Las líneas que empiezan por "- " forman una lista con viñetas. */
+  function rico(t) {
+    var h = esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), out = "", lista = false;
+    h.split("\n").forEach(function (l, i) {
+      var punto = /^- /.test(l);
+      if (punto && !lista) { out += "<ul>"; lista = true; }
+      else if (!punto && lista) { out += "</ul>"; lista = false; }
+      else if (!punto && i > 0) out += "<br>";
+      out += punto ? "<li>" + l.slice(2) + "</li>" : l;
+    });
+    return out + (lista ? "</ul>" : "");
+  }
   function barajar(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   function coma(n) { return n.toFixed(2).replace(".", ","); }
   function reloj(s) {
@@ -827,9 +838,9 @@
     h += '<button class="acordeon" data-a="acordeon" aria-expanded="false" aria-controls="j-' + id + '"><span>Ver justificación</span>' + ICONOS.flecha + "</button>";
     h += '<div class="justificacion" id="j-' + id + '" hidden><p class="precepto">' + esc(p.precepto) + "</p>" + htmlNotaMarca(p);
     p.opciones.forEach(function (o, i) {
-      h += '<div class="razon' + (ok.indexOf(i) >= 0 ? " es" : "") + '"><b class="l">' + LETRAS[i] + ")</b><span>" + rico(p.justificaciones[i]) + "</span></div>";
+      h += '<div class="razon' + (ok.indexOf(i) >= 0 ? " es" : "") + '"><b class="l">' + LETRAS[i] + ")</b><div>" + rico(p.justificaciones[i]) + "</div></div>";
     });
-    if (p.ojo) h += '<p class="ojo"><b>Truco:</b> ' + rico(p.ojo) + "</p>";
+    if (p.ojo) h += '<div class="ojo"><b>Truco:</b> ' + rico(p.ojo) + "</div>";
     if (p.revisar) h += '<p class="revisar"><b>Por confirmar:</b> ' + rico(p.revisar) + " Comprueba esta respuesta con tu academia.</p>";
     if (tieneApuntes(id)) h += '<button type="button" class="btn-apoyo" data-a="apuntes" data-v="' + id + '">' + ICONOS.libro + "Consultar apuntes</button>";
     return h + "</div></article>";

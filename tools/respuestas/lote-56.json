@@ -184,11 +184,12 @@
   "precepto": "Art. 10.2 de la Ley 40/2015",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Contra el acuerdo de avocación no cabe recurso, pero se puede impugnar al recurrir la resolución final (**art. 10.2**).",
-   "No. No cabe recurso de alzada contra el acuerdo de avocación (**art. 10.2**).",
-   "No. Tampoco recurso de reposición (**art. 10.2**).",
-   "No. Tampoco recurso contencioso-administrativo contra el propio acuerdo (**art. 10.2**)."
-  ]
+   "Es esta. Contra el acuerdo de avocación **no cabe recurso**, pero sí se puede **impugnar** (discutir) en el recurso que se interponga contra la resolución que ponga fin al procedimiento (**art. 10.2**).",
+   "No. No cabe alzada contra el acuerdo de avocación (**art. 10.2**).",
+   "No. Tampoco reposición contra el propio acuerdo (**art. 10.2**).",
+   "No. Tampoco recurso contencioso-administrativo contra el propio acuerdo. Solo se discute al recurrir la resolución final (**art. 10.2**)."
+  ],
+  "ojo": "Fórmula: sin recurso inmediato, pero impugnable al final."
  },
  "au-29-002": {
   "bloque": "organos",
@@ -196,9 +197,9 @@
   "correcta": 2,
   "justificaciones": [
    "No. La desconcentración solo se hace en órganos **jerárquicamente dependientes**, no en cualquier otro (**art. 8.2**).",
-   "No. Lo que se desconcentra es la titularidad y el ejercicio. Lo que se delega es solo el ejercicio (**arts. 8.1 y 9.1**).",
-   "Es esta. La titularidad y el ejercicio de la competencia pueden desconcentrarse en órganos jerárquicamente dependientes (**art. 8.2**).",
-   "No. Delegar transfiere el ejercicio, no la titularidad. Lo que mueve titularidad y ejercicio es la desconcentración (**art. 8.2**)."
+   "No. Lo que se desconcentra es la titularidad y el ejercicio. Lo que se **delega** es solo el ejercicio (**arts. 8.1 y 9.1**).",
+   "Es esta. La titularidad y el ejercicio de la competencia pueden **desconcentrarse** en órganos jerárquicamente dependientes (**art. 8.2**).",
+   "No. Delegar transfiere solo el ejercicio, no la titularidad. La figura que mueve titularidad y ejercicio es la desconcentración (**art. 8.2**)."
   ]
  },
  "au-29-003": {
@@ -206,11 +207,12 @@
   "precepto": "Art. 9.1 de la Ley 40/2015",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. En la AGE, la aprueba antes el órgano ministerial del que dependa el **órgano delegante** (**art. 9.1**).",
-   "No. La ley no menciona la Subsecretaría: es el órgano ministerial del que dependa el delegante (**art. 9.1**).",
-   "No. No es el del delegado, sino el del **delegante** (**art. 9.1**).",
+   "Es esta. En la AGE (Administración General del Estado), la delegación entre órganos del mismo Ministerio relacionados jerárquicamente se aprueba antes por el **órgano ministerial de quien dependa el delegante** (**art. 9.1**, segundo párrafo).",
+   "No. La ley no menciona la Subsecretaría. Habla del órgano ministerial del que dependa el delegante (**art. 9.1**).",
+   "No. No es el del delegado, sino el del **delegante**, el que se desprende del ejercicio (**art. 9.1**).",
    "No. No hacen falta dos aprobaciones: basta la del órgano del que dependa el delegante (**art. 9.1**)."
-  ]
+  ],
+  "ojo": "Truco: aprueba el “jefe” del que delega, no el del que recibe. Dicho en clase, con el organigrama: el director general de Baloncesto delega en el subdirector de la Canasta y lo aprueba el superior del delegante."
  },
  "au-29-004": {
   "bloque": "organos",
@@ -218,20 +220,21 @@
   "correcta": 2,
   "justificaciones": [
    "No. Las “competencias exclusivas” no son una categoría del **art. 9.2**.",
-   "No. No se prohíbe delegar cualquier recurso de alzada, sino resolver recursos en los órganos que dictaron el acto recurrido (**art. 9.2.c**).",
-   "Es esta. No se puede delegar la resolución de recursos en los órganos que dictaron los actos recurridos (**art. 9.2.c**).",
-   "No. Una de las opciones sí es correcta."
-  ]
+   "No. No se prohíbe delegar cualquier recurso de alzada. Lo prohibido es resolver recursos **en los órganos que dictaron el acto recurrido** (**art. 9.2.c**).",
+   "Es esta. No se puede delegar la resolución de recursos en los órganos administrativos que hayan dictado los actos objeto de recurso (**art. 9.2.c**).",
+   "No. Una de las anteriores sí es correcta."
+  ],
+  "ojo": "Dicho en clase: se puede delegar la alzada en otro órgano, pero no en el mismo órgano que dictó el acto: si no, se vacía el recurso."
  },
  "au-29-005": {
   "bloque": "organos",
   "precepto": "Art. 9 de la Ley 40/2015",
   "correcta": 1,
   "justificaciones": [
-   "No. Nunca se pueden delegar las disposiciones de carácter general (**art. 9.2.b**).",
-   "Es esta. Salvo autorización expresa de una ley, no se pueden delegar las competencias que ya se ejercen por delegación (**art. 9.5**).",
-   "No. Se consideran dictadas por el órgano **delegante**, no por quien ejerce la competencia (**art. 9.4**).",
-   "No. Se puede delegar en órganos de la misma Administración, aunque no sean dependientes (**art. 9.1**)."
+   "No. Las disposiciones de carácter general (reglamentos) nunca se pueden delegar (**art. 9.2.b**).",
+   "Es esta. Lo que ya se ejerce por delegación no se puede volver a delegar, **salvo autorización expresa de una ley** (**art. 9.5**).",
+   "No. Las resoluciones adoptadas por delegación se consideran dictadas por el órgano **delegante**, no por el que ejerce la competencia (**art. 9.4**).",
+   "No. Se puede delegar en otros órganos de la misma Administración aunque no sean dependientes (**art. 9.1**)."
   ]
  },
  "au-29-006": {
@@ -240,7 +243,7 @@
   "correcta": 1,
   "justificaciones": [
    "No. Sí puede articularse con órganos específicos con autonomía orgánica y funcional (**art. 7**).",
-   "Es esta. La competencia es irrenunciable (**art. 8.1**), salvo delegación o avocación.",
+   "Es esta. La competencia es **irrenunciable** (**art. 8.1**), salvo los casos de delegación o avocación.",
    "No. Las disposiciones de carácter general no se pueden delegar (**art. 9.2.b**).",
    "No. La delegación de firma no necesita publicación para ser válida (**art. 12.2**)."
   ]
@@ -250,10 +253,10 @@
   "precepto": "Art. 9.5 de la Ley 40/2015",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Lo ejercido por delegación solo se puede delegar con autorización expresa de una **ley** (**art. 9.5**).",
-   "No. Las disposiciones de carácter general no se delegan nunca (**art. 9.2.b**).",
-   "No. No basta la autorización del delegante originario: hace falta una ley (**art. 9.5**).",
-   "No. Delegar en inferiores no salva la regla: hace falta autorización expresa de una ley (**art. 9.5**)."
+   "Es esta. Lo que se ejerce por delegación solo se puede delegar con **autorización expresa de una ley** (**art. 9.5**).",
+   "No. Las disposiciones de carácter general no se delegan nunca (**art. 9.2.b**). No es una excepción a la prohibición de subdelegar.",
+   "No. No basta la autorización del delegante originario: hace falta una **ley** (**art. 9.5**).",
+   "No. Delegar en órganos inferiores no salva la regla: se exige autorización expresa de una ley (**art. 9.5**)."
   ]
  },
  "au-29-008": {
@@ -261,56 +264,60 @@
   "precepto": "Art. 9.3 de la Ley 40/2015",
   "correcta": 1,
   "justificaciones": [
-   "No. La delegación de firma no necesita ni publicación (**art. 12.2**).",
-   "Es esta. Las delegaciones de competencias y su revocación se publican en el boletín que corresponda (**art. 9.3**).",
+   "No. La delegación de firma no necesita publicarse (**art. 12.2**).",
+   "Es esta. Se publican las **delegaciones de competencias y su revocación**, en el BOE, en el boletín de la CA o en el de la provincia, según la Administración del delegante (**art. 9.3**).",
    "No. La avocación se **notifica** a los interesados, no se publica (**art. 10.2**).",
-   "No. La suplencia no necesita publicación (**art. 13.2**)."
+   "No. La suplencia no necesita publicación para ser válida (**art. 13.2**)."
   ],
-  "ojo": "Se publica la delegación de competencias y su revocación. La delegación de firma y la suplencia no se publican, y la avocación se notifica."
+  "ojo": "Se publica la delegación de competencias y su revocación. La delegación de firma y la suplencia no se publican. La avocación se notifica."
  },
  "au-29-009": {
   "bloque": "organos",
   "precepto": "Art. 10.1 de la Ley 40/2015",
   "correcta": 2,
   "justificaciones": [
-   "No. En ese caso no avoca el superior común, solo el delegante (**art. 10.1**).",
-   "No. El superior jerárquico común tampoco puede: solo el delegante (**art. 10.1**).",
-   "Es esta. Si se delegó en órganos no dependientes, solo el órgano delegante puede avocar (**art. 10.1**).",
+   "No. En ese caso no avoca el superior común, solo el delegante (**art. 10.1**, segundo párrafo).",
+   "No. El superior jerárquico común tampoco puede: solo el delegante.",
+   "Es esta. Si se delegó en órganos **no dependientes** jerárquicamente, solo el órgano **delegante** puede avocar (**art. 10.1**).",
    "No. No es el titular del Departamento, sino el propio órgano delegante (**art. 10.1**)."
-  ]
+  ],
+  "ojo": "Lo normal es que avoque el superior de los órganos dependientes (**art. 10.1**, primer párrafo). Con delegación en un órgano no dependiente, solo el delegante."
  },
  "au-29-010": {
   "bloque": "organos",
   "precepto": "Art. 11 de la Ley 40/2015",
   "correcta": 0,
   "justificaciones": [
-   "Esta es la falsa, y por eso es la que hay que marcar. La encomienda **no** cede la titularidad ni los elementos sustantivos del ejercicio (**art. 11.2**).",
-   "No se marca. Es verdadera: el convenio entre Administraciones distintas debe publicarse para su eficacia (**art. 11.3.b**).",
-   "No se marca. Es verdadera: no puede tener por objeto prestaciones propias de los contratos (**art. 11.1**).",
-   "No se marca. Es verdadera: no cede la titularidad de la competencia (**art. 11.2**)."
-  ]
+   "Esta es la falsa, y por eso es la que hay que marcar. La encomienda **no** cede la titularidad ni los elementos **sustantivos** del ejercicio de la competencia (**art. 11.2**). Quien encomienda sigue mandando.",
+   "Es verdadera, así que no se marca. El instrumento de formalización (acuerdo o convenio) debe publicarse en el diario oficial **para su eficacia** (**art. 11.3**).",
+   "Es verdadera, así que no se marca. La encomienda no puede tener por objeto prestaciones propias de los contratos del sector público (**art. 11.1**).",
+   "Es verdadera, así que no se marca. La encomienda no supone cesión de la titularidad de la competencia (**art. 11.2**)."
+  ],
+  "ojo": "Pide la **incorrecta**. Ojo con el cambio de palabra: en el art. 8.1 los elementos son “determinantes” (sí se alteran), y en el art. 11.2 son “sustantivos” (no se ceden)."
  },
  "au-29-011": {
   "bloque": "organos",
   "precepto": "Art. 11 de la Ley 40/2015",
   "correcta": 3,
   "justificaciones": [
-   "No. Entre órganos de la misma Administración basta un acuerdo expreso. El convenio es para Administraciones distintas (**art. 11.3**).",
-   "No. No cede la titularidad de la competencia (**art. 11.2**).",
-   "No. Eso lo hace el órgano **encomendante**, no es el objeto de la encomienda (**art. 11.2**).",
-   "Es esta. La encomienda no puede tener por objeto prestaciones propias de los contratos del sector público (**art. 11.1**)."
-  ]
+   "No. Entre órganos de la **misma** Administración basta un acuerdo expreso (o lo que diga su norma). El convenio es para **Administraciones distintas** (**art. 11.3**).",
+   "No. La encomienda **no** cede la titularidad de la competencia (**art. 11.2**).",
+   "No. Esos actos jurídicos los dicta el órgano **encomendante** (el que encarga). Lo encomendado es solo la actividad material o técnica (**art. 11.2**).",
+   "Es esta. La encomienda no puede tener por objeto prestaciones propias de los **contratos** del sector público. Si las tiene, se rige por la legislación de contratos (**art. 11.1**)."
+  ],
+  "ojo": "Dicho en clase: lo que se puede contratar con una empresa se contrata. Antes se admitía como encomienda, la ley actual lo excluye."
  },
  "au-29-012": {
   "bloque": "organos",
   "precepto": "Art. 13 de la Ley 40/2015",
   "correcta": 1,
   "justificaciones": [
-   "No. Si no hay suplente, ejerce quien designe el órgano inmediato superior de quien dependa, no “por razón de materia” (**art. 13.1**).",
-   "Es esta. La suplencia no altera la competencia y no necesita publicación (**art. 13.2**).",
-   "No. No altera la competencia y no necesita publicarse (**art. 13.2**).",
-   "No. Nunca recae en el inferior: designa el órgano inmediato superior (**art. 13.1**)."
-  ]
+   "No. Si no se designa suplente, ejerce la competencia quien designe el órgano inmediato **superior de quien dependa**, no el superior “por razón de materia” (**art. 13.1**).",
+   "Es esta. La suplencia **no altera la competencia** y para su validez **no hace falta publicarla** (**art. 13.2**).",
+   "No. Es lo contrario: la suplencia no altera la competencia y no necesita publicarse (**art. 13.2**).",
+   "No. Nunca recae en el inferior. La designa el órgano inmediato **superior** (**art. 13.1**)."
+  ],
+  "ojo": "Suplencia = sustitución **temporal** del titular por vacante, ausencia, enfermedad, abstención o recusación. Igual que la delegación de firma, no se publica."
  },
  "au-29-013": {
   "bloque": "organos",
@@ -318,21 +325,23 @@
   "correcta": 2,
   "justificaciones": [
    "No. No es el inferior: es quien designe el órgano inmediato **superior** (**art. 13.1**).",
-   "No. No se ejerce de forma colegiada: designa el superior inmediato (**art. 13.1**).",
-   "Es esta. Si no se designa suplente, la competencia la ejerce quien designe el órgano inmediato superior de quien dependa (**art. 13.1**).",
-   "No. No es la autoridad que nombró al titular: es el órgano inmediato superior de quien dependa (**art. 13.1**)."
-  ]
+   "No. No se ejerce de forma colegiada, sino por quien designe el superior inmediato (**art. 13.1**).",
+   "Es esta. Si no se designa suplente, la competencia la ejerce **quien designe el órgano inmediato superior** de quien dependa el titular (**art. 13.1**, segundo párrafo).",
+   "No. No es la autoridad que nombró al titular, sino el órgano inmediato superior del que dependa (**art. 13.1**)."
+  ],
+  "ojo": "Dicho en clase: en el RD de estructura de un ministerio suele estar previsto quién suple a cada órgano. Si no hay nada previsto, rige esta regla."
  },
  "au-29-014": {
   "bloque": "organos",
   "precepto": "Art. 14.3 de la Ley 40/2015",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Entre órganos de una misma Administración no relacionados jerárquicamente y con el procedimiento sin acabar (**art. 14.3**).",
-   "No. El procedimiento no debe haber finalizado (**art. 14.3**).",
-   "No. Los órganos no deben tener relación jerárquica (**art. 14.3**).",
-   "No. Fallan las dos cosas: deben ser no jerárquicos y con procedimiento sin acabar (**art. 14.3**)."
-  ]
+   "Es esta. Se exigen **dos** requisitos a la vez: órganos de una misma Administración **no relacionados jerárquicamente**, y asuntos sobre los que **no haya finalizado** el procedimiento (**art. 14.3**).",
+   "No. El procedimiento **no** debe haber finalizado (**art. 14.3**).",
+   "No. Los órganos **no** deben tener relación jerárquica (**art. 14.3**). Si la hay, manda el superior.",
+   "No. Fallan las dos cosas: deben ser no jerárquicos y con el procedimiento sin acabar (**art. 14.3**)."
+  ],
+  "ojo": "Dicho en clase: art. 14 Muy IMP. Conflicto de atribuciones = mismo nivel y procedimiento todavía vivo."
  },
  "au-29-015": {
   "bloque": "organos",
@@ -340,9 +349,9 @@
   "correcta": 3,
   "justificaciones": [
    "No. En ningún caso: la encomienda no puede tener ese objeto (**art. 11.1**).",
-   "No. No hay regla general que lo permita (**art. 11.1**).",
+   "No. No hay una regla general que lo permita (**art. 11.1**).",
    "No. Tampoco excepcionalmente (**art. 11.1**).",
-   "Es esta. Las encomiendas no pueden tener por objeto prestaciones propias de los contratos. Si lo tienen, se rigen por la ley de contratos (**art. 11.1**)."
+   "Es esta. Las encomiendas **no pueden** tener por objeto prestaciones propias de los contratos del sector público. Si las tuvieran, su naturaleza y régimen se ajustan a la legislación de contratos (**art. 11.1**, segundo párrafo)."
   ]
  },
  "au-29-016": {
@@ -350,19 +359,20 @@
   "precepto": "Art. 8.1 de la Ley 40/2015",
   "correcta": 1,
   "justificaciones": [
-   "No. La delegación de firma no es excepción a la irrenunciabilidad: no altera la competencia (**art. 12.2**).",
-   "Es esta. La competencia se ejerce por quien la tiene atribuida como propia, salvo delegación o avocación (**art. 8.1**).",
-   "No. La encomienda no cede la competencia: no es una de las excepciones del **art. 8.1**.",
-   "No. La suplencia tampoco es una excepción: no altera la competencia (**art. 13.2**)."
-  ]
+   "No. La delegación de firma no está entre las excepciones del primer párrafo del **art. 8.1** y no altera la competencia (**art. 12.2**).",
+   "Es esta. La competencia es irrenunciable y la ejerce el órgano que la tiene como propia, **salvo delegación o avocación** (**art. 8.1**, primer párrafo).",
+   "No. La encomienda no cede la competencia y no es una de las excepciones del primer párrafo del **art. 8.1**.",
+   "No. La suplencia tampoco: no altera la competencia (**art. 13.2**) y no está en esa excepción."
+  ],
+  "ojo": "Truco: la pareja del primer párrafo es delegación y **avocación**."
  },
  "au-29-017": {
   "bloque": "organos",
   "precepto": "Art. 8.1 de la Ley 40/2015",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. La encomienda no cambia la titularidad, aunque sí los elementos determinantes del ejercicio (**art. 8.1**).",
-   "No. La descentralización territorial no está entre las figuras del **art. 8.1**.",
+   "Es esta. Según el **art. 8.1**, la encomienda de gestión no altera la titularidad, aunque sí los **elementos determinantes** de su ejercicio.",
+   "No. La descentralización territorial no está entre las figuras del **art. 8.1**. Es transferir a otra entidad con personalidad propia.",
    "No. La descentralización funcional tampoco es una figura del **art. 8.1**.",
    "No. La desconcentración **sí** cambia la titularidad y el ejercicio (**art. 8.2**)."
   ]
@@ -374,8 +384,8 @@
   "justificaciones": [
    "No. La delegación cambia solo el ejercicio, no la titularidad (**art. 8.1**).",
    "No. La encomienda tampoco mueve la titularidad (**art. 8.1**).",
-   "No. La avocación es un caso de ejercicio por otro órgano, no mueve la titularidad (**art. 8.1**).",
-   "Es esta. La desconcentración mueve titularidad y ejercicio hacia un órgano dependiente (**art. 8.2**)."
+   "No. La avocación solo traslada el conocimiento de un asunto hacia arriba y no mueve la titularidad.",
+   "Es esta. La **desconcentración** mueve titularidad y ejercicio hacia un órgano dependiente (**art. 8.2**)."
   ],
   "ojo": "De todas las figuras (delegación, encomienda, delegación de firma, suplencia, avocación y desconcentración), solo la desconcentración cambia quién es el titular de la competencia."
  },
@@ -384,20 +394,21 @@
   "precepto": "Art. 8.3 de la Ley 40/2015",
   "correcta": 3,
   "justificaciones": [
-   "No. Son los inferiores, no los superiores (**art. 8.3**).",
-   "No. No es “cualquiera”: son los inferiores competentes por materia y territorio (**art. 8.3**).",
-   "No. Son los órganos inferiores, no los superiores, y por materia **y territorio** (**art. 8.3**).",
-   "Es esta. Instruir y resolver corresponde a los órganos inferiores competentes por razón de la materia y del territorio (**art. 8.3**)."
-  ]
+   "No. Son los **inferiores**, no los superiores (**art. 8.3**).",
+   "No. No es “cualquiera”: son los inferiores competentes por materia **y** territorio (**art. 8.3**).",
+   "No. Son los órganos inferiores, no los superiores, y por materia **y territorio**, no solo por materia (**art. 8.3**).",
+   "Es esta. Instruir (tramitar) y resolver corresponde a los órganos **inferiores** competentes por razón de la **materia y del territorio** (**art. 8.3**). Si hay varios, al superior jerárquico común."
+  ],
+  "ojo": "Art. 8.3 marcado IMP y “cuidado, induce a error”: el test pone “superiores” a propósito."
  },
  "au-29-020": {
   "bloque": "organos",
   "precepto": "Art. 9.1 de la Ley 40/2015",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Se puede delegar en otros órganos de la misma Administración, aunque no sean jerárquicamente dependientes (**art. 9.1**).",
-   "No. En la misma Administración, no “la misma o distinta” (**art. 9.1**).",
-   "No. Ni de distinta Administración ni solo dependientes (**art. 9.1**).",
+   "Es esta. Se puede delegar en otros órganos de la **misma Administración**, aunque no sean jerárquicamente dependientes (**art. 9.1**).",
+   "No. Es la misma Administración, no “la misma o distinta” (**art. 9.1**).",
+   "No. Ni otra Administración ni solo dependientes (**art. 9.1**).",
    "No. No se exige que sean dependientes: también se puede en no dependientes (**art. 9.1**)."
   ]
  },

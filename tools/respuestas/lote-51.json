@@ -4,11 +4,12 @@
   "precepto": "Art. 9.1 de la Ley 40/2015",
   "correcta": 1,
   "justificaciones": [
-   "No. Cambia los dos órganos de sitio en el segundo supuesto. Si son de distintos Ministerios aprueba el superior del **delegado**, no del delegante (**art. 9.1**).",
-   "Es esta. El **art. 9.1** exige la aprobación previa del **superior común** si ambos órganos son del mismo Ministerio, o del órgano superior de quien dependa el **delegado** si son de distintos Ministerios.",
-   "No. El Secretario de Estado no es el órgano que aprueba en el supuesto del mismo Ministerio. Lo hace el superior común (**art. 9.1**).",
-   "No. Falla en las dos partes: no es el Secretario de Estado, y en distintos Ministerios aprueba el superior del delegado, no del delegante (**art. 9.1**)."
-  ]
+   "No. Cambia el órgano del segundo supuesto. Si los órganos son de **distintos Ministerios**, aprueba el superior del **delegado** (el que recibe), no el del delegante (el que delega) (**art. 9.1**, segundo párrafo).",
+   "Es esta. Cuando los órganos **no tienen relación jerárquica** (ninguno manda sobre el otro), la aprobación previa la da:\n- **Mismo Ministerio:** el **superior común**, es decir, el primer jefe que está por encima de los dos.\n- **Distintos Ministerios:** el órgano superior de quien dependa el **delegado**.\nEstá en el **art. 9.1**, segundo párrafo.",
+   "No. El Secretario de Estado no aparece en este artículo. Si son del mismo Ministerio, aprueba el **superior común** de ambos órganos (**art. 9.1**).",
+   "No. Falla en las dos partes: no es el Secretario de Estado y, en distintos Ministerios, aprueba el superior del **delegado**, no el del delegante (**art. 9.1**)."
+  ],
+  "ojo": "Regla para recordarlo: mismo Ministerio, el jefe común de los dos. Distintos Ministerios, el jefe del que **recibe** la delegación. Dicho en clase: este régimen de autorizaciones es complejo y poco preguntado."
  },
  "pr-42-017": {
   "bloque": "responsabilidad",

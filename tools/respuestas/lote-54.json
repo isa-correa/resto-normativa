@@ -4,12 +4,12 @@
   "precepto": "Art. 11 de la Ley 40/2015",
   "correcta": 1,
   "justificaciones": [
-   "No. La desconcentración pasa la competencia entera a un órgano de abajo de la misma cadena de mando (**art. 8.2**). Aquí el órgano sigue siendo el dueño de la competencia y solo pide ayuda para hacer una tarea técnica.",
-   "Es esta. El **art. 11.1** deja encargar a otro órgano las actividades **materiales o técnicas** cuando no tienes los medios para hacerlas. Tú sigues siendo el dueño de la competencia. Es como encargar el trabajo a quien tiene la herramienta.",
-   "No. La avocación es lo contrario de delegar: el superior se queda con un asunto que le tocaba a un órgano de abajo (**art. 10**). Aquí no sube ningún asunto, solo se pide ayuda técnica.",
-   "No. La delegación de competencias (**art. 9**) pasa a otro órgano el ejercicio de una competencia, es decir, la decisión jurídica. La encomienda es solo para tareas materiales o técnicas."
+   "No. La desconcentración pasa la competencia entera a un órgano de abajo (**art. 8.2**). Aquí el órgano sigue siendo el dueño y solo pide ayuda para una tarea técnica.",
+   "Es esta. El **art. 11.1** permite encargar a otro órgano actividades **materiales o técnicas** cuando no se tienen los medios idóneos, siempre que entre sus competencias estén esas actividades. El que encarga **sigue siendo el titular**.",
+   "No. La avocación es lo contrario de delegar: el superior se queda con un asunto de su inferior (**art. 10**). Aquí no sube ningún asunto.",
+   "No. La delegación (**art. 9**) pasa a otro órgano el ejercicio de una competencia, es decir, la decisión jurídica. La encomienda es solo para tareas materiales o técnicas."
   ],
-  "ojo": "Truco: si el enunciado habla de “medios técnicos” o de una “actividad material”, es encomienda de gestión. Si habla de decidir o resolver, es delegación."
+  "ojo": "Si el enunciado habla de “medios técnicos” o de una “actividad material”, es encomienda de gestión. Si habla de decidir o resolver, es delegación."
  },
  "of-15-002": {
   "bloque": "organos",
@@ -28,36 +28,36 @@
   "precepto": "Art. 12 de la Ley 40/2015",
   "correcta": 3,
   "justificaciones": [
-   "No. Dice “cualquier órgano”, y no es tan libre. La firma solo se delega en órganos o unidades que **dependen** de quien delega, y siempre dentro de los límites del **art. 9** (**art. 12.1**).",
-   "No. La delegación de firma sirve para **resoluciones y actos administrativos** (**art. 12.1**), no para leyes. Además, las disposiciones de carácter general no se pueden delegar (**art. 9.2.b**).",
-   "No. Para que la delegación de firma sea válida **no hace falta publicarla** (**art. 12.2**). Quien sí se publica es la delegación de competencias.",
-   "Es esta. El **art. 12.3** dice que en lo que se firma por delegación se hace constar esa circunstancia y la autoridad de procedencia."
+   "No. Dice “cualquier órgano”, pero la firma solo se delega en titulares de órganos o unidades que **dependan** de quien delega, dentro de los límites del **art. 9** (**art. 12.1**).",
+   "No. La delegación de firma es para **resoluciones y actos administrativos** (**art. 12.1**), no para leyes. Las leyes las aprueba el Parlamento. Además, las disposiciones de carácter general no se pueden delegar (**art. 9.2.b**).",
+   "No. La delegación de firma **no hace falta publicarla** para ser válida (**art. 12.2**). La que sí se publica es la delegación de competencias.",
+   "Es esta. Según el **art. 12.3**, en lo que se firma por delegación se hace constar **esa circunstancia y la autoridad de procedencia**."
   ],
-  "ojo": "Truco de publicación: la delegación de competencias se publica (art. 9.3). La delegación de firma y la suplencia no necesitan publicarse (arts. 12.2 y 13.2)."
+  "ojo": "Publicación: la delegación de competencias se publica (art. 9.3). La delegación de firma y la suplencia no (arts. 12.2 y 13.2)."
  },
  "of-15-004": {
   "bloque": "organos",
   "precepto": "Art. 8 de la Ley 40/2015",
   "correcta": 0,
   "justificaciones": [
-   "Es esta. Con la desconcentración se traslada **la titularidad y el ejercicio** de la competencia a un órgano de abajo (**art. 8.2**).",
-   "No. La encomienda de gestión no cede la titularidad de la competencia (**art. 8.1 y art. 11.2**).",
-   "No. La suplencia no cambia la competencia: es solo que otra persona hace temporalmente el trabajo del titular (**art. 8.1 y art. 13.2**).",
-   "No. La delegación de firma no altera la competencia del que delega (**art. 8.1 y art. 12.2**)."
+   "Es esta. La **desconcentración** es la única técnica que traslada la **titularidad** (y el ejercicio) de la competencia, hacia un órgano jerárquicamente dependiente (**art. 8.2**).",
+   "No. La encomienda de gestión no cede la titularidad (**arts. 8.1 y 11.2**).",
+   "No. La suplencia no cambia la competencia: solo otra persona hace temporalmente el trabajo del titular (**arts. 8.1 y 13.2**).",
+   "No. La delegación de firma no altera la competencia del que delega (**arts. 8.1 y 12.2**)."
   ],
-  "ojo": "Truco: de las cinco figuras (delegación de competencias, encomienda, delegación de firma, suplencia y desconcentración), solo la desconcentración cambia quién es el dueño de la competencia."
+  "ojo": "De las figuras de la clase (delegación de competencias, avocación, encomienda, delegación de firma, suplencia y desconcentración), solo la desconcentración cambia quién es el dueño. Ejemplo de clase: si el secretario de Estado de Deporte desconcentra una subvención en la Dirección General de Baloncesto, el titular pasa a ser el director general."
  },
  "of-15-005": {
   "bloque": "organos",
   "precepto": "Art. 9.1 de la Ley 40/2015",
   "correcta": 1,
   "justificaciones": [
-   "No. No hacen falta dos aprobaciones. Basta la del órgano ministerial del que depende **quien delega**.",
-   "Es esta. En la AGE, la delegación debe aprobarse antes por el **órgano ministerial de quien dependa el órgano delegante** (**art. 9.1**, segundo párrafo).",
-   "No. La ley no nombra a la Subsecretaría. Habla del órgano ministerial del que depende el órgano que delega.",
+   "No. No hacen falta dos aprobaciones: basta la del órgano ministerial del que depende quien delega (**art. 9.1**).",
+   "Es esta. En la AGE, la delegación se aprueba antes por el **órgano ministerial de quien dependa el órgano delegante** (**art. 9.1**, segundo párrafo).",
+   "No. La ley no nombra a la Subsecretaría. Habla del órgano ministerial del que depende el que delega.",
    "No. Se mira al que delega, no al que recibe la delegación."
   ],
-  "ojo": "Truco: aprueba el “jefe” del que se desprende de la competencia, no el del que la recibe."
+  "ojo": "Aprueba el “jefe” del que se desprende de la competencia, no el del que la recibe."
  },
  "of-15-006": {
   "bloque": "organos",
@@ -76,12 +76,12 @@
   "precepto": "Art. 11.2 de la Ley 40/2015",
   "correcta": 2,
   "justificaciones": [
-   "No. Tampoco se ceden los elementos sustantivos del ejercicio de la competencia.",
+   "No. Tampoco se ceden los elementos sustantivos del ejercicio de la competencia (**art. 11.2**).",
    "No. No hay transferencia de nada: ni de la titularidad ni de los elementos sustantivos.",
    "Es esta. Según el **art. 11.2**, la encomienda no cede **ni la titularidad ni los elementos sustantivos** del ejercicio de la competencia.",
-   "No. No se transfiere la titularidad, y tampoco los elementos sustantivos."
+   "No. No se transfiere la titularidad y tampoco los elementos sustantivos."
   ],
-  "ojo": "En la encomienda no se cede nada: encargas la tarea y sigues mandando tú. El órgano que encomienda sigue dictando los actos jurídicos que dan soporte a esa actividad."
+  "ojo": "En la encomienda no se cede nada: encargas la tarea y sigues mandando tú. El órgano que encomienda sigue dictando los actos jurídicos que dan soporte a esa actividad. Ojo: en el art. 8.1 se habla de elementos “determinantes”, y en el art. 11.2 de “sustantivos”."
  },
  "of-15-008": {
   "bloque": "organos",
@@ -147,12 +147,12 @@
   "precepto": "Art. 9.2, 9.3 y 9.4 de la Ley 40/2015",
   "correcta": 1,
   "justificaciones": [
-   "No. Un Director general puede resolver por delegación. No es incompetente por jerarquía si la delegación es válida.",
-   "Es esta. La resolución es correcta si hay delegación y esta se ha **publicado en el BOE** (**art. 9.3**), y la resolución debe decir que se dicta por delegación (**art. 9.4**).",
-   "No. El **art. 9.2** lista lo que no se puede delegar: relaciones con la Jefatura del Estado y similares, disposiciones de carácter general, resolver recursos contra los propios actos y lo que diga una ley. Sancionar no está en la lista.",
+   "No. Un director general puede resolver por delegación. No es incompetente por jerarquía si la delegación es válida.",
+   "Es esta. La resolución es correcta si hay **delegación** y esta se ha **publicado** (**art. 9.3**), y la resolución debe indicar que se dicta por delegación (**art. 9.4**).",
+   "No. El **art. 9.2** lista lo que nunca se delega: relaciones con Jefatura del Estado, Presidencia y Cortes, disposiciones de carácter general, resolver recursos contra los propios actos y lo que diga una ley. Sancionar no está en la lista.",
    "No. Sancionar sí se puede delegar, así que no hay ni nulidad ni anulabilidad por ese motivo."
   ],
-  "ojo": "Trampa: te hacen creer que “sancionar” no se delega. No existe esa prohibición. Lo que se exige es que la delegación esté publicada y que la resolución lo indique."
+  "ojo": "Trampa: te hacen creer que “sancionar” no se delega, pero esa prohibición no existe. Lo que se exige es que la delegación esté publicada y que la resolución lo indique."
  },
  "of-15-014": {
   "bloque": "organos",
@@ -161,10 +161,10 @@
   "justificaciones": [
    "No. No hay que presentar otra solicitud. El órgano que se estime incompetente **remite directamente** las actuaciones al competente y avisa al interesado (**art. 14.1**).",
    "No. “Obligatoriamente” es falso: la ley dice que los interesados **podrán** dirigirse a un órgano u otro (**art. 14.2**).",
-   "No. El órgano incompetente no archiva el procedimiento. Lo que hace es enviarlo al órgano que considere competente (**art. 14.1**).",
+   "No. El órgano incompetente no archiva el procedimiento: lo envía al órgano que considere competente (**art. 14.1**).",
    "Es esta. El interesado **puede** dirigirse al órgano que conoce del asunto para que decline su competencia y remita las actuaciones (**art. 14.2**)."
   ],
-  "ojo": "Truco: son dos opciones del interesado, no obligaciones. O pide al que lo tiene que lo suelte, o pide al que cree competente que reclame el asunto (requerimiento de inhibición)."
+  "ojo": "Son dos opciones del interesado, no obligaciones: pedir al que lo tiene que lo suelte (declinar), o pedir al que cree competente que reclame el asunto (requerimiento de inhibición). Art. 14 Muy IMP."
  },
  "of-15-015": {
   "bloque": "organos",

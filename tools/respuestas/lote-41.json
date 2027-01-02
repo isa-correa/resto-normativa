@@ -4,12 +4,12 @@
   "precepto": "Arts. 8 y 11.2 de la Ley 40/2015",
   "correcta": 3,
   "justificaciones": [
-   "No. Te quitan la excepción. El **art. 8.1** dice que la competencia es irrenunciable y la ejercen los órganos que la tienen como propia, **salvo** los casos de delegación o avocación. Con “en todo caso” no habría delegación posible.",
-   "No. Es justo lo contrario. El **art. 8.1** dice que la delegación no supone alteración de la titularidad de la competencia, aunque sí de los elementos que determinan su ejercicio.",
-   "No. Te cambian la palabra. El **art. 8.2** habla de competencias **desconcentradas** en órganos jerárquicamente dependientes. “Descentralizar” es otra cosa: es pasar funciones a una entidad con personalidad propia.",
-   "Es esta. El **art. 11.2** dice que la encomienda de gestión no supone cesión de la titularidad de la competencia ni de los elementos sustantivos de su ejercicio. Quien encomienda sigue siendo el titular y dicta los actos jurídicos que dan soporte a la actividad."
+   "No. Te quitan la excepción. El **art. 8.1** dice que la competencia es irrenunciable y la ejercen los órganos que la tienen atribuida como propia, **salvo** los casos de delegación o avocación. Con “en todo caso” no cabría delegar ni avocar, y la ley sí lo permite.",
+   "No. Es justo lo contrario. Según el **art. 8.1**, la delegación **no** altera la titularidad de la competencia (sigue siendo del delegante), aunque sí los elementos determinantes de su ejercicio.",
+   "No. Te cambian una palabra. El **art. 8.2** habla de **desconcentrar** la titularidad y el ejercicio en órganos jerárquicamente dependientes. “Descentralizar” es otra cosa: pasar funciones a una entidad con personalidad jurídica propia.",
+   "Es esta. Según el **art. 11.2**, la encomienda de gestión:\n- **No cede la titularidad** de la competencia.\n- **No cede los elementos sustantivos** de su ejercicio.\n- Deja en manos del que encomienda dictar los actos o resoluciones jurídicos que dan soporte a la actividad."
   ],
-  "ojo": "Desconcentrar es repartir hacia abajo dentro del mismo organismo (órganos dependientes). Descentralizar es salir a otra entidad. Es una trampa muy típica."
+  "ojo": "Desconcentrar es repartir hacia abajo dentro de la misma organización (a un órgano dependiente). Descentralizar es sacar la función a otra entidad con personalidad propia. Trampa muy típica."
  },
  "pr-39-009": {
   "bloque": "fuentes",
@@ -27,11 +27,12 @@
   "precepto": "Art. 9.1 de la Ley 40/2015",
   "correcta": 2,
   "justificaciones": [
-   "No. Para órganos no relacionados jerárquicamente, la aprobación no la da el superior del delegante en todo caso. Depende de si son del mismo Ministerio o de distintos (**art. 9.1**).",
-   "No. Lo del superior del órgano delegado solo vale cuando pertenecen a **distintos** Ministerios. Si son del mismo, aprueba el superior común.",
-   "Es esta. El **art. 9.1** dice que se necesita la aprobación previa del **superior común** si ambos son del mismo Ministerio, o del órgano superior de quien dependa el **delegado** si son de distintos Ministerios.",
-   "No. Acierta con el superior común, pero se equivoca en el segundo caso: si son de distintos Ministerios, aprueba el superior del órgano **delegado**, no del delegante (**art. 9.1**)."
-  ]
+   "No. El superior del delegante no aprueba “en todo caso”. Depende de si los órganos son del mismo Ministerio o de distintos (**art. 9.1**).",
+   "No. El superior del delegado solo vale cuando los órganos son de **distintos** Ministerios. Si son del mismo, aprueba el superior común (**art. 9.1**).",
+   "Es esta. Para órganos **no relacionados jerárquicamente**, el **art. 9.1** exige aprobación previa:\n- **Mismo Ministerio:** del superior común de ambos.\n- **Distintos Ministerios:** del órgano superior de quien dependa el **delegado**.",
+   "No. Acierta con el superior común, pero se equivoca en el segundo caso: con distintos Ministerios aprueba el superior del **delegado**, no el del delegante (**art. 9.1**)."
+  ],
+  "ojo": "Truco: en distintos Ministerios se mira a quien **recibe** la competencia. Dicho en clase: apartado poco preguntado."
  },
  "pr-39-015": {
   "bloque": "fuentes",

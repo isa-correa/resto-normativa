@@ -1,7 +1,7 @@
 """Lo que el profesor marca en sus apuntes (Fuentes_Derecho_y_Ley39_fuente.html y Ley_40_apuntes_fuente.html) como muy preguntado, estrella o poco preguntado.
 
 Los apuntes de Fuentes del Derecho y de la Ley 39/2015 (arts. 1 a 133 y disposiciones) están completos.
-De la Ley 40/2015 van, de momento, los arts. 1 a 7 (clase 1).
+De la Ley 40/2015 van, de momento, los arts. 1 a 14 (clases 1 y 2).
 Cuando se actualice el HTML, se añaden aquí las marcas nuevas y se vuelve a ejecutar tools/construir.py.
 
 Cada marca se ata a artículos de una norma concreta (Ley 39/2015, Ley 40/2015, Código Civil, Constitución o Ley 50/1997 del Gobierno).
@@ -87,6 +87,22 @@ MARCAS = [
     ("clave", "L40", "3.4", "Marcado como IMP y pregunta literal de examen: cada Administración Pública actúa con personalidad jurídica única. Los ministerios y las direcciones generales no tienen personalidad propia: si demandas, es a la AGE en conjunto."),
     ("clave", "L40", "5", "Artículo marcado como IMP: qué es un órgano administrativo (art. 5.1), quién delimita los órganos (5.2), los tres requisitos para crearlos (5.3) y la prohibición de duplicarlos (5.4)."),
     ("clave", "L40", "6.1", "Clara pregunta de examen según el profesor: las instrucciones y órdenes de servicio no siempre se publican, solo si una disposición específica lo establece o se estima conveniente por razón de sus destinatarios o de sus efectos."),
+    # ---------- Ley 40/2015, arts. 8 a 14 (clase 2: competencia y técnicas para cambiarla de manos) ----------
+    ("clave", "L40", "8.3", "Marcado como IMP con el aviso «cuidado, induce a error»: si la norma atribuye la competencia a una Administración sin decir el órgano, instruyen y resuelven los órganos INFERIORES competentes por materia y territorio (el test pone «superiores» a propósito). Si hay varios, el superior jerárquico común."),
+    ("clave", "L40", "8.1", "Artículo marcado como IMP. Anotación del profesor: «no altera elementos sustantivos pero determinantes». Es irrenunciable salvo delegación o avocación, y delegación, encomienda, delegación de firma y suplencia no cambian la titularidad pero sí los elementos determinantes de su ejercicio."),
+    ("clave", "L40", "8.2", "Artículo 8 marcado como IMP. Dicho en clase: la desconcentración es la única técnica que cambia la titularidad (el secretario de Estado deja de ser el titular y pasa a serlo el director general). Solo va hacia órganos jerárquicamente dependientes."),
+    ("clave", "L40", "8", "Artículo marcado como IMP. Dicho en clase: de todas las técnicas para cambiar la competencia de manos, solo la desconcentración cambia la titularidad; delegación, encomienda, delegación de firma y suplencia no."),
+    ("clave", "L40", "9.2", "Pregunta de examen: lo que en ningún caso se puede delegar. Ojo: se puede delegar resolver una alzada, pero no en el mismo órgano que dictó el acto recurrido."),
+    ("clave", "L40", "9.5", "Marcado en los apuntes: subdelegar solo lo autoriza una Ley. Y el dictamen o informe preceptivo es un momento: antes de emitirse se puede delegar la resolución, después no."),
+    ("clave", "L40", "9.3", "Lo típico del examen: la delegación y su revocación se publican. La delegación de firma y la suplencia no, y la avocación se notifica."),
+    ("clave", "L40", "9", "Artículo marcado como IMP. Dicho en clase: el régimen de autorizaciones del art. 9.1 es complejo y poco preguntado; basta saber que lo aprueba el superior del delegante y, si no hay relación jerárquica, el superior común."),
+    ("clave", "L40", "10", "Artículo marcado como IMP (solo un asunto, no el ejercicio entero). La avocación se notifica, no se publica; contra el acuerdo no cabe recurso, pero se impugna en el recurso contra la resolución final. Con delegación en un órgano no dependiente, solo avoca el delegante."),
+    ("clave", "L40", "11.3", "Pregunta de examen según el profesor: misma Administración, lo que diga su normativa o, si no, acuerdo expreso; distintas Administraciones, convenio. En ambos casos se publica para su eficacia."),
+    ("clave", "L40", "11.2", "Pregunta de examen: la encomienda no cede la titularidad ni los elementos sustantivos. Ojo a la palabra: el art. 8.1 dice «determinantes». Dicho en clase: si la pregunta dice «determinantes» se alteran, si dice «sustantivos» o «titularidad» no."),
+    ("clave", "L40", "11", "Artículo marcado como IMP. La encomienda no puede ser un contrato: lo que se pueda contratar con una empresa se contrata y se rige por la legislación de contratos."),
+    ("clave", "L40", "12", "Artículo marcado como IMP, con «IMP» en los límites del art. 9. Se delega la firma solo en titulares de órganos o unidades «que de ellos dependan»; no altera la competencia, no se publica y en lo firmado se hace constar la delegación y la autoridad de procedencia."),
+    ("clave", "L40", "13", "Artículo marcado como IMP. Cuatro falsas típicas: que no se pueda suplir en abstención o recusación, que altere la competencia, que se publique y que no haya que hacerla constar. Sin suplente, designa el órgano inmediato superior."),
+    ("estrella", "L40", "14", "Marcado como «Muy IMP» y, según el profesor, el artículo más importante y más largo de la clase: se pregunta a menudo. El órgano incompetente remite directamente; el interesado tiene dos opciones (declinar o requerir de inhibición); el conflicto de atribuciones exige misma Administración, sin jerarquía y procedimiento no finalizado."),
 ]
 
 BLOQUES_L39 = {"interesados", "actividad", "plazos", "actos", "nulidad", "iniciacion", "instruccion",
